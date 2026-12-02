@@ -129,19 +129,19 @@ jobs:
           done
           check "/kp" /tmp/kp.html
           check "/kp/map" /tmp/kp-map.html
-          # 溝通與解決問題、語文、社會旗標都沒設：地圖只有四個學區、109 個節點（哲學再加 ph.duty、ph.doallow、ph.freewill、ph.moralluck；專案管理再加 pm.leader@es、pm.captain@es）。
-          if ! grep -F 'data-building-count="109"' /tmp/kp-map.html >/dev/null; then
-            echo "/kp/map should have 109 points while soft-skills, yuwen and society are unset"
+          # 溝通與解決問題、語文、社會旗標都沒設：地圖只有四個學區、111 個節點（哲學再加 ph.paternal、ph.collective；先前已有 ph.duty、ph.doallow、ph.freewill、ph.moralluck，以及 pm.leader@es、pm.captain@es）。
+          if ! grep -F 'data-building-count="111"' /tmp/kp-map.html >/dev/null; then
+            echo "/kp/map should have 111 points while soft-skills, yuwen and society are unset"
             exit 1
           fi
           if grep -F 'data-district="society"' /tmp/kp-map.html >/dev/null; then
             echo "/kp/map shows society while KP_SOCIETY_ENABLED is unset"
             exit 1
           fi
-          # 主線下拉選單：四個學門的 31 條主線（含 ph.blame）+ 「不標路線」。
+          # 主線下拉選單：四個學門的 33 條主線（含 ph.blame、ph.paternal、ph.collective）+ 「不標路線」。
           options="$(node frontend/scripts/city-path-count.mjs /tmp/kp-map.html)"
-          if [ "$options" != "32" ]; then
-            echo "/kp/map has ${options} path options, expected 32 while soft-skills and yuwen are unset"
+          if [ "$options" != "34" ]; then
+            echo "/kp/map has ${options} path options, expected 34 while soft-skills and yuwen are unset"
             exit 1
           fi
           if grep -F "溝通與解決問題" /tmp/home.html >/dev/null; then
@@ -238,6 +238,24 @@ jobs:
             echo "lw.review body is visible while the flag is unset"
             exit 1
           fi
+          code="$(curl -sS -o /tmp/lw-netlaw-off.html -w '%{http_code}' http://127.0.0.1:3000/kp/lw.netlaw/sh)"
+          if [ "$code" != "404" ]; then
+            echo "GET /kp/lw.netlaw/sh returned ${code}, expected 404"
+            exit 1
+          fi
+          if grep -F "先對條文再留白" /tmp/lw-netlaw-off.html >/dev/null; then
+            echo "lw.netlaw body is visible while the flag is unset"
+            exit 1
+          fi
+          code="$(curl -sS -o /tmp/lw-work-off.html -w '%{http_code}' http://127.0.0.1:3000/kp/lw.work/uni)"
+          if [ "$code" != "404" ]; then
+            echo "GET /kp/lw.work/uni returned ${code}, expected 404"
+            exit 1
+          fi
+          if grep -F "勞動契約和承攬" /tmp/lw-work-off.html >/dev/null; then
+            echo "lw.work body is visible while the flag is unset"
+            exit 1
+          fi
           check "/kp/ph.cause/es" /tmp/ph-cause.html
           check "/kp/ph.counterfact/jh" /tmp/ph-counterfact.html
           check "/kp/ph.norm/sh" /tmp/ph-norm.html
@@ -245,6 +263,8 @@ jobs:
           check "/kp/ph.doallow/jh" /tmp/ph-doallow.html
           check "/kp/ph.moralluck/uni" /tmp/ph-moralluck.html
           check "/kp/ph.freewill/sh" /tmp/ph-freewill.html
+          check "/kp/ph.paternal/sh" /tmp/ph-paternal.html
+          check "/kp/ph.collective/uni" /tmp/ph-collective.html
           if curl -sf http://127.0.0.1:3000/sitemap.xml | grep -F "/kp/lw." >/dev/null; then
             echo "sitemap lists lw while society is unset"
             exit 1
@@ -314,15 +334,15 @@ jobs:
             echo "GET /kp/zh.punct/es returned ${code}, expected 404 while yuwen is unset"
             exit 1
           fi
-          # 只開溝通與解決問題：地圖五個學區、151 個節點（四學門 109，加上溝通與解決問題 42）。
+          # 只開溝通與解決問題：地圖五個學區、153 個節點（四學門 111，加上溝通與解決問題 42）。
           code="$(curl -sS -o /tmp/map-soft.html -w '%{http_code}' http://127.0.0.1:3001/kp/map)"
-          if [ "$code" != "200" ] || ! grep -F 'data-building-count="151"' /tmp/map-soft.html >/dev/null; then
-            echo "/kp/map returned ${code} or does not have 151 points with soft-skills on"
+          if [ "$code" != "200" ] || ! grep -F 'data-building-count="153"' /tmp/map-soft.html >/dev/null; then
+            echo "/kp/map returned ${code} or does not have 153 points with soft-skills on"
             exit 1
           fi
           options="$(node frontend/scripts/city-path-count.mjs /tmp/map-soft.html)"
-          if [ "$options" != "40" ]; then
-            echo "/kp/map has ${options} path options, expected 40 with soft-skills on"
+          if [ "$options" != "42" ]; then
+            echo "/kp/map has ${options} path options, expected 42 with soft-skills on"
             exit 1
           fi
 
@@ -382,14 +402,14 @@ jobs:
           fi
           check "/kp"
           check "/kp/map"
-          # 溝通與解決問題、語文開，社會仍關：地圖六個學區、259 個節點（151 再加上語文 108）。
-          if ! grep -F 'data-building-count="259"' /tmp/yuwen-body.html >/dev/null; then
-            echo "/kp/map should have 259 points with soft-skills and yuwen on"
+          # 溝通與解決問題、語文開，社會仍關：地圖六個學區、261 個節點（153 再加上語文 108）。
+          if ! grep -F 'data-building-count="261"' /tmp/yuwen-body.html >/dev/null; then
+            echo "/kp/map should have 261 points with soft-skills and yuwen on"
             exit 1
           fi
           options="$(node frontend/scripts/city-path-count.mjs /tmp/yuwen-body.html)"
-          if [ "$options" != "54" ]; then
-            echo "/kp/map has ${options} path options, expected 54 with soft-skills and yuwen on"
+          if [ "$options" != "56" ]; then
+            echo "/kp/map has ${options} path options, expected 56 with soft-skills and yuwen on"
             exit 1
           fi
           check "/kp/zh.punct/es"
@@ -445,7 +465,7 @@ jobs:
             done < /tmp/kp-drafts.tsv
           fi
 
-      # 只開語文、不開溝通與解決問題：地圖五個學區（四個 + 語文）、217 個節點（109＋語文 108）、45 條主線 + 「不標路線」。
+      # 只開語文、不開溝通與解決問題：地圖五個學區（四個 + 語文）、219 個節點（111＋語文 108）、47 條主線 + 「不標路線」。
       - name: Run image with yuwen flag only
         run: |
           set -euo pipefail
@@ -481,13 +501,13 @@ jobs:
             echo "GET /kp/map returned ${code} with only yuwen on"
             exit 1
           fi
-          if ! grep -F 'data-building-count="217"' /tmp/map-yuwen-only.html >/dev/null; then
-            echo "/kp/map should have 217 points with only yuwen on"
+          if ! grep -F 'data-building-count="219"' /tmp/map-yuwen-only.html >/dev/null; then
+            echo "/kp/map should have 219 points with only yuwen on"
             exit 1
           fi
           options="$(node frontend/scripts/city-path-count.mjs /tmp/map-yuwen-only.html)"
-          if [ "$options" != "46" ]; then
-            echo "/kp/map has ${options} path options, expected 46 with only yuwen on"
+          if [ "$options" != "48" ]; then
+            echo "/kp/map has ${options} path options, expected 48 with only yuwen on"
             exit 1
           fi
           # 溝通與解決問題沒開：地圖上不能有它的學區，語文的點要在。
@@ -674,19 +694,19 @@ jobs:
           if [ "$(flag KP_ENABLED "$KP_RUNTIME_FLAGS")" = true ]; then
             fetch "/" /tmp/prod-home.html
             fetch "/kp/map" /tmp/prod-map.html
-            points=109
+            points=111
             [ "$(flag KP_SOFTSKILLS_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && points=$((points + 42))
             [ "$(flag KP_YUWEN_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && points=$((points + 108))
-            [ "$(flag KP_SOCIETY_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && points=$((points + 8))
+            [ "$(flag KP_SOCIETY_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && points=$((points + 10))
             if ! grep -F "data-building-count=\"${points}\"" /tmp/prod-map.html >/dev/null; then
               echo "/kp/map should have ${points} points with the production runtime flags"
               exit 1
             fi
-            # 主線選項數：四個學區 32（含因果與歸責、規範與歸責），溝通與解決問題 +8，語文 +14。社會開時再加 lw.liability、lw.rights。
-            options=32
+            # 主線選項數：四個學區 34（含因果與歸責、規範與歸責、為了他好、團體與個人的責任），溝通與解決問題 +8，語文 +14。社會開時再加 lw.liability、lw.rights、lw.online、lw.labor（+4）。正式旗標全開是 271 個節點、60 個選項（59 個地標再加「不標路線」）。
+            options=34
             [ "$(flag KP_SOFTSKILLS_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && options=$((options + 8))
             [ "$(flag KP_YUWEN_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && options=$((options + 14))
-            [ "$(flag KP_SOCIETY_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && options=$((options + 2))
+            [ "$(flag KP_SOCIETY_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && options=$((options + 4))
             actual="$(node frontend/scripts/city-path-count.mjs /tmp/prod-map.html)"
             if [ "$actual" != "$options" ]; then
               echo "/kp/map has ${actual} path options, expected ${options} with the production runtime flags"
@@ -702,6 +722,8 @@ jobs:
             fetch "/kp/ph.doallow/jh" /tmp/prod-doallow.html
             fetch "/kp/ph.moralluck/uni" /tmp/prod-moralluck.html
             fetch "/kp/ph.freewill/sh" /tmp/prod-freewill.html
+            fetch "/kp/ph.paternal/sh" /tmp/prod-paternal.html
+            fetch "/kp/ph.collective/uni" /tmp/prod-collective.html
             fetch "/kp/pm.roles/es" /tmp/prod-roles.html
             fetch "/kp/pm.leader/es" /tmp/prod-leader.html
             fetch "/kp/pm.captain/es" /tmp/prod-captain.html
@@ -714,6 +736,8 @@ jobs:
               fetch "/kp/lw.rights/jh" /tmp/prod-rights.html
               fetch "/kp/lw.remedy/sh" /tmp/prod-remedy.html
               fetch "/kp/lw.review/uni" /tmp/prod-review.html
+              fetch "/kp/lw.netlaw/sh" /tmp/prod-netlaw.html
+              fetch "/kp/lw.work/uni" /tmp/prod-work.html
               fetch "/kp/discipline/society" /tmp/prod-society.html
               fetch "/kp/path/lw.rights" /tmp/prod-path-rights.html
               if ! curl -sf http://127.0.0.1:3006/sitemap.xml | grep -F "/kp/lw." >/dev/null; then
@@ -737,6 +761,8 @@ jobs:
               fetch "/kp/lw.rights/jh" /dev/null 404
               fetch "/kp/lw.remedy/sh" /dev/null 404
               fetch "/kp/lw.review/uni" /dev/null 404
+              fetch "/kp/lw.netlaw/sh" /dev/null 404
+              fetch "/kp/lw.work/uni" /dev/null 404
               fetch "/kp/discipline/society" /dev/null 404
               if curl -sf http://127.0.0.1:3006/sitemap.xml | grep -F "/kp/lw." >/dev/null; then
                 echo "sitemap lists lw while society is unset"

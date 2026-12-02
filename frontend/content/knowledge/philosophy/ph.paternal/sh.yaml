@@ -1,0 +1,217 @@
+id: ph.paternal@sh
+concept: ph.paternal
+title: 為了他好就可以限制嗎：傷害原則與家長主義
+status: published
+version: '0.1'
+discipline:
+  path:
+  - 哲學
+  - 思考方法
+  - 倫理
+  layer: essence
+  crosscutting: []
+stage:
+  level: sh
+  grades:
+  - 10
+  - 11
+  - 12
+curriculum_108:
+  domains:
+  - 綜合活動
+  core_competencies:
+  - A2
+  - C1
+  issues:
+  - 生命教育
+  contents:
+  - 生 Da-V-2
+to_verify: false
+verify_notes:
+- 生 Da-V-2 的卡片文字與 curriculum-108-codes.yaml 全文相同。代碼表記綜合活動領綱頁腳第 96 頁。這一輪沒有重下該 PDF。
+- Paternalism（Gerald Dworkin；2002-11-06 首次發表，2020-09-09 實質修訂）與 Mill’s Moral and Political Philosophy（David Brink；2007-10-09 首次發表，2026-10-04 實質修訂）於 2026-12-02 打開條目原文。英文句子逐字引自該兩頁。翻譯是本站整理。
+- 軟家長主義、硬家長主義對上 soft paternalism、hard paternalism。傷害原則對上條目裡引的 Mill 那兩句。弱家長主義、強家長主義對上 weak paternalism、strong paternalism，百科把安全帶和安全帽放在這一組，不放在軟硬那一組。這些中文名字是本站整理。
+- 軟硬那一節的橋樑例子，條目接著還有一句本頁不引用、不複述。學校安全帽和家裡安全帶是本站虛構的規則，用來練習分組，不評論真實的交通規定，也不寫違憲或合憲。
+prerequisites:
+- ph.ethics@jh
+- ph.freewill@sh
+links:
+  why: []
+  how: []
+  related:
+  - ph.ethicstheory@sh
+  - ph.doallow@jh
+  deeper: []
+link_notes: 先修是兩難與價值衝突，以及自由意志與責任。相關是倫理學的三種視角、做與不做。法律上的限制在另一個學門。本頁不寫違憲或合憲，也不選邊。
+competency:
+  specialist:
+  - 批判思考
+  - 倫理推理
+  generalist:
+  - 查證
+  - 跨域思考
+ai:
+  delegable:
+  - 由老師或家長操作，請 AI 把傷害原則、軟家長主義、硬家長主義列成空表，不要填學校該不該規定安全帽，也不要另編較重的情節
+  human_experience:
+  - 用學校安全帽和家裡安全帶自己填三格，並用一句話寫百科為什麼把安全帶和安全帽放在另一組，最後寫本頁不選邊
+idea: 限制一個人，若只是為了他自己好，就碰到家長主義。傷害原則、軟家長主義、硬家長主義回答不同。本頁不選邊。
+guiding_questions:
+- 為了他好，就可以限制他嗎？
+- 傷害原則、軟家長主義、硬家長主義差在哪？
+- 安全帽和安全帶，百科還用哪一組區分？
+scenario: 松果中學規定，在校園騎腳踏車要戴安全帽。阿禾說他騎得很慢，也知道會痛，仍不想戴。同一週，家裡的約定是坐前座要繫安全帶。阿禾說這兩條都是為了他自己好。兩條都是本站虛構的約定，用來把理由分組。
+formats:
+  slides: []
+  exercise: 目標：用傷害原則、軟家長主義、硬家長主義各寫一句，說明學校安全帽和家裡安全帶主要在限制誰、要不要先問他知不知道，並指出百科另用弱與強來放安全帶和安全帽。　檢核：三個名稱都有對上英文定義；沒有把軟硬和弱強混成同一組；沒有寫學校規定應該存在或不該存在；最後一句是本頁不選邊。
+authors:
+- I-PING Huang
+updated: '2026-12-02'
+goal: 能用傷害原則、軟家長主義、硬家長主義分辨「為了他好」這種限制，並知道安全帶和安全帽在百科裡還有另一組分法。
+review: 三個名稱都寫到；沒有把軟硬和弱強混成一組；沒有替學校規定或家裡約定選邊；最後一句是本頁不選邊。
+est_time:
+  school: 高中生命教育課
+  source: zonghe
+audience:
+- kid
+- family
+why:
+  heading: 先問為了誰
+  body:
+  - |
+    百科寫道："Paternalism is the interference of a state or an individual with another person, against their will, and defended or motivated by a claim that the person interfered with will be better off or protected from harm." 家長主義是國家或某個人，違反另一個人的意願去干涉他，理由是這樣對他比較好，或使他免於傷害（翻譯是本站整理）。
+  - |
+    同一頁引用 Mill："That the only purpose for which power can be rightfully exercised over any member of a civilized community, against his will, is to prevent harm to others. His own good, either physical or moral, is not a sufficient warrant." 可以違反他的意願去限制他，目的只能是防止他傷害別人。他自己的好處，不論是身體上的或道德上的，都不是充分的理由（翻譯是本站整理）。
+  - 學校安全帽和家裡安全帶，阿禾說都是為了他自己。先問這一條主要是在擋他傷害別人，還是在擋他傷害自己。本頁不替兩條約定選邊。
+  items_title: 課綱原句
+  items:
+  - title: 判斷對錯的因素
+    text: 判斷行為者善惡及行為對錯時應考慮的因素。
+    code: 生 Da-V-2
+  qa:
+    question: 為了他好，就可以限制他嗎？
+    answer: 先看限制的理由是不是只為了他自己好。百科把這種違反意願、為了使他更好或免於傷害的干涉叫做家長主義。Mill 那兩句說，他自己的好處不是充分的理由。本頁不因此說學校規定該不該有。
+    source: sep-paternal
+  sources:
+  - zonghe
+  - sep-paternal
+  - sep-mill
+how:
+  heading: 軟硬先分開
+  body:
+  - |
+    百科寫道："Soft paternalism is the view that the only conditions under which state paternalism is justified is when it is necessary to determine whether the person being interfered with is acting voluntarily and knowledgeably." 軟家長主義認為，國家的家長主義只有在必須先弄清他是不是自願、是不是知道的時候才說得通（翻譯是本站整理）。
+  - |
+    硬的那一句，百科寫道："A hard paternalist says that, at least sometimes, it may be permissible to prevent him from crossing the bridge even if he knows of its condition." 硬家長主義說，至少有些時候，即使他知道狀況，仍可以阻止他（翻譯是本站整理）。橋是百科的例子。本頁改用安全帽和安全帶，不沿用橋後面的情節。
+  - 阿禾說他知道會痛、仍不想戴。若只問他知不知道，是軟的那一格。若知道了仍問能不能擋，是硬的那一格。兩格都寫，不選哪一格對。
+  items_title: 兩種家長主義
+  items:
+  - title: 軟家長主義
+    text: 只在必須先弄清他是不是自願、是不是知道的時候，才說干涉說得通。
+  - title: 硬家長主義
+    text: 至少有些時候，即使他知道狀況，仍可以阻止他。
+  - title: 先問知不知道
+    text: 阿禾說他知道會痛。這一格只記入他的話，不把它當成已經證明。
+  checklist_title: 先分三格
+  checklist:
+  - 先問傷到誰
+  - 再問知不知道
+  - 知道了仍分開
+  - 不選哪一格
+  figures:
+  - paternal-flow
+  qa:
+    question: 傷害原則、軟家長主義、硬家長主義差在哪？
+    answer: 傷害原則看這項限制是不是為了防止傷害別人，他自己的好處不是充分理由。軟家長主義只先問他是不是自願、知不知道。硬家長主義說，至少有些時候，即使他知道，仍可以阻止。本頁三格都寫，不選邊。
+    source: sep-mill
+  sources:
+  - sep-paternal
+  - sep-mill
+what:
+  heading: 帽子和帶子另一組
+  body:
+  - |
+    百科開頭把強制繫安全帶列在家長主義會出現的地方："the compulsory wearing of seatbelts"。另一段寫："It requires motorcyclists to wear helmets." 這些是百科舉的場合。本頁的學校腳踏車和家裡前座是另一組虛構約定，不拿去代替那些規定，也不評論它們。
+  - |
+    弱和強是另一組。百科寫道："So if a person really prefers safety to convenience then it is legitimate to force them to wear seatbelts." 若他其實想要安全、只是選了不方便的相反手段，弱家長主義認為可以強迫他繫安全帶（翻譯是本站整理）。又寫道："If a person really prefers the wind rustling through their hair to increased safety it is legitimate to make them wear helmets while motorcycling because their ends are irrational or mistaken." 若他要的就是風吹過頭髮，強家長主義仍可能要求他戴安全帽，理由是那個目的本身被看成錯的（翻譯是本站整理）。
+  - 所以安全帶在百科裡先被用來說明「手段」，安全帽被用來說明「目的」。不要把這一組直接叫成軟和硬。阿禾的兩條約定，本頁不替他決定他真正想要的是安全還是方便。
+  items_title: 不要混成一組
+  items:
+  - title: 弱家長主義
+    text: 干涉的是他選錯的手段。百科的例子是他其實想要安全，卻被要求繫安全帶。
+  - title: 強家長主義
+    text: 干涉的是被看成錯了的目的。百科的例子是為了風吹頭髮而不戴安全帽。
+  - title: 本頁的例子
+    text: 學校腳踏車安全帽、家裡前座安全帶，只用來練習分組。不寫成真實交通規定的結論。
+  checklist_title: 寫完再檢查
+  checklist:
+  - 軟硬是一組
+  - 弱強是另一組
+  - 帽子不混軟硬
+  - 不寫違憲合憲
+  - 最後不選邊
+  figures:
+  - paternal-compare
+  qa:
+    question: 安全帽和安全帶，百科還用哪一組區分？
+    answer: 弱家長主義和強家長主義。弱的例子是他想要安全卻不繫安全帶，干涉的是手段。強的例子是他為了風吹頭髮不戴安全帽，干涉的是目的。這組不等於軟和硬。本頁不選邊。
+    source: sep-paternal
+  sources:
+  - sep-paternal
+  notes:
+  - 流程、對照，以及傷害原則、軟硬、弱強這些中文名字，都是本站整理。
+  - 百科的橋樑例子只引用到「即使他知道仍可以阻止」。後面那一句不引用。
+  - 本頁不寫違憲或合憲。
+figures:
+- id: paternal-flow
+  type: flow
+  alt: 三步分理由。先問傷到的是別人還是自己，再問他知不知道，最後問知道了還能不能擋。三步都不選邊。
+  title: 三步先分開
+  source: sep-paternal
+  steps:
+  - actor: 傷到誰
+    text: 別人還是自己
+  - actor: 知不知道
+    text: 軟的那一格
+  - actor: 知道了
+    text: 硬的那一格
+  caption: 三步對上傷害原則、軟家長主義、硬家長主義。圖是本站整理，不選邊。
+- id: paternal-compare
+  type: compare
+  alt: 對照傷害原則、軟家長主義和硬家長主義。傷害原則說他自己的好處不是充分理由。軟的只先問他知不知道。硬的說知道了有時仍可以阻止。本頁不選邊。
+  title: 三個名稱
+  source: sep-mill
+  relation: versus
+  items:
+  - term: 傷害原則
+    note: 他自己的好處不是充分理由。
+  - term: 軟家長主義
+    note: 先弄清他是否自願、知道。
+  - term: 硬家長主義
+    note: 知道了，有時仍可以阻止。
+  caption: 定義對上百科原文。弱和強是另一組，不畫在這張圖。本頁不選邊。
+sources:
+- id: zonghe
+  title: 十二年國民基本教育課程綱要 國民中小學暨普通型高級中等學校—綜合活動領域
+  publisher: 國家教育研究院（教育部發布）
+  url: https://www.naer.edu.tw/upload/1/16/doc/817/%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%B0%91%E5%9F%BA%E6%9C%AC%E6%95%99%E8%82%B2%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E5%9C%8B%E6%B0%91%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%9A%A8%E6%99%AE%E9%80%9A%E5%9E%8B%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E6%A0%A1-%E7%B6%9C%E5%90%88%E6%B4%BB%E5%8B%95%E9%A0%98%E5%9F%9F.pdf
+  accessed: '2026-12-02'
+  kind: curriculum
+  supports: |
+    學習內容 生 Da-V-2，與 curriculum-108-codes.yaml 全文相同（代碼表記頁腳第 96 頁）：「判斷行為者善惡及行為對錯時應考慮的因素。」時間寫高中生命教育課，沿用綜合活動領綱高中部定必修含生命教育的既有標法。
+- id: sep-paternal
+  title: Paternalism（Stanford Encyclopedia of Philosophy）
+  publisher: Gerald Dworkin；2002 年 11 月 6 日首次發表，2020 年 9 月 9 日實質修訂（Stanford Encyclopedia of Philosophy）
+  url: https://plato.stanford.edu/entries/paternalism/
+  accessed: '2026-12-02'
+  kind: reference
+  supports: |
+    2026-12-02 打開條目。開頭："Paternalism is the interference of a state or an individual with another person, against their will, and defended or motivated by a claim that the person interfered with will be better off or protected from harm." 同段列了 "the compulsory wearing of seatbelts"。後文："It requires motorcyclists to wear helmets." 軟："Soft paternalism is the view that the only conditions under which state paternalism is justified is when it is necessary to determine whether the person being interfered with is acting voluntarily and knowledgeably." 硬："A hard paternalist says that, at least sometimes, it may be permissible to prevent him from crossing the bridge even if he knows of its condition." 弱與強的兩句："So if a person really prefers safety to convenience then it is legitimate to force them to wear seatbelts." 以及 "If a person really prefers the wind rustling through their hair to increased safety it is legitimate to make them wear helmets while motorcycling because their ends are irrational or mistaken." 橋的例子後面還有一句，本頁不引用。
+- id: sep-mill
+  title: Mill’s Moral and Political Philosophy（Stanford Encyclopedia of Philosophy）
+  publisher: David Brink；2007 年 10 月 9 日首次發表，2026 年 10 月 4 日實質修訂（Stanford Encyclopedia of Philosophy）
+  url: https://plato.stanford.edu/entries/mill-moral-political/
+  accessed: '2026-12-02'
+  kind: reference
+  supports: |
+    2026-12-02 打開條目。傷害原則那兩句："That the only purpose for which power can be rightfully exercised over any member of a civilized community, against his will, is to prevent harm to others. His own good, either physical or moral, is not a sufficient warrant."

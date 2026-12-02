@@ -141,6 +141,8 @@ test.describe("正式 build", () => {
       ["/kp/lw.rights/jh", "基本權和它的界線"],
       ["/kp/lw.remedy/sh", "訴願、行政訴訟"],
       ["/kp/lw.review/uni", "法律保留、比例原則"],
+      ["/kp/lw.netlaw/sh", "先對條文再留白"],
+      ["/kp/lw.work/uni", "勞動契約和承攬"],
     ] as const) {
       const page = await request.get(path);
       expect(page.status()).toBe(404);

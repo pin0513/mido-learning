@@ -71,3 +71,15 @@ paths:
       - ph.freewill@sh
       - ph.moralluck@uni
     colearn: 家人各說一件「這是誰該做的事」。先分角色或約定，再把一句責怪改成提醒。最後用兩個只差在結果的虛構例子，各自寫責任該不該跟著結果變。不下結論。
+  - id: ph.paternal
+    title: 為了他好
+    knowledge_points:
+      - ph.ethics@jh
+      - ph.paternal@sh
+    colearn: 家人先讀兩難與價值衝突，再看學校安全帽和家裡安全帶。一人用傷害原則，一人用軟家長主義，一人用硬家長主義，各寫一句。最後一句是不選邊。
+  - id: ph.collective
+    title: 團體與個人的責任
+    knowledge_points:
+      - ph.freewill@sh
+      - ph.collective@uni
+    colearn: 家人先用自由意志的知情、自由、刻意看貼公告的人，再用道德運氣問結果算不算運氣，最後問沒到場的人。團體和個人都寫，不選邊。

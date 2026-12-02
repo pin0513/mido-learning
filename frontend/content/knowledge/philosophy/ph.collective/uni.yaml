@@ -1,0 +1,190 @@
+id: ph.collective@uni
+concept: ph.collective
+title: 團體可以負責嗎：集體責任與個別歸責
+status: published
+version: '0.1'
+discipline:
+  path:
+  - 哲學
+  - 思考方法
+  - 因果與歸責
+  layer: essence
+  crosscutting: []
+stage:
+  level: uni
+to_verify: false
+verify_notes:
+- 大學不填 curriculum_108、不列 est_time。
+- Collective Responsibility（Marion Smiley；2005-08-08 首次發表，2022-12-19 實質修訂）與 Moral Responsibility（Matthew Talbert；2019-10-16 首次發表，2024-06-03 實質修訂）於 2026-12-02 打開條目原文。英文句子逐字引自該兩頁。翻譯是本站整理。
+- 加總對上 aggregative，團體本身對上 non-distributive。這兩個中文是本站整理。條目後段有戰爭、賠償、恐怖與性暴力等場合，本頁不引用、不複述。
+- 松果社的公告是本站虛構、低強度的例子。本頁不說社團有責或沒責，也不說每一個人有責或沒責。
+prerequisites:
+- ph.freewill@sh
+- ph.moralluck@uni
+links:
+  why: []
+  how: []
+  related:
+  - ph.duty@es
+  - ph.doallow@jh
+  deeper: []
+link_notes: 先修是自由意志與責任、道德運氣。相關是該做的沒做、做與不做。團體和成員怎麼分，本頁不選邊。法律上的團體責任在另一個學門。
+competency:
+  specialist:
+  - 批判思考
+  - 倫理推理
+  generalist:
+  - 查證
+  - 跨域思考
+ai:
+  delegable:
+  - 請 AI 再寫一個只差在「誰去貼」的虛構社團公告，不要用真實新聞，也不要替團體或任何成員下結論
+  human_experience:
+  - 用自己的話寫：團體本身和貼公告的人、沒到場的人，三格怎麼分；並標出你用的是加總，還是團體本身
+idea: 一個團體做出的事，可不可能由團體本身負責，而不只是把每個人的份加起來。這和個別的歸責怎麼分，本頁不選邊。
+guiding_questions:
+- 社團貼出公告，團體本身能不能負責？
+- 團體的責任要怎麼回到每個人？
+- 沒到場的人，和貼上去的人，為什麼要先分開？
+scenario: 大學社團松果社用社團名義，在布告欄貼了一則公告，寫著社員小林常常遲到，請大家以後不要再等他。投票時五人贊成、兩人反對。小周那天沒到。小吳負責把紙貼上去。公告是本站虛構的。
+formats:
+  slides: []
+  exercise: 目標：分別寫團體本身、小吳、小周三格。團體那一格要碰到加總和不可分配兩種看法。個人那一格要用知情、自由、刻意，並問結果是不是只差在運氣。　檢核：兩種集體責任的看法都有；小吳和小周沒有被寫成同一種；沒有寫社團有責或沒責；最後一句是本頁不選邊。
+authors:
+- I-PING Huang
+updated: '2026-12-02'
+goal: 能區分團體本身的責任和個別成員的歸責，並用知情、自由、刻意與結果運氣把貼公告的人和沒到場的人分開。
+review: 加總和團體本身都寫到；小吳和小周分開；沒有下社團有責或沒責的結論；最後一句是本頁不選邊。
+audience:
+- adult
+- family
+why:
+  heading: 先問團體本身
+  body:
+  - |
+    百科寫道："The notion of collective responsibility, like that of personal responsibility and shared responsibility, refers in most contexts to both the causal responsibility of moral agents for harm in the world and the blameworthiness that we ascribe to them for having caused such harm." 集體責任在多數場合同時指造成後果，以及我們因此怎麼責怪。它和個人責任、共同責任一樣，通常是道德上的責任，不只是因果（翻譯是本站整理）。
+  - |
+    同一段接著寫，它不把因果或可責難放在一個個分開的人身上，也不把道德責任的來源放在個別道德主體的自由意志。原文是："it does not associate either causal responsibility or blameworthiness with discrete individuals or locate the source of moral responsibility in the free will of individual moral agents." 它把兩者都放在團體，以及這些團體作為集體所做的行動（翻譯是本站整理）。
+  - 松果社用社團名義貼公告。先問這則公告能不能算社團的行動，而不只是五個人各自點頭。本頁不選邊。個人負不負責，是下一格，用另一條百科的句子分開問。
+  items_title: 兩種看法
+  items:
+  - title: 加總
+    text: 若只是許多人各自的份加起來，集體責任就比較好理解。百科說多數人同意這種加總說得通。
+  - title: 團體本身
+    text: 另一種說，責任可以超出個別成員的貢獻。這一點明顯有爭議。
+  - title: 先別下結論
+    text: 松果社的投票和名義，只先放進這兩格。不寫社團有責或沒責。
+  qa:
+    question: 社團貼出公告，團體本身能不能負責？
+    answer: 百科把集體責任寫成團體的因果和可責難，不只是一個個分開的人。加總的看法說得通，超出個別貢獻的看法則有人反對。松果社先放進這兩格，本頁不選邊。
+    source: sep-collective
+  sources:
+  - sep-collective
+how:
+  heading: 加總還是超出
+  body:
+  - |
+    百科寫道："Almost all of those now writing about collective responsibility agree that collective responsibility would make sense if it were merely an aggregative phenomenon. But they disagree markedly about whether collective responsibility makes sense as a non-distributive phenomenon, i.e., as a phenomenon that transcends the contributions of particular group members." 若集體責任只是加總，多數人認為說得通。它若是不可分配的、超出個別成員的貢獻，就明顯有爭議（翻譯是本站整理）。
+  - 五人贊成、兩人反對、一人沒到、一人去貼。加總的看法會先數這些不同的份。團體本身的看法則問：用社團名義貼出去，是不是已經不只是這些份。兩種都寫下來，不選。
+  items_title: 這一則公告
+  items:
+  - title: 名義
+    text: 公告寫的是松果社，不是某一個人的名字。這只說明紙上的名義，不說明責任已經成立。
+  - title: 投票
+    text: 五人贊成、兩人反對。反對的那兩人還沒有被寫進同一種份。
+  - title: 超出貢獻
+    text: 不可分配的看法要說明，為什麼責任可以超出這些人各自做的那一點。本頁不替它補理由。
+  checklist_title: 兩格都要寫
+  checklist:
+  - 先寫加總
+  - 再寫團體本身
+  - 不選哪一種
+  figures:
+  - collective-compare
+  qa:
+    question: 團體的責任要怎麼回到每個人？
+    answer: 先分開兩種看法。加總是把各人的份加起來。另一種說責任可以超出個別貢獻，這點有爭議。回到每個人時，百科另外問責任怎麼分配。本頁不填小吳或小周的那一格。
+    source: sep-collective
+  sources:
+  - sep-collective
+what:
+  heading: 再回到每個人
+  body:
+  - |
+    個人責任那一頁的開頭是："Making judgments about whether a person is morally responsible for their behavior, and holding others and ourselves responsible for actions and the consequences of actions, is a fundamental and familiar part of our moral practices and our interpersonal relationships." 問一個人負不負道德責任，是跟人相處時很基本的一件事（翻譯是本站整理）。集體責任的條目則問，團體被看成該負責時，個別成員怎麼分。原文是："How, participants in this controversy have asked, can we distribute collective responsibility across individual members of such a group?"
+  - 小吳把紙貼上去。用自由意志那一點的三個條件問他：他知道公告寫什麼、有沒有被逼、是不是自己要貼。小周沒到。做與不做那一點把「沒做」和「做了」分開，這裡只先把沒到場和去貼分成兩格，不把沒到場寫成已經沒有責任，也不寫成已經有。
+  - 公告貼出之後，小林被大家看見。結果和決定不一樣的時候，道德運氣那一點問責任該不該跟著結果變。這一頁只把那個問題接過來，不替小林後來怎麼樣補情節，也不說結果改變了誰的責任。
+  items_title: 兩個人先分開
+  items:
+  - title: 貼上去的人
+    text: 小吳先問知情、自由、刻意。三個條件是自由意志那一點的整理，這裡不把它們當成已經證明。
+  - title: 沒到場的人
+    text: 小周那天沒到。先和他去貼的人分格。不把沒到寫成有責或沒責。
+  - title: 結果那一格
+    text: 公告被看見，是結果。責任該不該跟著結果變，回到道德運氣那一點，本頁不另下結論。
+  checklist_title: 個人這一格
+  checklist:
+  - 先問知情
+  - 再問有沒有被逼
+  - 自己要貼嗎
+  - 沒到的人分開
+  - 結果另問
+  - 仍不選邊
+  figures:
+  - collective-flow
+  qa:
+    question: 沒到場的人，和貼上去的人，為什麼要先分開？
+    answer: 小吳做的是把紙貼上去，小周是沒到。兩個人的知情、自由、刻意還沒有先被寫成一樣。分配的問題是百科的那一句：團體的責任要怎麼分給成員。本頁只把兩格分開，不填誰該負責。
+    source: sep-mr
+  sources:
+  - sep-mr
+  - sep-collective
+  notes:
+  - 對照和流程是本站整理。加總、團體本身是本站對 aggregative、non-distributive 的短稱。
+  - 知情、自由、刻意沿用自由意志那一點，不在這裡改定義。
+  - 條目裡較重的場合不引用。本頁不選邊。
+figures:
+- id: collective-compare
+  type: compare
+  alt: 對照加總和團體本身。加總是許多人的份加起來，多數人認為說得通。團體本身是責任超出個別貢獻，這一點有爭議。本頁不選邊。
+  title: 兩種看法
+  source: sep-collective
+  relation: versus
+  items:
+  - term: 加總
+    note: 許多人的份加起來。多數人認為說得通。
+  - term: 團體本身
+    note: 超出個別成員的貢獻。這一點有爭議。
+  caption: 兩句對上百科原文。圖是本站整理，不選邊。
+- id: collective-flow
+  type: flow
+  alt: 四步留白。先問團體能不能負責，再問貼上去的人是否知情、自由、刻意，再把沒到場的人分開，最後問結果是不是運氣。四步都不選邊。
+  title: 四步都先留白
+  source: sep-mr
+  steps:
+  - actor: 團體
+    text: 能不能負責
+  - actor: 貼的人
+    text: 知情自由刻意
+  - actor: 沒到的
+    text: 先分成另一格
+  - actor: 結果
+    text: 是不是運氣
+  caption: 個人三條件沿用自由意志那一點。結果那一格接道德運氣。圖是本站整理，不選邊。
+sources:
+- id: sep-collective
+  title: Collective Responsibility（Stanford Encyclopedia of Philosophy）
+  publisher: Marion Smiley；2005 年 8 月 8 日首次發表，2022 年 12 月 19 日實質修訂（Stanford Encyclopedia of Philosophy）
+  url: https://plato.stanford.edu/entries/collective-responsibility/
+  accessed: '2026-12-02'
+  kind: reference
+  supports: |
+    2026-12-02 打開條目。開頭："The notion of collective responsibility, like that of personal responsibility and shared responsibility, refers in most contexts to both the causal responsibility of moral agents for harm in the world and the blameworthiness that we ascribe to them for having caused such harm." 以及 "it does not associate either causal responsibility or blameworthiness with discrete individuals or locate the source of moral responsibility in the free will of individual moral agents." 加總與不可分配："Almost all of those now writing about collective responsibility agree that collective responsibility would make sense if it were merely an aggregative phenomenon. But they disagree markedly about whether collective responsibility makes sense as a non-distributive phenomenon, i.e., as a phenomenon that transcends the contributions of particular group members." 分配："How, participants in this controversy have asked, can we distribute collective responsibility across individual members of such a group?" 條目後段較重的場合不引用。
+- id: sep-mr
+  title: Moral Responsibility（Stanford Encyclopedia of Philosophy）
+  publisher: Matthew Talbert；2019 年 10 月 16 日首次發表，2024 年 6 月 3 日實質修訂（Stanford Encyclopedia of Philosophy）
+  url: https://plato.stanford.edu/entries/moral-responsibility/
+  accessed: '2026-12-02'
+  kind: reference
+  supports: |
+    2026-12-02 打開條目。開頭："Making judgments about whether a person is morally responsible for their behavior, and holding others and ourselves responsible for actions and the consequences of actions, is a fundamental and familiar part of our moral practices and our interpersonal relationships."
