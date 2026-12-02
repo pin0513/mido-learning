@@ -71,7 +71,7 @@
     const note = $('[data-rt-note]');
     if(note) note.textContent = '三遍讀完：中文約 ' + rtMins(lv, 1) + ' 分 → 中英對照約 ' + rtMins(lv, 2) + ' 分 → 全英文約 ' + rtMins(lv, 3) + ' 分。含圖解與想一想；中文每分鐘約 ' + RT_RATE.zh + ' 字、英文每分鐘約 ' + RT_RATE.en + ' 字。';
     const pl = $('[data-pdf]');
-    if(pl){ pl.href = 'pdf/' + b.dataset.slug + '-' + lv + '-r' + r + '.pdf'; const lab = $('[data-pdf-label]', pl); if(lab) lab.textContent = RT_LV[lv] + '・' + RT_MODE[r]; }
+    if(pl){ pl.href = '/mag/' + b.dataset.slug + '/pdf/' + b.dataset.slug + '-' + lv + '-r' + r + '.pdf'; const lab = $('[data-pdf-label]', pl); if(lab) lab.textContent = RT_LV[lv] + '・' + RT_MODE[r]; }
   }
   function renderSecondary(){
     const box = $('#mag-secondary'); if(!box || !C.secondary) return;

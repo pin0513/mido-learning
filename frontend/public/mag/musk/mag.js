@@ -10,7 +10,7 @@
     if(b.t==='p') return `<div class="pair">${ZE(b.zh,b.en)}</div>`;
     if(b.t==='quote') return `<figure class="qt"><blockquote>${ZE(b.zh,b.en)}</blockquote><figcaption>${ZE('—— '+b.who.zh,'— '+b.who.en,'span')}</figcaption></figure>`;
     if(b.t==='guess') return `<aside class="guess" aria-label="推測"><p class="guess-tag">${ZE('推測','Our guess','span')}</p>${ZE(b.zh,b.en)}</aside>`;
-    if(b.t==='img') return `<figure class="pic"><img src="${b.src}" width="${b.w}" height="${b.h}" alt="${b.zh}" loading="lazy"><figcaption>${ZE(b.cap.zh,b.cap.en,'span')}</figcaption></figure>`;
+    if(b.t==='img') return `<figure class="pic"><img src="/mag/musk/${b.src}" width="${b.w}" height="${b.h}" alt="${b.zh}" loading="lazy"><figcaption>${ZE(b.cap.zh,b.cap.en,'span')}</figcaption></figure>`;
     if(b.t==='fig') return `<section class="fig" data-fig="${b.id}">${window.MAG_FIGS[b.id]()}</section>`;
     return '';
   }
@@ -60,7 +60,7 @@
     const note = $('[data-rt-note]');
     if(note) note.textContent = '三遍讀完：中文約 ' + rtMins(lv, 1) + ' 分 → 中英對照約 ' + rtMins(lv, 2) + ' 分 → 全英文約 ' + rtMins(lv, 3) + ' 分。含圖解與想一想；中文每分鐘約 ' + RT_RATE.zh + ' 字、英文每分鐘約 ' + RT_RATE.en + ' 字。';
     const pl = $('[data-pdf]');
-    if(pl){ pl.href = 'pdf/' + b.dataset.slug + '-' + lv + '-r' + r + '.pdf'; const lab = $('[data-pdf-label]', pl); if(lab) lab.textContent = RT_LV[lv] + '・' + RT_MODE[r]; }
+    if(pl){ pl.href = '/mag/' + b.dataset.slug + '/pdf/' + b.dataset.slug + '-' + lv + '-r' + r + '.pdf'; const lab = $('[data-pdf-label]', pl); if(lab) lab.textContent = RT_LV[lv] + '・' + RT_MODE[r]; }
   }
   function renderSecondary(){
     const box = $('#mag-secondary'); if(!box || !C.secondary) return;
