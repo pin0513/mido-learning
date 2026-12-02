@@ -1,0 +1,199 @@
+/* 第 3 篇：在 B 繪本溫暖型上補「一頁一個重點」的分頁卡、引語、推測、圖解與資料來源 */
+.hero img{object-position:50% 72%}
+.c-no{background:var(--sky);color:var(--green-2)}
+.pages{display:grid;gap:var(--s4)}
+.pages > .page{position:relative}
+.pg-no{font:800 .9375rem/1 var(--round);color:var(--coral-deep);font-variant-numeric:tabular-nums;text-align:center}
+.pg-h{margin-top:var(--s1);font-weight:900;font-size:clamp(1.5rem,1.2rem + 1.2vw,1.875rem);line-height:1.4;color:var(--green-2);text-align:center;text-wrap:balance}
+.pg-h .en{display:block;font-family:var(--round);font-weight:800}
+body[data-round="2"] .pg-h .zh + .en{margin-top:4px;font-size:.62em;font-weight:700;color:var(--ink-2)}
+.page .body{margin-top:var(--s4)}
+.body > * + *{margin-top:var(--s4)}
+.body > .pair + .pair{margin-top:var(--s5)}
+/* 引語：用米黃紙條，不用粗色左框 */
+.qt{margin-inline:0;padding:var(--s3) var(--s3) var(--s2);border-radius:24px;background:var(--butter-2);position:relative}
+.qt::before{content:"“";position:absolute;top:-6px;left:18px;font:900 4rem/1 var(--round);color:var(--coral)}
+.qt blockquote{margin:0;padding-top:var(--s2)}
+.qt blockquote p{font-weight:700;font-size:clamp(1.1875rem,1.05rem + .5vw,1.3125rem);line-height:1.85;text-wrap:pretty}
+.qt blockquote p.en{font-family:var(--round);font-weight:700;line-height:1.6}
+body[data-round="2"] .qt blockquote p.zh + p.en{margin-top:var(--s1);font-weight:500;font-size:1.0625rem;color:var(--ink-2)}
+.qt figcaption{margin-top:var(--s2);font-size:.9375rem;line-height:1.6;color:var(--ink-2)}
+.qt figcaption span{display:block}
+.qt figcaption .en{font-family:var(--round)}
+/* 推測：虛線框，明白標出不是史料 */
+.guess{padding:var(--s2) var(--s3) var(--s3);border:2px dashed #b7ab90;border-radius:24px}
+.guess-tag{display:inline-flex;gap:8px;align-items:center;min-height:32px;padding:0 14px;border-radius:999px;background:var(--paper);border:2px solid #b7ab90;font-weight:800;font-size:.9375rem;color:var(--ink-2);margin-bottom:var(--s1)}
+body[data-round="2"] .guess-tag .zh + .en::before{content:"・"}
+.guess > p{font-size:1.0625rem;line-height:1.85;color:var(--ink-2)}
+.guess > p.en{font-family:var(--round);line-height:1.6}
+body[data-round="2"] .guess > p.zh + p.en{margin-top:var(--s1)}
+/* 插畫 */
+.pic{margin:0}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.pic figcaption{margin-top:var(--s1);font-size:.875rem;line-height:1.6;color:var(--muted)}
+.pic figcaption span{display:block}
+/* 圖解卡（在 .page 內，比外層小一號） */
+.body .fig{margin-top:var(--s4);padding:var(--s3);border-radius:24px}
+.fig-h{font-size:1.25rem}
+.fig-cap span{display:block}
+body[data-round="2"] .fig-cap .en{margin-top:2px}
+body[data-round="2"] .fig-h .zh + .en{margin-top:2px}
+.dg-lead b{font-weight:900}
+body[data-round="1"] .dg-lead .en, body[data-round="1"] .dg-key .en{display:none}
+/* 能量長條 */
+.bars{display:grid;gap:var(--s2);margin-top:var(--s3);padding:var(--s3);border-radius:20px;background:var(--paper)}
+.bar-row{display:grid;grid-template-columns:7.5em 1fr 7em;align-items:center;gap:var(--s2)}
+.bar-name,.bar-num{font-weight:800;font-size:1rem;line-height:1.35}
+.bar-num{font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.bar-name span,.bar-num span{display:block}
+.bar-name .en,.bar-num .en{font-family:var(--round);font-weight:700;font-size:.875rem;color:var(--muted)}
+body[data-round="3"] .bar-name .en,body[data-round="3"] .bar-num .en{font-size:1rem;color:var(--ink)}
+.bar-track{position:relative;height:28px;border-radius:999px;background:#efe3cb;overflow:hidden}
+.bar-fill{position:absolute;top:0;bottom:0;left:0;border-radius:999px}
+.bar-fill.main{background:var(--main)}
+.bar-fill.sec{background:var(--sec);z-index:1}
+.bar-fill.sec-soft{background:#9fbcaa;border-radius:0 999px 999px 0}
+/* 電池 */
+.bat{display:grid;gap:var(--s2);margin-top:var(--s3)}
+.bat-row{display:grid;grid-template-columns:5.5em 1fr;gap:var(--s1) var(--s2);align-items:center;padding:var(--s2);border-radius:20px;background:var(--paper)}
+.bat-tag{font-weight:900;color:var(--green-2)}
+.bat-tag span,.bat-side span,.bat-note span{display:block}
+.bat-tag .en{font:800 .875rem/1.3 var(--round);color:var(--ink-2)}
+.bat-cell{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:var(--s1)}
+.bat-side{display:grid;place-items:center;min-width:5.5em;min-height:56px;padding:6px 10px;border-radius:14px;border:2px solid var(--sec);font-weight:800;text-align:center;line-height:1.3}
+.bat-side .en{font:700 .8125rem/1.3 var(--round);color:var(--ink-2)}
+.bat-flow{position:relative;height:8px;border-radius:8px;background:var(--main)}
+.bat-flow::after{content:"";position:absolute;top:50%;width:0;height:0;border:10px solid transparent;transform:translateY(-50%)}
+.bat-flow.to-r::after{right:-12px;border-left:14px solid var(--main);border-right:0}
+.bat-flow.to-l::after{left:-12px;border-right:14px solid var(--main);border-left:0}
+.bat-note{grid-column:2;font-size:1rem;line-height:1.6;color:var(--ink-2)}
+.bat-note .en{font-family:var(--round)}
+body[data-round="1"] .bat .en{display:none}
+/* 時間線：一條直線，左邊年份欄 */
+.tl{list-style:none;margin:var(--s3) 0 0;padding:var(--s2) var(--s3);border-radius:20px;background:var(--paper)}
+.tl li{display:grid;grid-template-columns:3.5em 20px 1fr;gap:var(--s2);align-items:baseline;position:relative;padding-block:10px}
+.tl li::before{content:"";position:absolute;left:calc(3.5em + var(--s2) + 9px);top:0;bottom:0;width:2px;background:#e3d5b8}
+.tl li:first-child::before{top:50%}.tl li:last-child::before{bottom:50%}
+.tl-y{font:800 1.0625rem/1.4 var(--round);font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.tl-dot{position:relative;z-index:1;width:20px;height:20px;border-radius:50%;align-self:center;background:var(--aux);box-shadow:0 0 0 4px var(--paper)}
+.tl-x .tl-dot{background:var(--main)}
+.tl-tx .zh{display:block;font-weight:700;font-size:1.0625rem;line-height:1.55}
+.tl-tx .en{display:block;font-family:var(--round);font-size:.9375rem;color:var(--ink-2)}
+.tl li.tl-t .tl-dot{background:var(--sec)}
+body[data-round="1"] .tl-tx .en{display:none}
+body[data-round="3"] .tl-tx .en{font-size:1.0625rem;font-weight:700;color:var(--ink)}
+/* 四次發射：一列四格（手機 2×2） */
+.f1{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s1)}
+.f1 li{display:flex;flex-direction:column;gap:6px;padding:var(--s2) 14px;border-radius:20px;background:var(--paper);border:2px solid transparent}
+.f1 li.f1-ok{border-color:var(--main)}
+.f1-n{font-weight:900;color:var(--green-2);line-height:1.3}
+.f1-n span,.f1-r span,.f1-w span{display:block}
+.f1-n .en{font:800 .875rem/1.3 var(--round);color:var(--ink-2)}
+.f1-d{font:700 .875rem/1.3 var(--round);font-variant-numeric:tabular-nums;color:var(--muted)}
+.f1-r{align-self:flex-start;padding:2px 12px;border-radius:999px;font-weight:800;font-size:.9375rem;line-height:1.5;background:#e7e2d6;color:var(--ink)}
+.f1-ok .f1-r{background:var(--main);color:#2a1308}
+.f1-r .en{font-family:var(--round);font-size:.8125rem}
+.f1-w{font-size:.9375rem;line-height:1.6;color:var(--ink-2)}
+.f1-w .en{font-family:var(--round);margin-top:4px}
+body[data-round="1"] .f1 .en{display:none}
+body[data-round="3"] .f1 .en{font-size:.9375rem;color:var(--ink)}
+/* 成本 */
+.cost{margin-top:var(--s3);padding:var(--s3);border-radius:20px;background:var(--paper)}
+.cost-bar{position:relative;height:36px;border-radius:999px;background:var(--sec)}
+.cost-fuel{position:absolute;left:0;top:-6px;bottom:-6px;width:6px;border-radius:3px;background:var(--main)}
+.cost-lab{display:grid;grid-template-columns:auto 1fr;gap:var(--s3);margin-top:var(--s2);font-weight:700;line-height:1.5}
+.cost-a{color:var(--coral-deep)}.cost-b{text-align:right;color:var(--green-2)}
+.cost-lab span{display:block}.cost-lab .en{font:700 .875rem/1.4 var(--round);color:var(--ink-2)}
+body[data-round="1"] .cost .en{display:none}
+/* 降落路線：圖在上，步驟在下面自己的一欄 */
+.ld{margin-top:var(--s3);padding:var(--s2);border-radius:20px;background:var(--paper)}
+.ld-svg{display:block;width:100%;height:auto}
+.ld-ground{stroke:#cbbd9f;stroke-width:2}
+.ld-path{fill:none;stroke:var(--main);stroke-width:6;stroke-linecap:round;stroke-dasharray:2 12}
+.ld-pt circle{fill:var(--sec)}
+.ld-pt.last circle{fill:var(--main)}
+.ld-pt text{fill:#fff;font:800 18px var(--round)}
+.ld-pad{fill:#9a8f78}
+.ld-steps{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2) var(--s3)}
+.ld-steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+.ld-n{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--sec);color:#fff;font:800 1rem/1 var(--round)}
+.ld-steps li:last-child .ld-n{background:var(--main);color:#2a1308}
+.ld-steps p{font-size:1rem;line-height:1.6}
+.ld-steps p span{display:block}.ld-steps b{margin-right:8px;color:var(--green-2)}
+.ld-steps .en{font-family:var(--round);color:var(--ink-2)}
+body[data-round="1"] .ld-steps .en{display:none}
+body[data-round="3"] .ld-steps .en{color:var(--ink)}
+/* 想一想：問題清單 */
+.think{display:block;margin-top:var(--s5);padding:var(--s4) clamp(24px,5vw,48px)}
+.think::before{display:none}
+.think-h{font-weight:900;font-size:clamp(1.5rem,1.2rem + 1.2vw,1.875rem);line-height:1.35;color:var(--green-2)}
+.think-h span{display:block}.think-h .en{font-family:var(--round);font-weight:800}
+body[data-round="2"] .think-h .zh + .en{font-size:.62em;color:var(--ink-2)}
+.think-sub{margin-top:var(--s1);color:var(--ink-2)}
+.think-sub span{display:block}
+.think-q{margin:var(--s3) 0 0;padding:0;list-style:none;counter-reset:q;display:grid;gap:var(--s3)}
+.think-q li{counter-increment:q;display:grid;grid-template-columns:40px 1fr;column-gap:var(--s2)}
+.think-q li::before{content:counter(q);grid-row:1 / span 2;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--butter);font:800 1.125rem/1 var(--round)}
+.think-q li p{grid-column:2;font-weight:700;font-size:1.125rem;line-height:1.75}
+.think-q li p.en{font-family:var(--round)}
+body[data-round="2"] .think-q li p.zh + p.en{margin-top:4px;font-weight:500;color:var(--ink-2)}
+/* 資料來源 */
+.srcs{margin-top:var(--s4);padding:var(--s2) var(--s3);border-radius:24px;background:var(--paper)}
+.srcs summary{min-height:44px;display:flex;align-items:center;font-weight:800;color:var(--green-2);cursor:pointer}
+.srcs-note{margin-top:var(--s1);font-size:.9375rem;line-height:1.7;color:var(--ink-2)}
+.src-list{margin:var(--s2) 0 var(--s1);padding-left:0;list-style:none;display:grid;gap:var(--s1);font-size:.9375rem;line-height:1.6}
+.src-list a{color:var(--green-2);text-underline-offset:3px;overflow-wrap:anywhere}
+.sn{font:800 .875rem/1 var(--round);color:var(--coral-deep);font-variant-numeric:tabular-nums}
+@media (max-width:640px){
+  .bar-row{grid-template-columns:1fr auto;grid-template-areas:"n v" "b b";row-gap:6px}
+  .bar-name{grid-area:n}.bar-num{grid-area:v;text-align:right}.bar-track{grid-area:b}
+  .bat-row{grid-template-columns:1fr}.bat-note{grid-column:1}
+  .f1{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ld-steps{grid-template-columns:1fr}
+  .cost-lab{grid-template-columns:1fr;gap:var(--s1)}.cost-b{text-align:left}
+  .body .fig{padding:var(--s2)}
+  .page .body{margin-top:var(--s3)}
+}
+@media print{
+  .ctrl,.who,#mag-next,.fb,.bar-note,#progress,.lvrow,.pop,.sheet{display:none!important}
+  body{background:#fff}
+  .page,.think,.srcs{box-shadow:none;break-inside:auto}
+  .fig,.qt,.guess,.pic{break-inside:avoid}
+  .pages > .page,.think{break-before:page}
+  .pg-no,.pg-h{break-after:avoid}
+  .srcs{display:block}.srcs summary{list-style:none}
+}
+/* 文字欄維持好讀的寬度，圖解與插畫用整張卡的寬度 */
+.page .body{max-width:none}
+.page .body > .pair,.page .body > .qt,.page .body > .guess{max-width:34rem;margin-inline:auto}
+.page .body > .fig,.page .body > .pic{max-width:40rem;margin-inline:auto}
+
+/* ===== 改版 1：閱讀時間、PDF 下載、轉述來源說明（三篇共用，新文章照抄） ===== */
+.seg button{flex-direction:column;gap:2px;min-height:56px;padding:6px 24px;line-height:1.2}
+.seg button small{font:700 .8125rem/1.2 var(--round)}
+.pdf{gap:12px;min-height:56px;padding:6px 22px 6px 16px;border:2px solid var(--green);border-radius:999px;background:var(--paper);color:var(--green-2);text-decoration:none;transition:background-color .2s}
+.pdf:hover{background:var(--butter-2)}
+.pdf svg{flex:none}
+.pdf-t{display:flex;flex-direction:column;align-items:flex-start;line-height:1.25;text-align:left}
+.pdf-t b{font-weight:800;font-size:1rem}
+.pdf-t small{font-weight:500;font-size:.8125rem;color:var(--ink-2)}
+.rt-note{margin:var(--s2) auto 0;max-width:34em;font-size:.875rem;line-height:1.6;color:var(--ink-2);text-wrap:balance}
+.sec-note{margin-top:var(--s4);padding:var(--s3);border-radius:24px;background:var(--paper);border:2px dashed #d9c9a5}
+.sec-note h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px var(--s2);font-weight:900;font-size:1.1875rem;line-height:1.4;color:var(--green-2)}
+.sec-note h3 span{font:800 .9375rem var(--round);color:var(--ink-2)}
+.sec-note h3 .h-zh{font:inherit;color:inherit}
+.sec-note p{margin-top:var(--s1);font-size:.9375rem;line-height:1.75;color:var(--ink-2)}
+.sec-note [lang="en"]{font-family:var(--round)}
+.sec-note ol{list-style:none;counter-reset:sn;display:grid;gap:var(--s2);margin:var(--s2) 0 0;padding:0}
+.sec-note li{counter-increment:sn;position:relative;padding:var(--s2) var(--s2) var(--s2) 56px;border-radius:16px;background:#fbf6ea;break-inside:avoid}
+.sec-note li::before{content:counter(sn);position:absolute;left:14px;top:14px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font:800 .875rem/1 var(--round)}
+.sec-note li p:first-child{margin-top:0}
+.sn-where{font-weight:700;color:var(--green-2)}
+.sn-what{color:var(--ink);font-weight:500}
+@media (max-width:560px){.sec-note{padding:var(--s2)}.sec-note li{padding-left:50px}.seg button{padding-inline:18px}}
+@media print{.rt-note,.pdf{display:none!important}.sec-note{break-inside:auto;margin-top:5mm;padding:4mm 5mm}.sec-note li{break-inside:avoid}}
+
+@media print{@page{size:A4;margin:14mm 11mm 16mm}}
+
+/* PDF：卡片不再每張強制換頁（以前每張網頁卡片只多出兩三行就多一頁空白），改成接著排 */
+@media print{.pages > .page,.think{break-before:auto}.page,.think{break-inside:auto;margin-top:5mm}.pair,.qt,.guess,.fig,.pic{break-inside:avoid}.pg-h{break-after:avoid}}
