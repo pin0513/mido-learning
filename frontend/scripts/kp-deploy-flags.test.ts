@@ -18,6 +18,9 @@ test("deploy-frontend.yml 的 KP_BUILD_FLAGS、KP_RUNTIME_FLAGS 讀得到，列�
   // 正式站開社會（docs/kp-db-restructure.md 第 17.8 節，Paul 2026-12-02）。
   assert.equal(flagEnv(readFlags(source, "KP_BUILD_FLAGS")).KP_SOCIETY_ENABLED, "true");
   assert.equal(flagEnv(readFlags(source, "KP_RUNTIME_FLAGS")).KP_SOCIETY_ENABLED, "true");
+  // 三分天下首頁還沒發，正式站維持關（Paul 2026-12-02 只核准做成旗標後的預覽）。改成 true 要他本人說「發」。
+  assert.equal(flagEnv(readFlags(source, "KP_BUILD_FLAGS")).KP_LANDING_ENABLED, "false");
+  assert.equal(flagEnv(readFlags(source, "KP_RUNTIME_FLAGS")).KP_LANDING_ENABLED, "false");
 });
 
 test("讀不到、重複或格式不對就報錯，不回傳空字串", () => {

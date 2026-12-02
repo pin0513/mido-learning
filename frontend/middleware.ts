@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { canonicalLanguageBranch } from "@/lib/kp/home-state";
+import { DISCIPLINE_HOME_INTERNAL_PATH, isLegacyHomeQuery, KP_DISCIPLINE_HOME_PATH, LANDING_INTERNAL_PATH } from "@/lib/kp/landing";
 
 /**
  * KP_ENABLED 與 KP_HOME_ENABLED 都在每次請求讀取，不是 NEXT_PUBLIC_，所以不會在 build 時寫死。
@@ -8,6 +9,9 @@ import { canonicalLanguageBranch } from "@/lib/kp/home-state";
  * KP_ENABLED 關掉時，/kp 全部 404，導覽列也不顯示連結（連結另問 /api/kp-launch）。
  * KP_HOME_ENABLED 只有在 KP_ENABLED 也是 true 時才算打開。
  * 關掉時，/ 維持靜態首頁，/city-home 404。打開時 / 改寫到 /city-home，網址仍是 /。
+ * KP_LANDING_ENABLED 另外要 KP_HOME_ENABLED 也開（lib/kp/flags.ts）。打開時 / 改寫到三分天下首頁，
+ * 學門總圖搬到 KP_DISCIPLINE_HOME_PATH；舊的 /?d=…、/?view=task 與 /city-home 都 308 過去。
+ * 關掉時下面 landing 那段整段跳過，行為和沒有這個旗標時一樣。/home-landing 直連一律 404。
  */
 
 function notFound() {
@@ -25,6 +29,13 @@ export function middleware(request: NextRequest) {
   const softSkills = enabled && process.env.KP_SOFTSKILLS_ENABLED === "true";
   const yuwen = enabled && process.env.KP_YUWEN_ENABLED === "true";
   const society = enabled && process.env.KP_SOCIETY_ENABLED === "true";
+  const landing = home && process.env.KP_LANDING_ENABLED === "true";
+  // rewrite 不會再跑一次 middleware，所以從 / 改寫進來的請求不會被這行擋下。
+  if (pathname === LANDING_INTERNAL_PATH) return notFound();
+  if (landing) {
+    const moved = landingRoute(request, yuwen);
+    if (moved) return moved;
+  }
   if (pathname === "/" || pathname === "/city-home") {
     if (!home) return pathname === "/city-home" ? notFound() : NextResponse.next();
     const branch = request.nextUrl.searchParams.get("b");
@@ -60,6 +71,35 @@ export function middleware(request: NextRequest) {
   return NextResponse.next();
 }
 
+/** 三分天下首頁打開時的 /、/city-home 與學門總圖新網址。其他路徑回 null，照原本的規則走。 */
+function landingRoute(request: NextRequest, yuwen: boolean): NextResponse | null {
+  const { pathname, searchParams } = request.nextUrl;
+  const toDisciplineHome = () => {
+    const url = request.nextUrl.clone();
+    url.pathname = KP_DISCIPLINE_HOME_PATH;
+    const branch = url.searchParams.get("b");
+    const canonical = url.searchParams.get("d") === "language" ? canonicalLanguageBranch(branch) : null;
+    if (yuwen && canonical && canonical !== branch) url.searchParams.set("b", canonical);
+    return NextResponse.redirect(url, 308);
+  };
+  if (pathname === "/") {
+    if (isLegacyHomeQuery(searchParams)) return toDisciplineHome();
+    const url = request.nextUrl.clone();
+    url.pathname = LANDING_INTERNAL_PATH;
+    return NextResponse.rewrite(url);
+  }
+  if (pathname === DISCIPLINE_HOME_INTERNAL_PATH) return toDisciplineHome();
+  if (pathname === KP_DISCIPLINE_HOME_PATH) {
+    const branch = searchParams.get("b");
+    const canonical = searchParams.get("d") === "language" ? canonicalLanguageBranch(branch) : null;
+    if (yuwen && canonical && canonical !== branch) return toDisciplineHome();
+    const url = request.nextUrl.clone();
+    url.pathname = DISCIPLINE_HOME_INTERNAL_PATH;
+    return NextResponse.rewrite(url);
+  }
+  return null;
+}
+
 function isSoftSkillsPath(pathname: string): boolean {
   return pathname === "/kp/discipline/soft-skills"
     || pathname.startsWith("/kp/path/sk.")
@@ -91,5 +131,5 @@ function isLanguagePath(pathname: string): boolean {
 }
 
 export const config = {
-  matcher: ["/", "/city-home", "/kp", "/kp/:path*", "/kp-v2", "/kp-v2/:path*"],
+  matcher: ["/", "/city-home", "/home-landing", "/kp", "/kp/:path*", "/kp-v2", "/kp-v2/:path*"],
 };

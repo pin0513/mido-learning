@@ -5,6 +5,7 @@ import Link from "next/link";
 import { recordPageView } from "@/lib/api/analytics";
 import type { DisciplineGlyph, HomeBranch, HomeDiagram, HomeModel, HomeNode, HomeTask, TaskCross } from "@/lib/kp/home-diagram";
 import { readHomeState, type HomeState } from "@/lib/kp/home-state";
+import { rebaseHomeHref } from "@/lib/kp/landing";
 import { routeWires, type WireBox, type WireJoint, type WirePath } from "@/lib/kp/home-wires";
 import "./home-v2.css";
 
@@ -17,9 +18,13 @@ const JA_TIP = "日文對照的是 JLPT 級數，不寫分數。檢核用家裡�
 const EN_NOTE = "學段和全民英檢、多益、托福、美國年級的對應，是本站的學習建議，不是官方換算。";
 const JA_NOTE = "學段和 JLPT 級數的對應，是本站的學習建議，不是官方換算。";
 const GoContext = createContext<(href: string) => void>(() => {});
+/** 學門總圖的公開網址。旗標關閉時是 /，連結原樣不動；三分天下首頁打開時是 KP_DISCIPLINE_HOME_PATH。 */
+const BaseContext = createContext("/");
 
-function QueryLink({ href, onClick, ...rest }: ComponentProps<typeof Link>) {
+function QueryLink({ href: raw, onClick, ...rest }: ComponentProps<typeof Link>) {
   const go = useContext(GoContext);
+  const base = useContext(BaseContext);
+  const href = typeof raw === "string" ? rebaseHomeHref(raw, base) : raw;
   return (
     <Link
       href={href}
@@ -521,6 +526,12 @@ function TaskDiagram({ task }: { task: HomeTask }) {
   );
 }
 
+/** 舊首頁的投影片教材連到會員區 /components。搬家後（三分天下首頁）改連公開的 /materials。 */
+function SlidesLink() {
+  const base = useContext(BaseContext);
+  return <Link className="hv2-navlink" href={base === "/" ? "/components" : "/materials"}>投影片教材</Link>;
+}
+
 function Shell({ current, children }: { current: "map" | "task"; children: React.ReactNode }) {
   return (
     <div className="hv2">
@@ -530,7 +541,7 @@ function Shell({ current, children }: { current: "map" | "task"; children: React
         <nav className="hv2-nav" aria-label="主要">
           <QueryLink className="hv2-navlink" href="/" aria-current={current === "map" ? "page" : undefined}>學門總圖</QueryLink>
           <QueryLink className="hv2-navlink" href="/?view=task" aria-current={current === "task" ? "page" : undefined}>目前任務</QueryLink>
-          <Link className="hv2-navlink" href="/components">投影片教材</Link>
+          <SlidesLink />
           <Link className="hv2-login" href="/login">登入</Link>
         </nav>
       </header>
@@ -809,7 +820,7 @@ function TaskScreen({ model }: { model: HomeModel }) {
   );
 }
 
-export function KnowledgeHome({ model, state }: { model: HomeModel; state: HomeState }) {
+export function KnowledgeHome({ model, state, base = "/" }: { model: HomeModel; state: HomeState; base?: string }) {
   const [live, setLive] = useState(state);
   useEffect(() => {
     setLive(state);
@@ -833,8 +844,10 @@ export function KnowledgeHome({ model, state }: { model: HomeModel; state: HomeS
     return () => window.removeEventListener("popstate", onPop);
   }, [model]);
   return (
-    <GoContext.Provider value={go}>
-      {live.task ? <TaskScreen model={model} /> : <MapScreen model={model} state={live} />}
-    </GoContext.Provider>
+    <BaseContext.Provider value={base}>
+      <GoContext.Provider value={go}>
+        {live.task ? <TaskScreen model={model} /> : <MapScreen model={model} state={live} />}
+      </GoContext.Provider>
+    </BaseContext.Provider>
   );
 }

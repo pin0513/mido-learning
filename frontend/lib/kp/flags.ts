@@ -20,6 +20,13 @@
  *   只有 KP_ENABLED 也是 "true" 時才算打開。只設這一個時，首頁維持原樣，/city-home 是 404。
  *   首頁每次請求讀，這個旗標本身改完重啟行程即可。
  *
+ * KP_LANDING_ENABLED：三分天下首頁（刊物、本質知識、投影片教材三個入口）。每次請求讀取，預設關。
+ *   只有 KP_ENABLED 與 KP_HOME_ENABLED 也是 "true" 時才算打開。這個旗標本身是 middleware 每次請求讀的改寫，重啟行程即可。
+ *   打開時 / 改寫到 /home-landing（網址仍是 /），學門總圖搬到 lib/kp/landing.ts 的 KP_DISCIPLINE_HOME_PATH，
+ *   舊的 /?d=…、/?view=task 與 /city-home 用 308 轉到新網址。
+ *   關的時候一切和沒有這個旗標時一樣：/ 是學門總圖，新網址不做任何事，/home-landing 是 404。
+ *   正式站要 Paul 本人說「發」才打開。
+ *
  * KP_INCLUDE_DRAFTS：哪些知識點會被生成成靜態頁（next build / next dev 時讀）。
  *   未設定則只有 status: published。改這個值必須重新 build。
  *   上面列的請求時清單頁與 /kp/index.json 每次請求也會讀它（visibleCatalog 的預設值），
@@ -73,6 +80,10 @@ export function isKpEnabled(): boolean {
 
 export function isKpHomeEnabled(): boolean {
   return isKpEnabled() && process.env.KP_HOME_ENABLED === "true";
+}
+
+export function isLandingEnabled(): boolean {
+  return isKpHomeEnabled() && process.env.KP_LANDING_ENABLED === "true";
 }
 
 export function isSoftSkillsEnabled(): boolean {
