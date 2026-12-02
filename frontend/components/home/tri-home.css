@@ -1,0 +1,174 @@
+/* 三分天下首頁（components/home/TriHome.tsx）。照 home-B2 繪本風預覽稿，全部收在 .tri 底下，不影響別的頁面。 */
+.tri{
+  --ground:#fbf3e4; --paper:#fffaf0; --ink:#26302b; --ink-2:#4b5650; --muted:#667068;
+  --green:#2f5d4a; --green-2:#24483a; --coral:#f06a3f; --coral-deep:#a83a0f; --sky:#dcebf2; --butter:#f6d98a; --butter-2:#fbeab8; --mint:#e1eddc; --line:#ecdcb9;
+  --sans:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --round:var(--font-nunito),"Nunito","Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+  --wrap:1200px; --m:clamp(20px,4vw,48px);
+  --t-small:.9375rem; --t-body:1.0625rem; --t-lead:clamp(1.125rem,1rem + .5vw,1.3125rem); --t-h2:clamp(1.75rem,1.2rem + 2vw,2.75rem); --t-display:clamp(2.5rem,1.4rem + 4.2vw,4.5rem);
+  --shadow:0 2px 0 rgba(38,48,43,.08),0 24px 40px -28px rgba(38,48,43,.35);
+}
+.tri *,.tri *::before,.tri *::after{box-sizing:border-box}
+.tri{min-height:100vh;margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:var(--t-body);line-height:1.75;line-break:strict;overflow-x:clip}
+.tri img{display:block;max-width:100%;height:auto}
+.tri h1,.tri h2,.tri h3,.tri p,.tri ul,.tri ol,.tri figure{margin:0}
+.tri h1,.tri h2,.tri h3{line-height:1.3;font-weight:900;text-wrap:balance;color:var(--green-2)}
+.tri p{text-wrap:pretty}
+.tri a{color:inherit}
+.tri :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
+.tri .wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--m)}
+.tri .en{font-family:var(--round);letter-spacing:.02em}
+.tri .top{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding-block:var(--s2)}
+.tri .brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;font-weight:900;font-size:1.25rem;color:var(--green-2);white-space:nowrap}
+.tri .nav{display:flex;align-items:center;gap:var(--s1)}
+.tri .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:var(--t-small);white-space:nowrap;transition:background-color .2s}
+.tri .nav a:hover{background:rgba(47,93,74,.1)}
+.tri .nav .login{background:var(--paper);box-shadow:0 2px 0 rgba(38,48,43,.12),0 8px 18px -10px rgba(38,48,43,.35)}
+.tri .m-login{display:none}
+.tri .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 var(--s4);border-radius:999px;border:2px solid transparent;font:inherit;font-weight:900;font-size:1.125rem;text-decoration:none;white-space:nowrap;transition:transform .2s,background-color .2s}
+.tri a.btn:hover{transform:translateY(-2px)}
+.tri .btn-coral{background:var(--coral);color:#2a1308;box-shadow:0 4px 0 #b9441f}
+.tri .btn-green{background:var(--green);color:#fff;box-shadow:0 4px 0 var(--green-2)}
+.tri .btn-ghost{border-color:currentColor;background:transparent}
+.tri .btn-soon{background:#f6e7c0;color:#6b5a2c;border:2px dashed #cdb67a;cursor:not-allowed;box-shadow:none}
+.tri .pill{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 16px;border-radius:999px;font-weight:700;font-size:var(--t-small);white-space:nowrap}
+.tri .pill-dash{border:2px dashed var(--coral-deep);color:var(--coral-deep)}
+.tri .pill-green{background:var(--green);color:#fff}
+.tri .pill-butter{background:var(--butter-2);color:var(--ink)}
+.tri .shot{border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.06),0 20px 40px -22px rgba(36,72,58,.55)}
+.tri .shot .bar{display:flex;align-items:center;gap:6px;height:30px;padding-inline:14px;background:#efe6d2}
+.tri .shot .bar i{width:9px;height:9px;border-radius:50%;background:#cdbf9f}
+.tri .shot .bar span{margin-left:8px;font-size:.8125rem;line-height:1;color:#5d5a4e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tri .shot img{width:100%}
+.tri .chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.tri .chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;font-size:var(--t-small);font-weight:700;white-space:nowrap}
+.tri .chip i{width:10px;height:10px;border-radius:50%;flex:none}
+.tri /* intro */
+.intro{padding-block:var(--s5) var(--s4)}
+.tri .intro h1{font-size:var(--t-h2);max-width:20em}
+.tri .intro p{font-size:var(--t-lead);color:var(--ink-2);margin-top:var(--s1);max-width:34em}
+.tri /* bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3);padding-bottom:var(--s7)}
+.tri .tile{border-radius:32px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:var(--shadow)}
+.tri .tile .body{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s2)}
+.tri .t-mag{grid-column:1/8;grid-row:1/3;background:var(--paper)}
+.tri .t-mag .body{padding:var(--s5) var(--s5) var(--s3)}
+.tri .t-mag h2{font-size:var(--t-display);line-height:1.2}
+.tri .t-mag .for{font-size:var(--t-lead);font-weight:700;color:var(--green)}
+.tri .t-mag .lead{color:var(--ink-2);max-width:30em}
+.tri .readers{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.tri .reader{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 6px;border-radius:999px;background:var(--ground);font-weight:700;font-size:var(--t-small);white-space:nowrap}
+.tri .av{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;font:800 1rem/1 var(--round);color:var(--green-2)}
+.tri .av.ian{background:var(--sky)}
+.tri .av.justin{background:var(--butter)}
+.tri .av.visitor{background:var(--mint)}
+.tri .flow{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1)}
+.tri .flow .step{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:20px;border:2px solid var(--line);background:var(--paper);font-weight:700;font-size:var(--t-small);white-space:nowrap}
+.tri .flow .step.first{background:var(--coral);border-color:var(--coral);color:#2a1308}
+.tri .flow svg{flex:none;color:var(--coral-deep)}
+.tri .soon{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);margin-top:var(--s1)}
+.tri .soon small{font-size:var(--t-small);color:var(--muted)}
+.tri .t-mag figure{margin:auto var(--s3) var(--s3);padding-top:var(--s2)}
+.tri .t-mag figure img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 42%;border-radius:24px}
+.tri .t-mag figcaption{margin-top:var(--s1);padding-inline:var(--s1);font-size:.875rem;color:var(--muted)}
+.tri .t-kp{grid-column:8/13;background:var(--green);color:#f7f1e2}
+.tri .t-kp .body{padding:var(--s4) var(--s4) var(--s3)}
+.tri .t-kp h2{font-size:var(--t-h2);color:#fff}
+.tri .t-kp .lead{color:#dfe8da}
+.tri .facts{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:var(--t-small);color:#dfe8da}
+.tri .facts b{font:800 1.75rem/1.2 var(--round);color:var(--butter);margin-right:6px;font-variant-numeric:tabular-nums}
+.tri .t-kp .art{height:240px;background:var(--paper)}
+.tri .t-kp .art img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.tri .t-sl{grid-column:8/13;background:var(--sky)}
+.tri .t-sl .body{padding:var(--s4) var(--s4) var(--s3)}
+.tri .t-sl h2{font-size:clamp(1.5rem,1.1rem + 1.4vw,2.125rem);display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);align-items:center}
+.tri .t-sl .lead{color:#2f4350}
+.tri .t-sl .art{height:170px;margin-inline:var(--s4);border-radius:16px 16px 0 0;overflow:hidden;background:#fff}
+.tri .t-sl .art img{width:100%;height:100%;object-fit:cover;object-position:top}
+.tri /* sections */
+.row{padding-block:var(--s6)}
+.tri .row h2{font-size:var(--t-h2);margin-bottom:var(--s2)}
+.tri .row .sub{font-size:var(--t-lead);color:var(--ink-2);max-width:32em}
+.tri .page{margin-top:var(--s5);display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s5);padding:var(--s5);border-radius:32px;background:var(--paper);box-shadow:var(--shadow);align-items:stretch}
+.tri .sample{display:flex;flex-direction:column;gap:var(--s3);min-width:0}
+.tri .sample img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.tri .sample .head{display:flex;flex-direction:column;gap:var(--s1)}
+.tri .sample h3{font-size:clamp(1.5rem,1.2rem + 1vw,2rem)}
+.tri .sample .t-en{font-family:var(--round);font-weight:800;font-size:1.125rem;color:var(--ink-2)}
+.tri .rounds3{display:flex;flex-direction:column;gap:var(--s2);justify-content:center}
+.tri .rounds3 h3{font-size:1.25rem;margin-bottom:var(--s1)}
+.tri .rd{display:grid;grid-template-columns:48px 1fr;gap:var(--s2);align-items:start;padding:var(--s3);border-radius:24px;border:2px solid var(--line);background:var(--ground)}
+.tri .rd .ic{display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:var(--mint);color:var(--green-2)}
+.tri .rd:nth-of-type(2) .ic{background:var(--butter-2)}
+.tri .rd:nth-of-type(3) .ic{background:var(--sky)}
+.tri .rd b{display:block;font-size:1.125rem;font-weight:900;color:var(--green-2)}
+.tri .rd span{display:block;font-size:var(--t-small);color:var(--ink-2);line-height:1.7}
+.tri .feat{margin-top:var(--s4)}
+.tri .feat p{font-size:var(--t-small);font-weight:700;color:var(--muted);margin-bottom:var(--s1)}
+.tri .feat .chip{background:var(--paper);border:2px solid var(--line)}
+.tri .r-kp{background:var(--green);color:#f7f1e2;border-radius:48px}
+.tri .r-kp{margin-bottom:var(--s3)}
+.tri .r-kp h2{color:#fff}
+.tri .r-kp .sub{color:#dfe8da}
+.tri .stage{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2);margin-top:var(--s4)}
+.tri .stage div{background:var(--green-2);border-radius:24px;padding:var(--s2) var(--s3)}
+.tri .stage b{display:block;font:800 2.25rem/1.2 var(--round);color:var(--butter);font-variant-numeric:tabular-nums}
+.tri .stage span{font-size:var(--t-small);color:#dfe8da}
+.tri .r-kp .chips{margin-top:var(--s4)}
+.tri .r-kp .chip{background:var(--green-2);color:#f7f1e2;border:1px solid #3d6b57}
+.tri .two{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s5)}
+.tri .r-kp figcaption{font-size:var(--t-small);color:#dfe8da;margin-top:var(--s1)}
+.tri .r-kp .cta{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s5)}
+.tri .r-sl .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s5);align-items:center}
+.tri .r-sl h2{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);align-items:center;font-size:clamp(1.5rem,1.1rem + 1.4vw,2.125rem)}
+.tri .r-sl .chips{margin-block:var(--s3)}
+.tri .r-sl .chip{background:var(--sky);color:#1f3a4a}
+.tri .foot{padding-block:var(--s5);font-size:var(--t-small);color:var(--muted)}
+.tri .foot .wrap{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);justify-content:space-between}
+.tri .r-kp + .r-sl{background:var(--ground)}
+@media (max-width:1100px){
+.tri .t-mag,.tri .t-kp,.tri .t-sl{grid-column:1/-1;grid-row:auto}
+.tri .t-kp .art{height:320px}
+.tri .t-sl .art{height:220px}
+.tri .page{grid-template-columns:1fr}
+}
+
+@media (max-width:900px){
+.tri .two,.tri .r-sl .grid{grid-template-columns:1fr}
+.tri .stage{grid-template-columns:1fr 1fr}
+}
+
+@media (max-width:760px){
+.tri .top{flex-wrap:wrap;row-gap:var(--s1)}
+.tri .nav{width:100%;order:3;justify-content:space-between;gap:4px}
+.tri .nav a{flex:1;justify-content:center;padding:0 8px}
+.tri .nav .login{display:none}
+.tri .m-login{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--paper);box-shadow:0 2px 0 rgba(38,48,43,.12),0 8px 18px -10px rgba(38,48,43,.35);text-decoration:none;font-weight:700;font-size:var(--t-small)}
+}
+
+@media (max-width:560px){
+.tri .intro{padding-block:var(--s4) var(--s3)}
+.tri .tile{border-radius:24px}
+.tri .t-mag .body{padding:var(--s4) var(--s3) var(--s2)}
+.tri .t-kp .body,.tri .t-sl .body{padding:var(--s4) var(--s3) var(--s3)}
+.tri .t-mag figure{margin:auto var(--s2) var(--s2)}
+.tri .flow{flex-wrap:nowrap;gap:4px}
+.tri .flow .step{padding:0 12px;border-radius:16px}
+.tri .flow svg{width:16px;height:16px}
+.tri .btn{width:100%}
+.tri .soon{width:100%}
+.tri .t-kp .art{height:240px}
+.tri .t-sl .art{height:160px;margin-inline:var(--s3)}
+.tri .bento{gap:var(--s2);padding-bottom:var(--s6)}
+.tri .row{padding-block:var(--s5)}
+.tri .page{padding:var(--s3);border-radius:24px;gap:var(--s4)}
+.tri .rd{padding:var(--s2);grid-template-columns:40px 1fr}
+.tri .rd .ic{width:40px;height:40px;border-radius:12px}
+.tri .r-kp{border-radius:32px}
+.tri .stage{gap:var(--s1)}
+.tri .stage div{padding:var(--s2)}
+}
+
+@media (prefers-reduced-motion:reduce){.tri *{transition:none!important;scroll-behavior:auto!important}}
+

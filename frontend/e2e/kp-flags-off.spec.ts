@@ -1,10 +1,11 @@
 import { test, expect } from "@playwright/test";
+import { KP_DISCIPLINE_HOME_PATH, LANDING_INTERNAL_PATH } from "../lib/kp/landing";
 
 /**
  * 同一份 build、不帶 KP_ENABLED / KP_HOME_ENABLED。
  * 不帶 KP_ENABLED / KP_HOME_ENABLED。只開首頁旗標也不算打開。
  */
-const CLOSED = ["/city-home", "/kp", "/kp/map", "/kp/index.json"];
+const CLOSED = ["/city-home", "/kp", "/kp/map", "/kp/index.json", LANDING_INTERNAL_PATH, KP_DISCIPLINE_HOME_PATH];
 
 test.describe("旗標關閉", () => {
   test("首頁是舊版，導覽沒有知識地圖", async ({ page }) => {

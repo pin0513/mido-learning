@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { KP_DISCIPLINE_HOME_PATH, LANDING_INTERNAL_PATH } from "../lib/kp/landing";
 
 /**
  * 學門總圖。只在 KP_HOME_ENABLED=true 的行程跑（E2E_CITY_HOME=1）。
@@ -254,5 +255,25 @@ test.describe("學門總圖", () => {
     await expect(detail).toContainText("想一想：一件事要拆到多小，才知道明天就能開始做？");
     const inside = await detail.evaluate((node) => Boolean(node.closest("[data-testid='home-diagram']")));
     expect(inside).toBe(true);
+  });
+});
+
+test.describe("三分天下首頁的旗標關著", () => {
+  test.beforeEach(() => {
+    test.skip(!process.env.E2E_CITY_HOME, "KP_HOME_ENABLED 沒開");
+  });
+
+  test("學門總圖留在 /，新網址與內部頁都是 404，連結一個字都不變", async ({ page, request }) => {
+    for (const path of [KP_DISCIPLINE_HOME_PATH, LANDING_INTERNAL_PATH]) {
+      expect((await request.get(path, { maxRedirects: 0 })).status(), path).toBe(404);
+    }
+    const old = await request.get("/?d=math", { maxRedirects: 0 });
+    expect(old.status()).toBe(200);
+    await page.goto("/");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("先選學門，再從上往下看");
+    await expect(page.getByRole("link", { name: "數學" })).toHaveAttribute("href", "/?d=math");
+    await expect(page.getByRole("link", { name: "投影片教材" })).toHaveAttribute("href", "/components");
+    await expect(page.locator(`a[href^="${KP_DISCIPLINE_HOME_PATH}"]`)).toHaveCount(0);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /^https?:\/\/[^/]+\/?$/);
   });
 });

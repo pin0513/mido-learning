@@ -694,6 +694,14 @@ jobs:
             fi
           fi
           fetch "/kp-v2/zh.zhuyin/es" /dev/null 404
+          # 三分天下首頁（KP_LANDING_ENABLED）。關著時 / 仍是學門總圖，新網址與內部頁都是 404，舊連結不轉址。
+          fetch "/home-landing" /dev/null 404
+          if [ "$(flag KP_HOME_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && [ "$(flag KP_LANDING_ENABLED "$KP_RUNTIME_FLAGS")" != true ]; then
+            grep -F "先選學門，再從上往下看" /tmp/prod-home.html >/dev/null || { echo "/ should still be the discipline home while KP_LANDING_ENABLED is off"; exit 1; }
+            if grep -F "先挑一扇門" /tmp/prod-home.html >/dev/null; then echo "/ shows the landing page while KP_LANDING_ENABLED is off"; exit 1; fi
+            fetch "/kp/start" /dev/null 404
+            fetch "/?d=math" /dev/null 200
+          fi
           if [ "$(flag KP_ENABLED "$KP_RUNTIME_FLAGS")" = true ]; then
             fetch "/kp/ph.cause/es" /tmp/prod-cause.html
             fetch "/kp/ph.counterfact/jh" /tmp/prod-counterfact.html
@@ -791,3 +799,51 @@ jobs:
           cross /kp/ma.data/es /kp/sk.rootcause/sh KP_SOFTSKILLS_ENABLED seq
           cross /kp/sk.present/sh /kp/zh.explain/sh KP_YUWEN_ENABLED related
           cross /kp/zh.editing/uni /kp/sk.feedback/sh KP_SOFTSKILLS_ENABLED related
+
+      # 三分天下首頁：正式的 KP_RUNTIME_FLAGS 再加 KP_LANDING_ENABLED=true。只在這個 smoke 容器裡開，不改正式旗標。
+      # 確認 standalone image 帶得到 content/（/home-landing 在請求時讀目錄），/ 是三扇門，學門總圖搬到 /kp/start，舊連結 308。
+      # 學門總圖的網址定案後（lib/kp/landing.ts 的 KP_DISCIPLINE_HOME_PATH），改下面的 DISCIPLINE_HOME。
+      - name: Run image with the landing flag
+        run: |
+          set -euo pipefail
+          KP_RUNTIME_FLAGS="$(node frontend/scripts/kp-deploy-flags.mjs KP_RUNTIME_FLAGS)"
+          DISCIPLINE_HOME=/kp/start
+          grep -F "export const KP_DISCIPLINE_HOME_PATH = \"${DISCIPLINE_HOME}\";" frontend/lib/kp/landing.ts >/dev/null || { echo "DISCIPLINE_HOME here must match KP_DISCIPLINE_HOME_PATH"; exit 1; }
+          kp_env_args=()
+          for pair in ${KP_RUNTIME_FLAGS//,/ }; do
+            case "$pair" in KP_LANDING_ENABLED=*) ;; *) kp_env_args+=(-e "$pair") ;; esac
+          done
+          docker run -d --name kp-image-landing -p 3007:3000 "${kp_env_args[@]}" -e KP_LANDING_ENABLED=true mido-frontend-smoke
+          cleanup() {
+            status=$?
+            if [ "$status" -ne 0 ]; then
+              echo "----- landing container logs -----"
+              docker logs kp-image-landing >&2 || true
+            fi
+            docker rm -f kp-image-landing >/dev/null 2>&1 || true
+            exit "$status"
+          }
+          trap cleanup EXIT
+          ready=0
+          for _ in $(seq 1 30); do
+            if curl -sf -o /dev/null http://127.0.0.1:3007/; then ready=1; break; fi
+            sleep 2
+          done
+          [ "$ready" -eq 1 ] || { echo "landing image did not become ready"; exit 1; }
+          status_of() { curl -sS -o /dev/null -w '%{http_code}' "http://127.0.0.1:3007$1"; }
+          location_of() { curl -sS -o /dev/null -w '%{redirect_url}' "http://127.0.0.1:3007$1" | sed 's#^https\?://[^/]*##'; }
+          curl -sf http://127.0.0.1:3007/ > /tmp/landing-home.html
+          grep -F "想學點什麼？先挑一扇門" /tmp/landing-home.html >/dev/null || { echo "/ should be the landing page"; exit 1; }
+          grep -F "即將推出" /tmp/landing-home.html >/dev/null || { echo "the publication button should say 即將推出"; exit 1; }
+          if grep -F 'href="/mag' /tmp/landing-home.html >/dev/null; then echo "the landing page must not link /mag yet"; exit 1; fi
+          grep -F "href=\"${DISCIPLINE_HOME}\"" /tmp/landing-home.html >/dev/null || { echo "the landing page should link ${DISCIPLINE_HOME}"; exit 1; }
+          if grep -E '城市|街道|市區|地標|廣場|環路' /tmp/landing-home.html >/dev/null; then echo "landing page contains urban wording"; exit 1; fi
+          [ "$(status_of "${DISCIPLINE_HOME}")" = 200 ] || { echo "${DISCIPLINE_HOME} should be 200"; exit 1; }
+          curl -sf "http://127.0.0.1:3007${DISCIPLINE_HOME}?d=math" | grep -F "先選學門，再從上往下看" >/dev/null || { echo "${DISCIPLINE_HOME} should be the discipline home"; exit 1; }
+          for pair in "/?d=math|${DISCIPLINE_HOME}?d=math" "/?view=task|${DISCIPLINE_HOME}?view=task" "/city-home|${DISCIPLINE_HOME}"; do
+            from="${pair%%|*}" to="${pair#*|}"
+            [ "$(status_of "$from")" = 308 ] || { echo "${from} should be 308"; exit 1; }
+            [ "$(location_of "$from")" = "$to" ] || { echo "${from} should redirect to ${to}, got $(location_of "$from")"; exit 1; }
+          done
+          [ "$(status_of /home-landing)" = 404 ] || { echo "/home-landing should be 404"; exit 1; }
+          curl -sf http://127.0.0.1:3007/sitemap.xml | grep -F "${DISCIPLINE_HOME}</loc>" >/dev/null || { echo "sitemap should list ${DISCIPLINE_HOME}"; exit 1; }
