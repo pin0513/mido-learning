@@ -7,10 +7,13 @@ import { KP_SITE_ORIGIN } from "@/lib/kp/routes";
 
 export const dynamic = "force-dynamic";
 
-/** 只列知識地圖。KP_ENABLED 關掉時是空的，草稿永遠不列。三分天下首頁打開時，加上學門總圖的新網址。 */
+const MAG_PATHS = ["/mag", "/mag/wright", "/mag/apple", "/mag/musk"];
+
+/** 兒童雙語刊物（public/mag）固定列出；其餘只列知識地圖。KP_ENABLED 關掉時沒有知識地圖網址，草稿永遠不列。三分天下首頁打開時，加上學門總圖的新網址。 */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await headers();
-  if (!isKpEnabled()) return [];
+  const mag = MAG_PATHS.map((path) => ({ url: `${KP_SITE_ORIGIN}${path}` }));
+  if (!isKpEnabled()) return mag;
   const entries = kpSitemapEntries.filter((entry) => {
     if (!isSoftSkillsEnabled() && isSoftSkillsSitemapPath(entry.path)) return false;
     if (!isYuwenEnabled() && isLanguageSitemapPath(entry.path)) return false;
@@ -21,8 +24,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${KP_SITE_ORIGIN}${entry.path}`,
     lastModified: entry.lastModified,
   }));
-  if (!isLandingEnabled()) return listed;
-  return [{ url: `${KP_SITE_ORIGIN}${KP_DISCIPLINE_HOME_PATH}` }, ...listed];
+  const rest = isLandingEnabled()
+    ? [{ url: `${KP_SITE_ORIGIN}${KP_DISCIPLINE_HOME_PATH}` }, ...listed]
+    : listed;
+  return [...mag, ...rest];
 }
 
 function isSoftSkillsSitemapPath(path: string): boolean {
