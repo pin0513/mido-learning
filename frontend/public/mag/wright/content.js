@@ -1,4 +1,4 @@
-/* 第 1 篇：萊特兄弟（正式草稿）
+/* 第 1 篇：萊特兄弟
    每一句事實的出處見 FACTCHECK.md；src 數字對應下方 sources。
    原則：不編對話、不編心情；推測一律放在 {t:'guess'} 區塊並標「推測」。 */
 window.MAG_CONTENT = {

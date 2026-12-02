@@ -1,4 +1,4 @@
-/* 第 2 篇：從 iPhone 到賈伯斯與 Apple（正式草稿）
+/* 第 2 篇：從 iPhone 到賈伯斯與 Apple
    每一句事實的出處見 FACTCHECK.md；src 數字對應下方 sources。
    原則：不編對話、不編心情；推測一律放在 {t:'guess'} 區塊並標「推測」。 */
 window.MAG_CONTENT = {
