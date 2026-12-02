@@ -15,6 +15,9 @@ test("deploy-frontend.yml 的 KP_BUILD_FLAGS、KP_RUNTIME_FLAGS 讀得到，列�
   // 正式站開 V2（docs/kp-db-restructure.md 第 17.7 節，I-PING 2026-11-05）。
   assert.equal(flagEnv(readFlags(source, "KP_BUILD_FLAGS")).KP_DETAIL_V2_ENABLED, "true");
   assert.equal(flagEnv(readFlags(source, "KP_RUNTIME_FLAGS")).KP_DETAIL_V2_ENABLED, "true");
+  // 正式站開社會（docs/kp-db-restructure.md 第 17.8 節，Paul 2026-12-02）。
+  assert.equal(flagEnv(readFlags(source, "KP_BUILD_FLAGS")).KP_SOCIETY_ENABLED, "true");
+  assert.equal(flagEnv(readFlags(source, "KP_RUNTIME_FLAGS")).KP_SOCIETY_ENABLED, "true");
 });
 
 test("讀不到、重複或格式不對就報錯，不回傳空字串", () => {
