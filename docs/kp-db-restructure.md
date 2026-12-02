@@ -441,3 +441,14 @@ I-PING 本人於 2026-11-05（台北時間）回覆，逐字：「開 V2 開關�
 合併並重新部署之後：middleware 把 `/kp/概念/學段` 改寫到 `/kp-v2/概念/學段`，所以 `/kp/...` 顯示 V2（側欄屬性；390px 時標題下 chips）。直連 `/kp-v2` 與 `/kp-v2/*` 仍是 404；rewrite 不會再跑一次 middleware。V2 頁裡的跨學門連結仍是 build 時的學門旗標（第 17.1 節問題 1）；這次 build 與執行時的四個學門旗標都已是 `true`，兩行仍然一致。
 
 回滾：revert 這個 PR 的 squash commit，讓 CI 重新部署；或把流量切回合併前、正在接 100% 流量的 revision `mido-learning-frontend-00235-jxt`（image tag 是當時的 main `85f52ac3ad102bbdb58209c738c14432d18a99f5`，兩行都是 `KP_DETAIL_V2_ENABLED=false`）。不要只在 Cloud Run 主控台或 `gcloud` 改環境變數。squash-merge 之前，PM 先在那個 main 打 tag `pre-kp-detail-v2-on`。
+
+### 17.8 打開 `KP_SOCIETY_ENABLED`（2026-12-02）
+
+Paul 本人於 2026-12-02 08:01（台北時間）在選擇卡上決定「learn 社會學門：開放」。
+
+`.github/workflows/deploy-frontend.yml` 的 `KP_BUILD_FLAGS` 與 `KP_RUNTIME_FLAGS` 改成同一組值。只有 `KP_SOCIETY_ENABLED` 從 `false` 改成 `true`；`KP_ENABLED`、`KP_HOME_ENABLED`、`KP_SOFTSKILLS_ENABLED`、`KP_YUWEN_ENABLED`、`KP_DETAIL_V2_ENABLED` 維持 `true`。`KP_INCLUDE_DRAFTS`、`KP_SLIDES_PREVIEW`、`KP_SLIDES_FIXTURE` 仍不設。
+
+合併並重新部署之後：法律頁（`/kp/lw.rules/es`、`/kp/lw.rights/jh`、`/kp/lw.remedy/sh`、`/kp/lw.review/uni` 等）、社會學門頁 `/kp/discipline/society`、主線 `/kp/path/lw.rights` 回 200；sitemap 列入 `/kp/lw.*`、`/kp/path/lw.*` 與學門頁。既有哲學、專案管理頁仍 200。正式站地圖在溝通與解決問題、語文也開著時是 267 個節點、55 個地標（只開社會、不開那兩個學門時是 117 個節點、33 個地標，見 `frontend/lib/content/city.test.ts`）。
+
+回滾：revert 這個 PR 的 squash commit，讓 CI 重新部署；或把流量切回合併前、正在接 100% 流量的 revision `mido-learning-frontend-00242-4j6`（來自 main `2f1808efffbfa7a892b21acfecd4d7f8a679467e` 的 Deploy Frontend run https://github.com/pin0513/mido-learning/actions/runs/43611489734 ，兩行都是 `KP_SOCIETY_ENABLED=false`）。不要只在 Cloud Run 主控台或 `gcloud` 改環境變數。squash-merge 之前，PM 先在那個 main 打 tag `pre-society-on`。
+

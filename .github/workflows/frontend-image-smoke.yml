@@ -694,16 +694,7 @@ jobs:
             fi
           fi
           fetch "/kp-v2/zh.zhuyin/es" /dev/null 404
-          if [ "$(flag KP_ENABLED "$KP_RUNTIME_FLAGS")" = true ] && [ "$(flag KP_SOCIETY_ENABLED "$KP_RUNTIME_FLAGS")" != true ]; then
-            fetch "/kp/lw.causation/uni" /dev/null 404
-            fetch "/kp/lw.crime/sh" /dev/null 404
-            fetch "/kp/lw.fault/es" /dev/null 404
-            fetch "/kp/lw.contract/jh" /dev/null 404
-            fetch "/kp/lw.rules/es" /dev/null 404
-            fetch "/kp/lw.rights/jh" /dev/null 404
-            fetch "/kp/lw.remedy/sh" /dev/null 404
-            fetch "/kp/lw.review/uni" /dev/null 404
-            fetch "/kp/discipline/society" /dev/null 404
+          if [ "$(flag KP_ENABLED "$KP_RUNTIME_FLAGS")" = true ]; then
             fetch "/kp/ph.cause/es" /tmp/prod-cause.html
             fetch "/kp/ph.counterfact/jh" /tmp/prod-counterfact.html
             fetch "/kp/ph.norm/sh" /tmp/prod-norm.html
@@ -711,6 +702,47 @@ jobs:
             fetch "/kp/ph.doallow/jh" /tmp/prod-doallow.html
             fetch "/kp/ph.moralluck/uni" /tmp/prod-moralluck.html
             fetch "/kp/ph.freewill/sh" /tmp/prod-freewill.html
+            fetch "/kp/pm.roles/es" /tmp/prod-roles.html
+            fetch "/kp/pm.leader/es" /tmp/prod-leader.html
+            fetch "/kp/pm.captain/es" /tmp/prod-captain.html
+            if [ "$(flag KP_SOCIETY_ENABLED "$KP_RUNTIME_FLAGS")" = true ]; then
+              fetch "/kp/lw.causation/uni" /tmp/prod-causation.html
+              fetch "/kp/lw.crime/sh" /tmp/prod-crime.html
+              fetch "/kp/lw.fault/es" /tmp/prod-fault.html
+              fetch "/kp/lw.contract/jh" /tmp/prod-contract.html
+              fetch "/kp/lw.rules/es" /tmp/prod-rules.html
+              fetch "/kp/lw.rights/jh" /tmp/prod-rights.html
+              fetch "/kp/lw.remedy/sh" /tmp/prod-remedy.html
+              fetch "/kp/lw.review/uni" /tmp/prod-review.html
+              fetch "/kp/discipline/society" /tmp/prod-society.html
+              fetch "/kp/path/lw.rights" /tmp/prod-path-rights.html
+              if ! curl -sf http://127.0.0.1:3006/sitemap.xml | grep -F "/kp/lw." >/dev/null; then
+                echo "sitemap missing /kp/lw. while society is on"
+                exit 1
+              fi
+              if ! curl -sf http://127.0.0.1:3006/sitemap.xml | grep -F "/kp/path/lw." >/dev/null; then
+                echo "sitemap missing /kp/path/lw. while society is on"
+                exit 1
+              fi
+              if ! curl -sf http://127.0.0.1:3006/sitemap.xml | grep -F "/kp/discipline/society" >/dev/null; then
+                echo "sitemap missing /kp/discipline/society while society is on"
+                exit 1
+              fi
+            else
+              fetch "/kp/lw.causation/uni" /dev/null 404
+              fetch "/kp/lw.crime/sh" /dev/null 404
+              fetch "/kp/lw.fault/es" /dev/null 404
+              fetch "/kp/lw.contract/jh" /dev/null 404
+              fetch "/kp/lw.rules/es" /dev/null 404
+              fetch "/kp/lw.rights/jh" /dev/null 404
+              fetch "/kp/lw.remedy/sh" /dev/null 404
+              fetch "/kp/lw.review/uni" /dev/null 404
+              fetch "/kp/discipline/society" /dev/null 404
+              if curl -sf http://127.0.0.1:3006/sitemap.xml | grep -F "/kp/lw." >/dev/null; then
+                echo "sitemap lists lw while society is unset"
+                exit 1
+              fi
+            fi
           fi
           if [ "$(flag KP_ENABLED "$KP_RUNTIME_FLAGS")" = true ]; then
             fetch "/kp/pm.breakdown/es" /tmp/prod-breakdown.html
