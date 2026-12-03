@@ -32,7 +32,7 @@
   }
   function renderSources(){
     const s = $('#mag-src'); if(!s) return;
-    s.innerHTML = C.sources.map(x => `<li id="src-${x.n}"><span class="n">${x.n}</span><span class="t">${x.t}<br><a href="${x.u}" target="_blank" rel="noopener">${x.u.replace(/^https?:\/\/(www\d?\.)?/,'')}</a></span></li>`).join('');
+    s.innerHTML = C.sources.map(x => `<li id="src-${x.n}"><span class="n">${x.n}</span><span class="t">${x.t}<br><a href="${x.u}" target="_blank" rel="noopener">${x.u.replace(/^https?:\/\/(www\d?\.)?/,'')}</a>${x.u2?` <a href="${x.u2}" target="_blank" rel="noopener">（存檔版）</a>`:''}</span></li>`).join('');
   }
   function renderWords(){
     const box = $('#fb-words'); if(!box) return;
