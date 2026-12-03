@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
     return [
       // POC: /family-kanban 直接服務 public 靜態 mockup（家庭儀表板，尚未串接 API）
       { source: "/family-kanban", destination: "/family-kanban/index.html" },
+      // 兒童雙語刊物：public/mag 下的靜態 HTML。目錄網址不會自動找 index.html，所以逐一改寫。
+      // 結尾斜線由 Next 預設轉成不帶斜線（308），所以靜態頁裡的資源一律用 /mag/<slug>/ 開頭的絕對路徑。
+      { source: "/mag", destination: "/mag/index.html" },
+      { source: "/mag/:slug(wright|apple|musk)", destination: "/mag/:slug/index.html" },
     ];
   },
 };

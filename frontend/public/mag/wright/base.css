@@ -1,0 +1,9 @@
+/* 三輪閱讀：只顯示對應語言（所有方向共用） */
+body[data-round="1"] .en{display:none!important}
+body[data-round="3"] .zh{display:none!important}
+w{cursor:pointer}
+[hidden]{display:none!important}
+w{white-space:nowrap}
+.fl rect,.fl ellipse{fill:var(--fl-fill,#fffdf8)}
+.fl line,.fl path{fill:none}
+.fl *{stroke:var(--fl-ink,#1d1c1a);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}

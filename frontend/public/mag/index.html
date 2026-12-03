@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100x學習天地｜給 Ian 和 Justin 的雙語小刊物</title>
+<meta name="description" content="人物傳記和科學小故事，中文、中英對照、全英文三種讀法。網站先讀，PDF 備份。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Nunito:wght@700;800&display=swap">
+<style>
+:root{--ground:#fbf3e4;--paper:#fffaf0;--ink:#26302b;--ink-2:#4b5650;--muted:#667068;--green:#2f5d4a;--green-2:#24483a;--coral:#f06a3f;--coral-deep:#a83a0f;--butter-2:#fbeab8;
+--sans:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--round:"Nunito","Noto Sans TC",system-ui,sans-serif;--m:clamp(20px,5vw,40px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.75;line-break:strict;overflow-x:clip}
+h1,h2,p{margin:0} a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:var(--m)}
+.top{display:flex;align-items:center;gap:12px;padding-block:16px;font-weight:900;font-size:1.25rem;color:var(--green-2)}
+.top svg{flex:none}
+.hero{padding-block:24px 40px;text-align:center}
+.hero h1{font-weight:900;font-size:clamp(2rem,1.2rem + 3.6vw,3.25rem);line-height:1.3;color:var(--green-2);text-wrap:balance}
+.hero p{margin:16px auto 0;max-width:32em;font-size:clamp(1.0625rem,1rem + .4vw,1.25rem);color:var(--ink-2);text-wrap:balance}
+.hero .tagline{margin-top:8px;font-weight:800;font-size:clamp(1.125rem,1rem + .6vw,1.375rem);color:var(--green-2);text-wrap:balance}
+.how{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+.how span{display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border-radius:999px;background:var(--butter-2);font-weight:700;font-size:.9375rem}
+.list{display:grid;gap:32px;padding-bottom:56px}
+.card{display:grid;grid-template-columns:1fr;overflow:hidden;border-radius:32px;background:var(--paper);box-shadow:0 2px 0 rgba(38,48,43,.08),0 24px 40px -28px rgba(38,48,43,.35)}
+.card .pic{display:block;aspect-ratio:4/3;overflow:hidden;background:#efe3cb}
+.card .pic img{display:block;width:100%;height:100%;object-fit:cover}
+.txt{padding:24px clamp(20px,4vw,40px) 32px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;font-size:.9rem;white-space:nowrap}
+.chip.no{background:var(--coral);color:#2a1308}
+h2{font-weight:900;font-size:clamp(1.5rem,1.15rem + 1.5vw,2.125rem);line-height:1.35;color:var(--green-2);text-wrap:balance}
+h2 a{text-decoration:none} h2 a:hover{text-decoration:underline;text-underline-offset:6px}
+h2 .en{display:block;margin-top:4px;font:700 clamp(1rem,.95rem + .3vw,1.125rem)/1.4 var(--round);color:var(--ink-2)}
+.deck{color:var(--ink-2)}
+.pic-note{font-size:.8125rem;line-height:1.5;color:var(--muted)}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--coral);color:#2a1308;font-weight:900;font-size:1.0625rem;text-decoration:none;box-shadow:0 2px 0 rgba(38,48,43,.2)}
+.go:hover{filter:brightness(1.05)}
+.pdfs{width:100%;margin-top:4px;font-size:.9375rem}
+.pdfs summary{display:flex;align-items:center;min-height:44px;cursor:pointer;font-weight:700;color:var(--green)}
+.pdfrow{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding-block:2px}
+.pdfrow b{min-width:4.5em}
+.pdfrow a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-weight:700;text-underline-offset:5px}
+.foot{padding-block:24px 48px;text-align:center;font-size:.875rem;line-height:1.7;color:var(--muted)}
+.foot a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:860px){
+  .card{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+  .card .pic{aspect-ratio:auto;min-height:100%}
+  .card:nth-child(even) .pic{order:2}
+  .txt{justify-content:center;padding-block:40px}
+}
+@media (prefers-reduced-motion:no-preference){.go,.card{transition:transform .15s ease,filter .15s}.go:hover{transform:translateY(-1px)}}
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#2f5d4a"/><path d="M9 22c4-9 10-11 18-9-2 8-8 12-18 9z" fill="#fbf3e4"/><circle cx="25" cy="12" r="3" fill="#f06a3f"/></svg>
+  <span>100x學習天地</span>
+</header>
+<main>
+  <section class="hero wrap">
+    <h1>100x學習天地</h1>
+    <p class="tagline">給 Ian 和 Justin 的雙語小刊物</p>
+    <p>人物傳記和科學小故事。每一篇都可以用中文、中英對照、全英文三種方式讀；點不認識的字，就會跳出解釋。</p>
+    <div class="how" aria-label="讀法"><span>① 中文</span><span>② 中英對照</span><span>③ 全英文</span></div>
+  </section>
+  <section class="wrap list" aria-label="文章列表">
+    <article class="card">
+      <a class="pic" href="/mag/wright" tabindex="-1" aria-hidden="true"><img src="/mag/wright/hero-flyer.jpg" width="1152" height="864" alt="" loading="eager"></a>
+      <div class="txt">
+        <div class="chips"><span class="chip no">第 1 篇</span><span class="chip">人物</span><span class="chip">科學</span></div>
+        <h2><a href="/mag/wright"><span lang="zh-Hant">萊特兄弟：飛上天的 12 秒</span><span class="en" lang="en">The Wright Brothers: Twelve Seconds in the Air</span></a></h2>
+        <p class="deck">一對腳踏車店的兄弟、一次次失敗，和人類第一次有動力的飛行。</p>
+        <p class="pic-note">AI 示意插畫：1903 年萊特飛行者號停在沙丘上的發射軌道上（不是照片）</p>
+        <a class="go" href="/mag/wright">開始閱讀<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <details class="pdfs"><summary>PDF 備份（6 份）</summary><div class="pdfrow"><b>入門版</b><a href="/mag/wright/pdf/wright-beg-r1.pdf" download>中文</a><a href="/mag/wright/pdf/wright-beg-r2.pdf" download>中英對照</a><a href="/mag/wright/pdf/wright-beg-r3.pdf" download>全英文</a></div><div class="pdfrow"><b>進階版</b><a href="/mag/wright/pdf/wright-adv-r1.pdf" download>中文</a><a href="/mag/wright/pdf/wright-adv-r2.pdf" download>中英對照</a><a href="/mag/wright/pdf/wright-adv-r3.pdf" download>全英文</a></div></details>
+      </div>
+    </article>
+    <article class="card">
+      <a class="pic" href="/mag/apple" tabindex="-1" aria-hidden="true"><img src="/mag/apple/hero-apple.jpg" width="1152" height="864" alt="" loading="lazy"></a>
+      <div class="txt">
+        <div class="chips"><span class="chip no">第 2 篇</span><span class="chip">科學</span><span class="chip">人物</span></div>
+        <h2><a href="/mag/apple"><span lang="zh-Hant">從 iPhone 到賈伯斯</span><span class="en" lang="en">From iPhone to Steve Jobs</span></a></h2>
+        <p class="deck">口袋裡的電腦裡面有什麼？做出它的公司，又經歷過哪些成功和失敗？</p>
+        <p class="pic-note">AI 示意插畫：1970 年代的車庫工作桌，一邊是電路板，一邊是現代手機（不是照片）</p>
+        <a class="go" href="/mag/apple">開始閱讀<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <details class="pdfs"><summary>PDF 備份（6 份）</summary><div class="pdfrow"><b>入門版</b><a href="/mag/apple/pdf/apple-beg-r1.pdf" download>中文</a><a href="/mag/apple/pdf/apple-beg-r2.pdf" download>中英對照</a><a href="/mag/apple/pdf/apple-beg-r3.pdf" download>全英文</a></div><div class="pdfrow"><b>進階版</b><a href="/mag/apple/pdf/apple-adv-r1.pdf" download>中文</a><a href="/mag/apple/pdf/apple-adv-r2.pdf" download>中英對照</a><a href="/mag/apple/pdf/apple-adv-r3.pdf" download>全英文</a></div></details>
+      </div>
+    </article>
+    <article class="card">
+      <a class="pic" href="/mag/musk" tabindex="-1" aria-hidden="true"><img src="/mag/musk/hero-musk.jpg" width="1024" height="768" alt="" loading="lazy"></a>
+      <div class="txt">
+        <div class="chips"><span class="chip no">第 3 篇</span><span class="chip">人物傳記</span></div>
+        <h2><a href="/mag/musk"><span lang="zh-Hant">馬斯克：不用加油的車，和會回家的火箭</span><span class="en" lang="en">Elon Musk: A Car Without Gas, and a Rocket That Comes Home</span></a></h2>
+        <p class="deck">從一台 Tesla 出發，看電池、火箭，和失敗三次以後的第四次。</p>
+        <p class="pic-note">AI 插畫：海邊小屋前一台白色電動車充電，遠方一枚火箭噴著火降落（不是照片）</p>
+        <a class="go" href="/mag/musk">開始閱讀<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <details class="pdfs"><summary>PDF 備份（6 份）</summary><div class="pdfrow"><b>入門版</b><a href="/mag/musk/pdf/musk-beg-r1.pdf" download>中文</a><a href="/mag/musk/pdf/musk-beg-r2.pdf" download>中英對照</a><a href="/mag/musk/pdf/musk-beg-r3.pdf" download>全英文</a></div><div class="pdfrow"><b>進階版</b><a href="/mag/musk/pdf/musk-adv-r1.pdf" download>中文</a><a href="/mag/musk/pdf/musk-adv-r2.pdf" download>中英對照</a><a href="/mag/musk/pdf/musk-adv-r3.pdf" download>全英文</a></div></details>
+      </div>
+    </article>
+  </section>
+</main>
+<footer class="foot wrap">
+  <p>100x學習天地。插圖都是 AI 畫的，不是照片。每篇文章的事實都附出處。</p>
+  <p><a href="/">回 Mido Learning 首頁</a></p>
+</footer>
+</body>
+</html>
