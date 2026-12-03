@@ -19,7 +19,7 @@
     $('#mag-body').innerHTML = L.pages.map((pg,i) =>
       `<section class="page" aria-labelledby="pg-${i}"><p class="pg-no" aria-hidden="true">${i+1} / ${L.pages.length}</p><h2 id="pg-${i}" class="pg-h">${ZE(pg.h.zh,pg.h.en,'span')}</h2><div class="body">${pg.blocks.map(block).join('')}</div></section>`).join('');
     const t = $('#mag-think'); if(t) t.innerHTML = `<h2 class="think-h">${ZE('想一想','Think About It','span')}</h2><p class="think-sub">${ZE('沒有標準答案。挑一題，跟家人聊聊。','There is no single right answer. Pick one and talk with your family.','span')}</p><ol class="think-q">${L.think.map(q => `<li>${ZE(q.zh,q.en)}</li>`).join('')}</ol>`;
-    const sv = $('#mag-src'); if(sv) sv.innerHTML = C.sources.slice().sort((a,b)=>a.n-b.n).map(s => `<li id="src-${s.n}"><span class="sn">[${s.n}]</span> <a href="${s.u}" target="_blank" rel="noopener">${s.t}</a>${s.u2?` <a href="${s.u2}" target="_blank" rel="noopener">（存檔版）</a>`:''}</li>`).join('');
+    const sv = $('#mag-src'); if(sv) sv.innerHTML = C.sources.slice().sort((a,b)=>a.n-b.n).map(s => `<li id="src-${s.n}"><span class="sn">[${s.n}]</span> <a href="${s.u}" target="_blank" rel="noopener">${s.t}</a>${s.u2?` <a href="${s.u2}" target="_blank" rel="noopener">（存檔版）</a>`:''}${s.u3?` <a href="${s.u3}" target="_blank" rel="noopener">（科學背景 PDF）</a>`:''}</li>`).join('');
     $$('#mag-body w, #mag-think w').forEach(w => { w.tabIndex = 0; w.setAttribute('role','button'); w.setAttribute('aria-haspopup','dialog'); });
     renderWords(); closePop();
   }

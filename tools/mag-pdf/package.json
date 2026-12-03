@@ -1,0 +1,15 @@
+{
+  "name": "mag-pdf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "從 frontend/public/mag 的文章 HTML 產生可下載的 PDF（手動執行，不進 CI）",
+  "scripts": {
+    "build": "node build-pdf.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "puppeteer-core": "23.11.1"
+  }
+}
