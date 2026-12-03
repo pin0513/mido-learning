@@ -860,8 +860,11 @@ jobs:
           location_of() { curl -sS -o /dev/null -w '%{redirect_url}' "http://127.0.0.1:3007$1" | sed 's#^https\?://[^/]*##'; }
           curl -sf http://127.0.0.1:3007/ > /tmp/landing-home.html
           grep -F "想學點什麼？先挑一扇門" /tmp/landing-home.html >/dev/null || { echo "/ should be the landing page"; exit 1; }
-          grep -F "即將推出" /tmp/landing-home.html >/dev/null || { echo "the publication button should say 即將推出"; exit 1; }
-          if grep -F 'href="/mag' /tmp/landing-home.html >/dev/null; then echo "the landing page must not link /mag yet"; exit 1; fi
+          grep -F "100x學習天地" /tmp/landing-home.html >/dev/null || { echo "the publication name should be 100x學習天地"; exit 1; }
+          grep -F "看刊物" /tmp/landing-home.html >/dev/null || { echo "the publication button should say 看刊物"; exit 1; }
+          grep -F 'href="/mag"' /tmp/landing-home.html >/dev/null || { echo "the landing page should link /mag"; exit 1; }
+          if grep -F "即將推出" /tmp/landing-home.html >/dev/null; then echo "the landing page should not say 即將推出"; exit 1; fi
+          if grep -F "刊物名稱待定" /tmp/landing-home.html >/dev/null; then echo "the landing page should not say 刊物名稱待定"; exit 1; fi
           grep -F "href=\"${DISCIPLINE_HOME}\"" /tmp/landing-home.html >/dev/null || { echo "the landing page should link ${DISCIPLINE_HOME}"; exit 1; }
           if grep -E '城市|街道|市區|地標|廣場|環路' /tmp/landing-home.html >/dev/null; then echo "landing page contains urban wording"; exit 1; fi
           [ "$(status_of "${DISCIPLINE_HOME}")" = 200 ] || { echo "${DISCIPLINE_HOME} should be 200"; exit 1; }

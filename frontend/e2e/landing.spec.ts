@@ -10,16 +10,17 @@ test.describe("三分天下首頁", () => {
     test.skip(!process.env.E2E_LANDING, "KP_LANDING_ENABLED 沒開");
   });
 
-  test("/ 是三扇門：刊物即將推出、本質知識連到學門總圖、投影片連到 /materials", async ({ page }) => {
+  test("/ 是三扇門：刊物連到 /mag、本質知識連到學門總圖、投影片連到 /materials", async ({ page }) => {
     const response = await page.goto("/");
     expect(response?.status()).toBe(200);
     await expect(page).toHaveURL(/\/$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("想學點什麼？先挑一扇門");
     await expect(page.getByText("給 Ian 和 Justin 的每日雙語小刊物")).toBeVisible();
-    const soon = page.getByTestId("mag-soon");
-    await expect(soon).toBeDisabled();
-    await expect(soon).toHaveText("即將推出");
-    await expect(page.locator('a[href^="/mag"]')).toHaveCount(0);
+    await expect(page.getByRole("heading", { level: 2, name: "100x學習天地" })).toBeVisible();
+    const mag = page.getByTestId("mag-open");
+    await expect(mag).toHaveText("看刊物");
+    await expect(mag).toHaveAttribute("href", "/mag");
+    await expect(page.getByRole("heading", { level: 3, name: "萊特兄弟：飛上天的 12 秒" })).toBeVisible();
     await expect(page.getByRole("link", { name: "進入本質知識" })).toHaveAttribute("href", KP_DISCIPLINE_HOME_PATH);
     await expect(page.getByRole("link", { name: "從學門總圖開始" })).toHaveAttribute("href", KP_DISCIPLINE_HOME_PATH);
     await expect(page.getByRole("link", { name: "逛逛投影片教材" }).first()).toHaveAttribute("href", "/materials");

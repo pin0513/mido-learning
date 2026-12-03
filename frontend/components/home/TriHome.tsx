@@ -61,7 +61,7 @@ const SLIDE_CATEGORIES = ["大人學", "小人學", "小遊戲", "程式設計",
 
 /**
  * 三分天下首頁：兒童雙語刊物、本質知識、投影片教材三扇門。照設計稿 home-B2（繪本風）。
- * 刊物還沒上線，按鈕停用、寫「即將推出」；上線後改成連到 /mag。
+ * 刊物已上線，門上的按鈕連到 /mag。
  */
 export function TriHome({ pointCount, stages, disciplines, disciplineHomeHref }: TriHomeData) {
   return (
@@ -90,8 +90,7 @@ export function TriHome({ pointCount, stages, disciplines, disciplineHomeHref }:
           <div className="bento">
             <article className="tile t-mag" aria-labelledby="t-mag">
               <div className="body">
-                <span className="pill pill-dash">名稱待定</span>
-                <h2 id="t-mag">刊物名稱待定</h2>
+                <h2 id="t-mag">100x學習天地</h2>
                 <p className="for">給 <span className="en">Ian</span> 和 <span className="en">Justin</span> 的每日雙語小刊物</p>
                 <p className="lead">每天一篇人物傳記或科學新知，同一篇讀三輪，從中文讀到全英文。</p>
                 <div className="readers" aria-label="讀者身分">
@@ -107,10 +106,7 @@ export function TriHome({ pointCount, stages, disciplines, disciplineHomeHref }:
                   <span className="step">全英文</span>
                 </div>
                 <div className="soon">
-                  <button className="btn btn-soon" type="button" disabled aria-disabled="true" data-testid="mag-soon">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
-                    即將推出
-                  </button>
+                  <Link className="btn btn-coral" href="/mag" data-testid="mag-open">看刊物</Link>
                 </div>
               </div>
               <figure>
@@ -151,14 +147,14 @@ export function TriHome({ pointCount, stages, disciplines, disciplineHomeHref }:
       <section className="row" id="mag">
         <div className="wrap">
           <h2>一篇文章，讀三輪</h2>
-          <p className="sub">先用中文把故事讀懂，再看中英對照，最後試著只讀英文。下面是版面範例，文字都是暫代。</p>
+          <p className="sub">先用中文把故事讀懂，再看中英對照，最後試著只讀英文。下面用第一篇〈萊特兄弟：飛上天的 12 秒〉當例子。</p>
           <div className="page">
             <article className="sample" aria-label="文章範例">
-              <Image unoptimized src="/home/mag-sb-science.webp" width={1152} height={864} sizes="(max-width: 1100px) 100vw, 560px" alt="AI 插畫：夜空裡的月亮與有環的行星，山丘上有一架望遠鏡" />
+              <Image unoptimized src="/home/mag-sb-hero.webp" width={1280} height={960} sizes="(max-width: 1100px) 100vw, 560px" alt="AI 插畫：夕陽下，一架老式雙翼飛機低低飛過海邊的沙丘" />
               <div className="head">
-                <div className="chips"><span className="pill pill-green">科學新知</span><span className="pill pill-dash">範例</span></div>
-                <h3>第一篇文章標題待定</h3>
-                <p className="t-en">Title to be decided</p>
+                <div className="chips"><span className="pill pill-green">第 1 篇</span><span className="pill pill-green">人物</span><span className="pill pill-green">科學</span></div>
+                <h3>萊特兄弟：飛上天的 12 秒</h3>
+                <p className="t-en">The Wright Brothers: Twelve Seconds in the Air</p>
               </div>
             </article>
             <div className="rounds3">
@@ -230,7 +226,7 @@ export function TriHome({ pointCount, stages, disciplines, disciplineHomeHref }:
         </div>
       </section>
 
-      <footer className="foot"><div className="wrap"><span>Mido Learning</span><span>刊物還在準備，名稱與文章都是範例</span></div></footer>
+      <footer className="foot"><div className="wrap"><span>Mido Learning</span><span>100x學習天地</span></div></footer>
     </div>
   );
 }
