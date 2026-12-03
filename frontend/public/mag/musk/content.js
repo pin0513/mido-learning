@@ -28,7 +28,7 @@ window.MAG_CONTENT = {
   sources: [
     {n:1, t:`U.S. Department of Energy, FuelEconomy.gov：All-Electric Vehicles`, u:`https://www.fueleconomy.gov/feg/evtech.shtml`},
     {n:2, t:`U.S. Department of Energy, Alternative Fuels Data Center：How Do All-Electric Cars Work?`, u:`https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work`},
-    {n:3, t:`U.S. Department of Energy, Energy Saver：How Lithium-ion Batteries Work（2023/2/28）`, u:`https://www.energy.gov/energysaver/articles/how-lithium-ion-batteries-work`},
+    {n:3, t:`Nobel Prize in Chemistry 2019：Popular information 與 Scientific background（諾貝爾基金會）；原 DOE Energy Saver 文章存檔（2025/1/15）`, u:`https://www.nobelprize.org/prizes/chemistry/2019/popular-information/`, u2:`https://web.archive.org/web/20250115012747/https://www.energy.gov/energysaver/articles/how-lithium-ion-batteries-work`, u3:`https://www.nobelprize.org/uploads/2019/10/advanced-chemistryprize2019.pdf`},
     {n:4, t:`Encyclopaedia Britannica：Elon Musk（2026/11/29 更新）`, u:`https://www.britannica.com/money/Elon-Musk`},
     {n:5, t:`Tesla, Inc. 向美國證管會提交的 10-K/A 年報修正（2026/4/30），董事介紹`, u:`https://www.sec.gov/Archives/edgar/data/1318605/000110465926053166/tm2611837d1_10ka.htm`},
     {n:6, t:`Elon Musk，〈The Secret Tesla Motors Master Plan (just between you and me)〉，Tesla 官方部落格，2006/8/2（網際網路檔案館存檔）`, u:`https://web.archive.org/web/20130101000000/http://www.teslamotors.com/blog/secret-tesla-motors-master-plan-just-between-you-and-me`},
@@ -202,5 +202,5 @@ window.MAG_CONTENT.secondary = [
    from:{zh:`出自 CRS-9 任務新聞資料（NASA 網站存放，來源 15）的任務時間表；讀的是搜尋結果裡的摘錄。每次任務的時間不同，文中用「約」。`,en:`From the CRS-9 mission press kit hosted on NASA’s website (source 15). We read an excerpt shown in search results. Timing differs from mission to mission, so the text says “about.”`}},
   {where:{zh:`進階版第 2 頁「電池裡發生了什麼事？」`,en:`Advanced, page 2 “What Happens Inside the Battery?”`},
    what:{zh:`鋰離子在正負極之間來回移動；充電時到負極、放電時回正極`,en:`Lithium ions move back and forth between the two electrodes: to the negative side when charging, back to the positive side when discharging`},
-   from:{zh:`出自美國能源部 Energy Saver 文章（來源 3）。該網站擋住我們的程式下載，內容是從搜尋結果提供的頁面全文段落讀到的。`,en:`From the U.S. Department of Energy’s Energy Saver article (source 3). The site blocked our download tool, so we read the passage from page text supplied in search results.`}}
+   from:{zh:`出自諾貝爾基金會 2019 年化學獎說明（來源 3），並對照美國能源部 Energy Saver 原文的 2025 年存檔。原網址已失效。`,en:`From the Nobel Foundation’s 2019 Chemistry Prize explanations (source 3), checked against a 2025 archive of the original U.S. Department of Energy Energy Saver article. The original URL no longer works.`}}
 ];

@@ -38,7 +38,7 @@ window.MAG_CONTENT = {
     {n:15, t:`皮克斯官網 Our Story（公司年表）`, u:`https://www.pixar.com/our-story`},
     {n:16, t:`Apple 新聞稿〈Apple Computer, Inc. Agrees to Acquire NeXT Software Inc.〉，1996 年 12 月 20 日（美國證管會 8-K 附件）`, u:`https://www.sec.gov/Archives/edgar/data/320193/0000320193-96-000027.txt`},
     {n:17, t:`Apple 新聞稿〈Apple Presents iPod〉，2001 年 10 月 23 日`, u:`https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/`},
-    {n:18, t:`CERN〈A short history of the Web〉`, u:`https://home.cern/science/computing/birth-web/short-history-web`},
+    {n:18, t:`CERN〈A short history of the Web〉（現址 the-birth-of-the-web；原 birth-web 路徑已失效，另附 2025/12/31 存檔）`, u:`https://home.cern/science/computing/the-birth-of-the-web/short-history-web/`, u2:`https://web.archive.org/web/20251231062140/https://home.cern/science/computing/birth-web/short-history-web`},
     {n:19, t:`Apple Newsroom，2011 年 10 月 5 日（庫克致員工信）`, u:`https://www.apple.com/newsroom/2011/10/05Apple-Media-Advisory/`},
     {n:20, t:`Apple 新聞稿〈iOS 12 introduces new features to reduce interruptions and manage Screen Time〉，2018 年 6 月 4 日`, u:`https://www.apple.com/newsroom/2018/06/ios-12-introduces-new-features-to-reduce-interruptions-and-manage-screen-time/`},
     {n:21, t:`CHM 新聞稿：公開 Apple Lisa 原始碼，2023 年 1 月 19 日`, u:`https://computerhistory.org/press-releases/chm-makes-apple-lisa-source-code-available-to-the-public-as-a-part-of-its-art-of-code-series/`}
