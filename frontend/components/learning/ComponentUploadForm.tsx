@@ -476,7 +476,7 @@ export function ComponentUploadForm({ backHref, backLabel, onSuccess }: Componen
                   <span className="text-sm text-gray-700">
                     <span className="font-medium">固定尺寸（765px 畫布）</span>
                     <span className="block text-xs text-gray-500">
-                      投影片式固定版面，手機上會等比例縮小
+                      投影片式固定版面，手機預設 100%，可按「適應」縮放
                     </span>
                   </span>
                 </label>
