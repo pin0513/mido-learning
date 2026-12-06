@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
       // 兒童雙語刊物：public/mag 下的靜態 HTML。目錄網址不會自動找 index.html，所以逐一改寫。
       // 結尾斜線由 Next 預設轉成不帶斜線（308），所以靜態頁裡的資源一律用 /mag/<slug>/ 開頭的絕對路徑。
       { source: "/mag", destination: "/mag/index.html" },
-      { source: "/mag/:slug(wright|apple|musk)", destination: "/mag/:slug/index.html" },
+      { source: "/mag/:slug(wright|apple|musk|buffett)", destination: "/mag/:slug/index.html" },
     ];
   },
 };
