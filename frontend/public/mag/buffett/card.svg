@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1152 864" role="img" aria-label="抽象圖：一杯飲料和一本打開的書">
+  <rect width="1152" height="864" fill="#f6e7c8"/>
+  <rect x="96" y="120" width="520" height="620" rx="28" fill="#fffaf0"/>
+  <path d="M120 160h200c40 80 40 360 0 540H120c-36-80-36-460 0-540z" fill="#fbf3e4" stroke="#2f5d4a" stroke-width="10"/>
+  <path d="M320 160h200c36 80 36 460 0 540H320c-40-80-40-360 0-540z" fill="#fffaf0" stroke="#2f5d4a" stroke-width="10"/>
+  <path d="M300 150c20 40 20 520 0 560" fill="none" stroke="#2f5d4a" stroke-width="14" stroke-linecap="round"/>
+  <g transform="translate(700 250)">
+    <path d="M40 40h180l-24 340c-4 48-36 78-66 78s-62-30-66-78z" fill="#f06a3f"/>
+    <path d="M28 20h204c8 0 16 18 16 36H12c0-18 8-36 16-36z" fill="#fffaf0" stroke="#2f5d4a" stroke-width="10"/>
+    <circle cx="250" cy="78" r="54" fill="#fbeab8" stroke="#2f5d4a" stroke-width="10"/>
+    <path d="M250 36c18 22 18 62 0 84" fill="none" stroke="#f06a3f" stroke-width="8"/>
+  </g>
+</svg>

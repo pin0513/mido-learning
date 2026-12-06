@@ -1,0 +1,16 @@
+{
+  "theme": "classic",
+  "page": {
+    "draft": false,
+    "category": "人物",
+    "srcNote": "文中的 [數字] 對應這份清單。標「第一手」的是波克夏公司、巴菲特本人或官方網站的原文；其餘是轉述或第三方轉載，已在清單上標明。這篇不是投資建議。"
+  },
+  "engine": {
+    "analogyLabel": {
+      "zh": "本刊的比喻，不是巴菲特說的",
+      "en": "Our own analogy, not Warren’s"
+    },
+    "quizDefault": "on",
+    "titleTpl": "{title}｜100x學習天地・第 {no} 篇"
+  }
+}

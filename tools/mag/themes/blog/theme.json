@@ -1,0 +1,31 @@
+{
+  "id": "blog",
+  "nameZh": "部落格風（預設）",
+  "description": "借自 paulfun.net 文章頁：暖紙底、白卡片、部落格藍、Huninn 圓體、680px 窄欄、右側目錄、引言框。給低年級互動故事用，也能畫雙層級文章。",
+  "css": "theme.css",
+  "shell": "shell.html",
+  "logo": "logo.svg",
+  "font": {
+    "file": "fonts/Huninn.ttf",
+    "family": "Huninn",
+    "marker": "/*FONT-FACE*/"
+  },
+  "defaults": {
+    "roundDefault": 1,
+    "titleTpl": "{title}｜100x學習天地・第 {no} 篇",
+    "rtMode": "story",
+    "noteTag": "on",
+    "voice": "kids",
+    "quizDefault": "on"
+  },
+  "pageDefaults": {
+    "brand": "PaulFun",
+    "brandSub": "學習天地",
+    "srcNote": "只用第一手來源。人物的話都標「大意是」，是中文意思，不是逐字翻譯。圖是自己畫的示意圖，沒有孩子的照片。",
+    "footNote": "這是草稿，不是正式文章；等 Paul 說「發」才會上線。",
+    "draftLabel": "草稿・尚未發布",
+    "category": "人物故事",
+    "author": "Paul",
+    "authorInitial": "P"
+  }
+}

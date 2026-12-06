@@ -1,0 +1,1270 @@
+{
+ "$schema": "mag-article/1",
+ "slug": "pokemon",
+ "articleRev": 4,
+ "articleStyle": "picture-book-gouache",
+ "updated": "2026-12-06",
+ "meta": {
+  "no": 6,
+  "title": {
+   "zh": "田尻智做寶可⁠夢，等了大約六年",
+   "en": "Satoshi Tajiri and Pokémon: About Six Years of Waiting"
+  },
+  "pdfTitle": "田尻智做寶可夢，等了大約六年",
+  "deck": {
+   "zh": "他想做一套遊戲，結果要等很久。我們一起來猜猜看，也來試試看自己能等多久。",
+   "en": "He wanted to make a game, and it took a long time. Let’s guess together, and try to see how long we can wait."
+  },
+  "status": "published",
+  "hero": {
+   "slot": "hero",
+   "aspect": "16/9",
+   "scene": "A warm countryside scene in soft daylight: green grass and wildflowers beside a small stream, a simple wooden porch to the side. Only real insects (for example a ladybug and a beetle on a leaf, dragonflies in the air). A child seen only from behind, crouching, holding a simple bug net; the face is not visible. On the porch, a generic unbranded handheld game console with no logos. No official characters, no brand marks, no readable text.",
+   "alt": {
+    "zh": "一個小孩蹲在草地裡，只看到背影，手上拿著捕蟲網；葉子上有真實的昆蟲；旁邊木廊上有一台沒有廠牌記號的掌上遊戲機。示意圖，不是官方圖，也不是真人。",
+    "en": "A child crouching in the grass, seen only from behind, holding a bug net; real insects on a leaf; an unbranded handheld game machine on a wooden porch. A diagram, not official art, and not a real person."
+   },
+   "caption": {
+    "zh": "示意圖：小孩的背影、真實的昆蟲、捕蟲網，還有一台沒有廠牌記號的遊戲機。不是官方圖，也不是真人。",
+    "en": "A diagram: a child from behind, real insects, a bug net, and an unbranded game machine. Not official art, and not a real person."
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" role=\"img\" aria-label=\"示意圖：草地上有一隻小甲蟲、一支捕蟲網，旁邊有一台掌上遊戲機\" font-family=\"inherit\" font-weight=\"700\"><defs><linearGradient id=\"hsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff7e8\"/><stop offset=\"1\" stop-color=\"#ffe6bd\"/></linearGradient></defs><rect width=\"480\" height=\"270\" rx=\"14\" fill=\"url(#hsky)\"/><circle cx=\"410\" cy=\"52\" r=\"30\" fill=\"#ffd36b\" fill-opacity=\".85\"/><path d=\"M0 205 C 80 170, 170 175, 250 200 S 400 215, 480 185 V270 H0z\" fill=\"#cfe9b8\"/><path d=\"M0 235 C 100 205, 200 225, 300 235 S 420 240, 480 225 V270 H0z\" fill=\"#a9d68f\"/><g transform=\"translate(10 200) rotate(-30) scale(1.0)\"><path d=\"M0 0 C 30 -40, 90 -40, 120 0 C 90 40, 30 40, 0 0z\" fill=\"#6fb36a\" stroke=\"#3d7a45\" stroke-width=\"3\"/><path d=\"M6 0 H112\" stroke=\"#3d7a45\" stroke-width=\"2.5\" fill=\"none\"/></g><g transform=\"translate(40 225) rotate(-5) scale(0.8)\"><path d=\"M0 0 C 30 -40, 90 -40, 120 0 C 90 40, 30 40, 0 0z\" fill=\"#7bbf72\" stroke=\"#3d7a45\" stroke-width=\"3\"/><path d=\"M6 0 H112\" stroke=\"#3d7a45\" stroke-width=\"2.5\" fill=\"none\"/></g><g transform=\"translate(120 205) rotate(-50) scale(0.7)\"><path d=\"M0 0 C 30 -40, 90 -40, 120 0 C 90 40, 30 40, 0 0z\" fill=\"#5fa862\" stroke=\"#3d7a45\" stroke-width=\"3\"/><path d=\"M6 0 H112\" stroke=\"#3d7a45\" stroke-width=\"2.5\" fill=\"none\"/></g><g transform=\"translate(120 158) scale(1.05)\"><path d=\"M-8 -20 L-18 -40 M8 -20 L18 -40\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-22 -4 L-40 -14 M-23 8 L-42 10 M-20 20 L-36 32 M22 -4 L40 -14 M23 8 L42 10 M20 20 L36 32\" stroke=\"#4a2f1a\" stroke-width=\"3.2\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"0\" cy=\"-18\" r=\"12\" fill=\"#4a2f1a\"/><ellipse cx=\"0\" cy=\"8\" rx=\"23\" ry=\"28\" fill=\"#e5533d\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M0 -20 V36\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><circle cx=\"-11\" cy=\"2\" r=\"4.5\" fill=\"#4a2f1a\"/><circle cx=\"11\" cy=\"2\" r=\"4.5\" fill=\"#4a2f1a\"/><circle cx=\"-10\" cy=\"18\" r=\"4\" fill=\"#4a2f1a\"/><circle cx=\"10\" cy=\"18\" r=\"4\" fill=\"#4a2f1a\"/><circle cx=\"-4\" cy=\"-20\" r=\"2.4\" fill=\"#fff\"/><circle cx=\"4\" cy=\"-20\" r=\"2.4\" fill=\"#fff\"/></g><line x1=\"272\" y1=\"108\" x2=\"400\" y2=\"220\" stroke=\"#a9753f\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M208 70 Q 208 162, 250 166 Q 292 162, 292 70z\" fill=\"#e8f1f7\" fill-opacity=\".75\" stroke=\"#7a8c9e\" stroke-width=\"2.5\"/><path d=\"M208 78 Q 229 148, 250 162\" stroke=\"#7a8c9e\" stroke-width=\"2\" fill=\"none\"/><path d=\"M229 78 Q 243 148, 250 162\" stroke=\"#7a8c9e\" stroke-width=\"2\" fill=\"none\"/><path d=\"M250 78 Q 257 148, 250 162\" stroke=\"#7a8c9e\" stroke-width=\"2\" fill=\"none\"/><path d=\"M271 78 Q 271 148, 250 162\" stroke=\"#7a8c9e\" stroke-width=\"2\" fill=\"none\"/><path d=\"M292 78 Q 285 148, 250 162\" stroke=\"#7a8c9e\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"250\" cy=\"70\" rx=\"42\" ry=\"15\" fill=\"#fff\" fill-opacity=\".6\" stroke=\"#4a2f1a\" stroke-width=\"5\"/><g transform=\"rotate(-6 390 150)\"><rect x=\"340\" y=\"70\" width=\"100\" height=\"140\" rx=\"14\" fill=\"#d6ecee\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><rect x=\"354\" y=\"84\" width=\"72\" height=\"64.4\" rx=\"8\" fill=\"#5b6070\"/><rect x=\"362\" y=\"92\" width=\"56\" height=\"48.400000000000006\" rx=\"4\" fill=\"#cfe6b0\"/><circle cx=\"388\" cy=\"108\" r=\"9\" fill=\"#e5533d\"/><circle cx=\"388\" cy=\"108\" r=\"3\" fill=\"#4a2f1a\"/><circle cx=\"376\" cy=\"183.2\" r=\"14\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><circle cx=\"376\" cy=\"183.2\" r=\"5\" fill=\"#4a2f1a\"/><circle cx=\"400\" cy=\"185.2\" r=\"7.5\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><circle cx=\"418\" cy=\"175.2\" r=\"7.5\" fill=\"#ffd36b\" stroke=\"#4a2f1a\" stroke-width=\"2\"/></g></svg>",
+   "src": "/mag/pokemon/images/hero.webp"
+  }
+ },
+ "levels": {
+  "beg": {
+   "label": {
+    "zh": "低年級",
+    "en": "Lower grades"
+   },
+   "pages": [
+    {
+     "id": "pokemon.pg1",
+     "h": {
+      "zh": "從小蟲開始",
+      "en": "It Started with Little Bugs"
+     },
+     "nodes": [
+      "pokemon.intro",
+      "pokemon.name",
+      "pokemon.who",
+      "pokemon.bug",
+      "pokemon.game",
+      "pokemon.q1",
+      "pokemon.six",
+      "pokemon.founded",
+      "pokemon.notother",
+      "pokemon.q2"
+     ]
+    },
+    {
+     "id": "pokemon.pg2",
+     "h": {
+      "zh": "六年有多長",
+      "en": "How Long Is Six Years?"
+     },
+     "nodes": [
+      "pokemon.real",
+      "pokemon.fig-timeline"
+     ]
+    },
+    {
+     "id": "pokemon.pg3",
+     "h": {
+      "zh": "線裡的小生物",
+      "en": "Little Creatures on the Cable"
+     },
+     "nodes": [
+      "pokemon.gb",
+      "pokemon.fig-cable",
+      "pokemon.look",
+      "pokemon.q4"
+     ]
+    },
+    {
+     "id": "pokemon.pg4",
+     "h": {
+      "zh": "很辛苦，也有一個擔心",
+      "en": "Hard Work, and a Worry"
+     },
+     "nodes": [
+      "pokemon.hard",
+      "pokemon.hardsay",
+      "pokemon.done",
+      "pokemon.q6",
+      "pokemon.base",
+      "pokemon.explain",
+      "pokemon.fig-slide",
+      "pokemon.meaning"
+     ]
+    },
+    {
+     "id": "pokemon.pg5",
+     "h": {
+      "zh": "後來呢？",
+      "en": "And Then?"
+     },
+     "nodes": [
+      "pokemon.ask",
+      "pokemon.q7",
+      "pokemon.rel1",
+      "pokemon.safe",
+      "pokemon.rel2",
+      "pokemon.fig-swap",
+      "pokemon.end",
+      "pokemon.open",
+      "pokemon.tell"
+     ]
+    },
+    {
+     "id": "pokemon.pg6",
+     "h": {
+      "zh": "現在就試",
+      "en": "Try It Now"
+     },
+     "nodes": [
+      "pokemon.try"
+     ]
+    }
+   ]
+  }
+ },
+ "lexicon": {},
+ "sources": [
+  {
+   "n": 15,
+   "t": "ポケットモンスター図鑑（アスペクト，1996-04-05）書中田尻智訪談（本次讀的是掃描轉寫，不是紙本）",
+   "u": "https://docs.pokeamice.com/%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-shodai-zukan-1996-staff-interview/",
+   "grade": "A（官方書中的本人訪問；讀的是掃描轉寫）",
+   "primary": true
+  },
+  {
+   "n": 16,
+   "t": "TIME Asia, “The Ultimate Game Freak”, Tim Larimer 訪問田尻智, 1999-11-22",
+   "u": "https://content.time.com/time/printout/0,8816,2040095,00.html",
+   "grade": "A（本人接受訪問的問答）",
+   "primary": true
+  },
+  {
+   "n": 17,
+   "t": "TIME, “Beware of the Poke Mania”, 1999-11-22（只用加引號的田尻原話）",
+   "u": "https://content.time.com/time/subscriber/printout/0,8816,992625,00.html",
+   "grade": "A（加引號的本人原話）",
+   "primary": true
+  },
+  {
+   "n": 18,
+   "t": "任天堂《ニンテンドウオンラインマガジン》2000 年 7 月號 田尻智與石原恒和對談（網頁存檔）",
+   "u": "https://web.archive.org/web/20110629121905/http://www.nintendo.co.jp/nom/0007/taidan2/page01.html",
+   "grade": "A（任天堂官方雜誌裡的本人對談）",
+   "primary": true
+  },
+  {
+   "n": 24,
+   "t": "ポケットモンスター 赤・緑｜ポケットモンスターオフィシャルサイト",
+   "u": "https://www.pokemon.co.jp/game/other/gb-rg/",
+   "grade": "A（寶可夢官方網站產品頁）",
+   "primary": true
+  }
+ ],
+ "facts": {
+  "person": {
+   "id": "person",
+   "label": {
+    "zh": "田尻智與寶可夢",
+    "en": "Satoshi Tajiri and Pokémon"
+   },
+   "src": [
+    15
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "bug": {
+   "id": "bug",
+   "label": {
+    "zh": "他自己說，對收集昆蟲很有興趣",
+    "en": "He said he was really interested in collecting insects"
+   },
+   "src": [
+    16
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "start": {
+   "id": "start",
+   "label": {
+    "zh": "他開始做一套遊戲",
+    "en": "He began to make a game"
+   },
+   "src": [
+    15
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "plan6": {
+   "id": "plan6",
+   "label": {
+    "zh": "從企畫書到完成約六年；中間做別的遊戲；真正做的是頭一年加最後三年，仍花四年",
+    "en": "About six years from plan to finish; other games in between; about the first year plus the last three actually on it, still about four years"
+   },
+   "src": [
+    15
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "console": {
+   "id": "console",
+   "label": {
+    "zh": "Game Boy 有專用的連線線",
+    "en": "Game Boy had a special link cable"
+   },
+   "src": [
+    24
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "cable": {
+   "id": "cable",
+   "label": {
+    "zh": "他想到好像有活的小生物在線裡來回走",
+    "en": "He thought of living creatures moving back and forth across the cable"
+   },
+   "src": [
+    16
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "hard": {
+   "id": "hard",
+   "label": {
+    "zh": "公司經營辛苦，他做到作業的極限",
+    "en": "The company was struggling and he reached his limit"
+   },
+   "src": [
+    18
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "worry": {
+   "id": "worry",
+   "label": {
+    "zh": "做完時他以為任天堂可能不接受",
+    "en": "When it was done he thought it might be rejected"
+   },
+   "src": [
+    17
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "slide": {
+   "id": "slide",
+   "label": {
+    "zh": "滑進壘包的比喻：以為會出局，結果安全",
+    "en": "The sliding-into-base picture: he expected to be out, but was safe"
+   },
+   "src": [
+    17
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "release": {
+   "id": "release",
+   "label": {
+    "zh": "1996-02-27 發行；紅、綠兩版；有的只在其中一版出現，要用線交換",
+    "en": "Released 1996-02-27; Red and Green versions; some only in one version, so players trade over the cable"
+   },
+   "src": [
+    24
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "bug-to-game": {
+   "id": "bug-to-game",
+   "label": {
+    "zh": "收集昆蟲的興趣與寶可夢的連結",
+    "en": "Link between insect collecting and Pokémon"
+   },
+   "src": [
+    16,
+    24
+   ],
+   "layers": [
+    "beg"
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "id": "pokemon.intro",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "這是一個真實的故事，跟寶可夢有關。",
+   "en": "This is a true story about Pokémon.",
+   "src": []
+  },
+  {
+   "id": "pokemon.name",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "寶可夢，有人也叫它「神奇寶貝」。是同一套遊戲。",
+   "en": "Some people in Taiwan call Pokémon by another Chinese name. It is the same game.",
+   "src": []
+  },
+  {
+   "id": "pokemon.who",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "有一個人，叫田尻智。我們就叫他田尻。",
+   "en": "There was a man named Satoshi Tajiri. We will call him Tajiri.",
+   "src": [
+    15
+   ],
+   "facts": [
+    "person"
+   ]
+  },
+  {
+   "id": "pokemon.bug",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他小時候很喜歡收集昆蟲。他自己後來說，大意是：他真的很有興趣。",
+   "en": "As a boy he really liked collecting insects. Later he said, in his own words, something like this: he was really interested.",
+   "src": [
+    16
+   ],
+   "facts": [
+    "bug"
+   ]
+  },
+  {
+   "id": "pokemon.game",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "後來，他開始做一套遊戲，就是我們現在說的寶可夢。",
+   "en": "Later, he began to make a game. It is the game we now call Pokémon.",
+   "src": [
+    15
+   ],
+   "facts": [
+    "start"
+   ]
+  },
+  {
+   "id": "pokemon.q1",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "predict",
+   "after": "pokemon.game",
+   "src": [
+    15
+   ],
+   "facts": [
+    "plan6"
+   ],
+   "stem": {
+    "zh": "你猜，做出這套遊戲，要花多久？",
+    "en": "How long do you guess it took to make this game?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "一個月",
+     "en": "One month",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "大約六年",
+     "en": "About six years",
+     "actual": true
+    },
+    {
+     "k": "C",
+     "zh": "一年",
+     "en": "One year",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "pokemon.six",
+    "pokemon.founded",
+    "pokemon.notother",
+    "pokemon.q2"
+   ],
+   "hint": {
+    "zh": "想一想：一套遊戲有很多畫面、很多關卡，要一個一個做。",
+    "en": "Think: a game has many screens and many levels. You make them one by one."
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看，田尻自己是怎麼說的。",
+    "en": "Let’s see what Tajiri said himself."
+   }
+  },
+  {
+   "id": "pokemon.six",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "從他寫下計畫，到遊戲做完，他自己說，一共大約六年。",
+   "en": "From the day he wrote his plan to the day the game was done, he said it took about six years.",
+   "src": [
+    15
+   ],
+   "facts": [
+    "plan6"
+   ]
+  },
+  {
+   "id": "pokemon.founded",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "這個計畫，是他剛把做遊戲的公司成立起來時寫的。",
+   "en": "He wrote the plan just when he was setting up his game company.",
+   "src": [
+    15
+   ],
+   "facts": [
+    "plan6"
+   ]
+  },
+  {
+   "id": "pokemon.notother",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "可是這六年，不是天天都在做寶可夢。中間他先去做別的遊戲，把它放下。",
+   "en": "But in those six years, he did not work on Pokémon every day. In the middle, he made other games first and put it down.",
+   "src": [
+    15
+   ],
+   "facts": [
+    "plan6"
+   ]
+  },
+  {
+   "id": "pokemon.q2",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "think",
+   "after": "pokemon.notother",
+   "src": [
+    15
+   ],
+   "facts": [
+    "plan6"
+   ],
+   "stem": {
+    "zh": "一件你很想做的事，要等好久，中間還要先放下去做別的。你會怎麼辦？",
+    "en": "You really want to do something, but it takes a long time, and you have to put it down for a while. What would you do?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "先去做別的，過幾天再回來",
+     "en": "Do something else first, and come back in a few days",
+     "note": {
+      "zh": "這是個好辦法。先離開一下，有時候會想得更清楚。",
+      "en": "That is a good way. A short break can help you think clearly."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "每天做一點點，慢慢做",
+     "en": "Do a little every day, slowly",
+     "note": {
+      "zh": "一點一點做，也會慢慢做完。",
+      "en": "A little at a time can still finish the job."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "先休息一下，再決定要不要繼⁠續",
+     "en": "Rest first, then decide whether to keep going",
+     "note": {
+      "zh": "想休息很正常。休息完，再想想看。",
+      "en": "It is normal to want a rest. After resting, think again."
+     }
+    }
+   ],
+   "result": {
+    "zh": "田尻是先去做別的遊戲，後來又回來做寶可夢。每個人的辦法不一樣。",
+    "en": "Tajiri made other games first, and then came back to Pokémon. Everyone has their own way."
+   }
+  },
+  {
+   "id": "pokemon.real",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "真正動手做寶可夢，大概是開頭那一年，加上最後那三年。就算這樣，也花了四年。",
+   "en": "He worked on Pokémon for about the first year, plus the last three years. Even so, it still took about four years.",
+   "src": [
+    15
+   ],
+   "facts": [
+    "plan6"
+   ]
+  },
+  {
+   "id": "pokemon.fig-timeline",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "illus",
+   "title": {
+    "zh": "六年的路",
+    "en": "The six-year road"
+   },
+   "src": [
+    15
+   ],
+   "data": {
+    "slot": "timeline",
+    "aspect": "4/3",
+    "scene": "A single clear picture of a long winding country path through grass and wildflowers, seen as a whole first. Along the path are a few simple closed packages, as if work was set down and left for later. In the foreground, a small wooden workbench with simple tools, and a board game set to the side, suggesting other games were made in the middle. No people, no faces, no official characters, no brand marks. Do not paint numbers, letters, or labels in the artwork; the layout will add any words.",
+    "alt": {
+     "zh": "一條彎彎的小路穿過草地，路邊放著幾個紙箱，前面有小工作台和一盤遊戲。示意圖，不是把六年畫成年數。",
+     "en": "A winding path through grass, with packages on the path, a small workbench and a board game in front. A diagram, not a year-by-year chart."
+    },
+    "caption": {
+     "zh": "示意圖：一條很長的路。路上放著還沒做完的東西，旁邊有工作台和別的遊戲；中間先放下，去做別的。",
+     "en": "A diagram: a long road. Unfinished things sit on the path; a workbench and another game are nearby. In the middle, the work was put down to do something else."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 330\" role=\"img\" aria-label=\"示意圖：六年的時間軸。頭一年做寶可夢，中間大約兩年先做別的遊戲，最後三年再做寶可夢\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"324\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">六年的路</text><text x=\"240\" y=\"92\" font-size=\"26\" fill=\"#f08a3c\" text-anchor=\"middle\">大約六年</text><path d=\"M30 104 V98 H450 V104\" stroke=\"#4a2f1a\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\"/><defs><pattern id=\"hatch\" width=\"12\" height=\"12\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><rect width=\"12\" height=\"12\" fill=\"#fff8ea\"/><rect width=\"5\" height=\"12\" fill=\"#f5dfb8\"/></pattern></defs><rect x=\"30\" y=\"112\" width=\"70\" height=\"48\" rx=\"8\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><rect x=\"100\" y=\"112\" width=\"140\" height=\"48\" fill=\"url(#hatch)\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><rect x=\"240\" y=\"112\" width=\"210\" height=\"48\" rx=\"8\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><text x=\"65\" y=\"145\" font-size=\"24\" fill=\"#fff\" text-anchor=\"middle\">做</text><text x=\"170\" y=\"145\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">先做別的</text><text x=\"345\" y=\"145\" font-size=\"24\" fill=\"#fff\" text-anchor=\"middle\">做</text><text x=\"65\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">1</text><text x=\"135\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">2</text><text x=\"205\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">3</text><text x=\"275\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">4</text><text x=\"345\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">5</text><text x=\"415\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">6</text><text x=\"462\" y=\"186\" font-size=\"20\" fill=\"#9a8f80\" text-anchor=\"end\">年</text><rect x=\"30\" y=\"204\" width=\"130\" height=\"78\" rx=\"12\" fill=\"#fde0cc\" stroke=\"#e9906a\" stroke-width=\"2.5\"/><text x=\"95\" y=\"232\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">頭一年</text><text x=\"95\" y=\"264\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">做寶可夢</text><rect x=\"175\" y=\"204\" width=\"130\" height=\"78\" rx=\"12\" fill=\"#fdf0b8\" stroke=\"#e0b84a\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><text x=\"240\" y=\"232\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">中間</text><text x=\"240\" y=\"264\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">做別的遊戲</text><rect x=\"320\" y=\"204\" width=\"130\" height=\"78\" rx=\"12\" fill=\"#fde0cc\" stroke=\"#e9906a\" stroke-width=\"2.5\"/><text x=\"385\" y=\"232\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">最後三年</text><text x=\"385\" y=\"264\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">做寶可夢</text><text x=\"240\" y=\"314\" font-size=\"20\" fill=\"#9a8f80\" text-anchor=\"middle\" font-weight=\"400\">年數是田尻自己說的，都是「大約」</text></svg>",
+    "helper": {
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 330\" role=\"img\" aria-label=\"輔助圖：大約六年的時間軸。頭一年做寶可夢，中間大約兩年先做別的遊戲，最後三年再做寶可夢\" font-family=\"inherit\" font-weight=\"700\">\n  <rect x=\"3\" y=\"3\" width=\"474\" height=\"324\" rx=\"18\" fill=\"#f7f1e4\" stroke=\"#e0c9a0\" stroke-width=\"2.5\"/>\n  <rect x=\"22\" y=\"42\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#f3e0a8\"/>\n  <text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">六年的路</text>\n  <text x=\"240\" y=\"92\" font-size=\"24\" fill=\"#8a5a38\" text-anchor=\"middle\">大約六年</text>\n  <path d=\"M30 104 V98 H450 V104\" stroke=\"#6b4a2e\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\"/>\n  <defs>\n    <pattern id=\"hatch\" width=\"12\" height=\"12\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\">\n      <rect width=\"12\" height=\"12\" fill=\"#efe4c8\"/>\n      <rect width=\"5\" height=\"12\" fill=\"#e0d0ae\"/>\n    </pattern>\n  </defs>\n  <rect x=\"30\" y=\"112\" width=\"70\" height=\"48\" rx=\"8\" fill=\"#d4895a\" stroke=\"#6b4a2e\" stroke-width=\"2.5\"/>\n  <rect x=\"100\" y=\"112\" width=\"140\" height=\"48\" fill=\"url(#hatch)\" stroke=\"#8a7a68\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/>\n  <rect x=\"240\" y=\"112\" width=\"210\" height=\"48\" rx=\"8\" fill=\"#d4895a\" stroke=\"#6b4a2e\" stroke-width=\"2.5\"/>\n  <text x=\"65\" y=\"145\" font-size=\"24\" fill=\"#fffaf3\" text-anchor=\"middle\">做</text>\n  <text x=\"170\" y=\"145\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">先做別的</text>\n  <text x=\"345\" y=\"145\" font-size=\"24\" fill=\"#fffaf3\" text-anchor=\"middle\">做</text>\n  <text x=\"65\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">1</text>\n  <text x=\"135\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">2</text>\n  <text x=\"205\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">3</text>\n  <text x=\"275\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">4</text>\n  <text x=\"345\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">5</text>\n  <text x=\"415\" y=\"186\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">6</text>\n  <text x=\"462\" y=\"186\" font-size=\"20\" fill=\"#8a7a68\" text-anchor=\"end\">年</text>\n  <rect x=\"30\" y=\"204\" width=\"130\" height=\"78\" rx=\"12\" fill=\"#f3dfc8\" stroke=\"#d4b08a\" stroke-width=\"2\"/>\n  <text x=\"95\" y=\"232\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">頭一年</text>\n  <text x=\"95\" y=\"264\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">做寶可夢</text>\n  <rect x=\"175\" y=\"204\" width=\"130\" height=\"78\" rx=\"12\" fill=\"#efe8bf\" stroke=\"#c4b06a\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/>\n  <text x=\"240\" y=\"232\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">中間</text>\n  <text x=\"240\" y=\"264\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">做別的遊戲</text>\n  <rect x=\"320\" y=\"204\" width=\"130\" height=\"78\" rx=\"12\" fill=\"#f3dfc8\" stroke=\"#d4b08a\" stroke-width=\"2\"/>\n  <text x=\"385\" y=\"232\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">最後三年</text>\n  <text x=\"385\" y=\"264\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">做寶可夢</text>\n  <text x=\"240\" y=\"314\" font-size=\"18\" fill=\"#8a7a68\" text-anchor=\"middle\" font-weight=\"400\">年數是田尻自己說的，都是「大約」</text>\n</svg>\n",
+     "caption": {
+      "zh": "輔助圖：這六年怎麼分。頭一年和最後三年在做寶可夢，中間先做別的。年數是田尻自己說的，都是大約。",
+      "en": "A helper diagram: how the six years were split. The first year and the last three years were spent on Pokémon; in the middle, other games came first. The years are what Tajiri said, and they are approximate."
+     }
+    },
+    "src": "/mag/pokemon/images/timeline.webp"
+   }
+  },
+  {
+   "id": "pokemon.gb",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "那時有一種拿在手上玩的遊戲機，叫做 Game Boy。它有一條線，可以把兩台機器連在一起。",
+   "en": "At that time there was a handheld game machine called Game Boy. It had a cable that could connect two machines.",
+   "src": [
+    24
+   ],
+   "facts": [
+    "console"
+   ]
+  },
+  {
+   "id": "pokemon.fig-cable",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "illus",
+   "title": {
+    "zh": "兩台機器，一條線",
+    "en": "Two machines, one cable"
+   },
+   "src": [
+    24
+   ],
+   "data": {
+    "slot": "cable",
+    "aspect": "4/3",
+    "scene": "Two generic unbranded handheld game machines side by side, joined by a single cable. Simple dots or soft light marks on the cable suggest something moving back and forth; these are only abstract marks, not creatures or characters. No faces, no official characters, no brand logos or identifiable commercial hardware, no text.",
+    "alt": {
+     "zh": "木桌上兩台圓圓的掌上遊戲機，沒有廠牌記號，中間一條線，線上有彩色光點。示意圖。",
+     "en": "Two round handheld game machines on a wooden table, with no brand marks, joined by a cable with colored lights. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：兩台沒有廠牌記號的遊戲機，中間用一條線連起來。線上的光點只是記號。",
+     "en": "A diagram: two unbranded game machines joined by a cable. The lights on the cable are only marks."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 318\" role=\"img\" aria-label=\"示意圖：兩台掌上遊戲機中間用一條線連起來，幾個彩色圓點在線上來回走\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"312\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"250\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">兩台機器，一條線</text><rect x=\"40\" y=\"84\" width=\"110\" height=\"150\" rx=\"14\" fill=\"#d6ecee\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><rect x=\"54\" y=\"98\" width=\"82\" height=\"69.0\" rx=\"8\" fill=\"#5b6070\"/><rect x=\"62\" y=\"106\" width=\"66\" height=\"53.0\" rx=\"4\" fill=\"#cfe6b0\"/><circle cx=\"76\" cy=\"205.0\" r=\"14\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"205.0\" r=\"5\" fill=\"#4a2f1a\"/><circle cx=\"110\" cy=\"207.0\" r=\"7.5\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"197.0\" r=\"7.5\" fill=\"#ffd36b\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><rect x=\"330\" y=\"84\" width=\"110\" height=\"150\" rx=\"14\" fill=\"#d6ecee\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><rect x=\"344\" y=\"98\" width=\"82\" height=\"69.0\" rx=\"8\" fill=\"#5b6070\"/><rect x=\"352\" y=\"106\" width=\"66\" height=\"53.0\" rx=\"4\" fill=\"#cfe6b0\"/><circle cx=\"366\" cy=\"205.0\" r=\"14\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><circle cx=\"366\" cy=\"205.0\" r=\"5\" fill=\"#4a2f1a\"/><circle cx=\"400\" cy=\"207.0\" r=\"7.5\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><circle cx=\"418\" cy=\"197.0\" r=\"7.5\" fill=\"#ffd36b\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><path d=\"M150 200 C 200 260, 280 260, 330 200\" stroke=\"#4a2f1a\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"144\" y=\"190\" width=\"14\" height=\"22\" rx=\"4\" fill=\"#4a2f1a\"/><rect x=\"322\" y=\"190\" width=\"14\" height=\"22\" rx=\"4\" fill=\"#4a2f1a\"/><circle cx=\"201\" cy=\"226\" r=\"12\" fill=\"#8e6bd1\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><circle cx=\"263\" cy=\"230\" r=\"12\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><circle cx=\"232\" cy=\"267\" r=\"12\" fill=\"#3aa8a0\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><path d=\"M205 160 H275 M262 150 L276 160 L262 170\" stroke=\"#f08a3c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M275 128 H205 M218 118 L204 128 L218 138\" stroke=\"#326891\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"304\" font-size=\"20\" fill=\"#9a8f80\" text-anchor=\"middle\" font-weight=\"400\">示意圖：圓點只是記號，不是角色</text></svg>",
+    "src": "/mag/pokemon/images/cable.webp"
+   }
+  },
+  {
+   "id": "pokemon.look",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "田尻看著那條線，想到了一件事。",
+   "en": "Tajiri looked at the cable and thought of something.",
+   "src": [
+    16
+   ],
+   "facts": [
+    "cable"
+   ]
+  },
+  {
+   "id": "pokemon.q4",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "choice",
+   "after": "pokemon.look",
+   "src": [
+    16
+   ],
+   "facts": [
+    "cable"
+   ],
+   "stem": {
+    "zh": "田尻看著那條線，想到什麼？",
+    "en": "Tajiri looked at the cable. What did he think of?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "好像有活的小生物，在線裡面來回走",
+     "en": "It was as if living little creatures were moving back and forth inside the cable",
+     "correct": true
+    },
+    {
+     "k": "B",
+     "zh": "這條線可以當跳繩",
+     "en": "The cable could be a jump rope",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：這條線是連在兩台遊戲機中間的喔。",
+      "en": "Think again: the cable joins two game machines."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "想把線剪掉，不要了",
+     "en": "He wanted to cut the cable and throw it away",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：田尻是在想怎麼做一套新遊戲。",
+      "en": "Think again: Tajiri was thinking about how to make a new game."
+     }
+    }
+   ],
+   "why": {
+    "zh": "這是田尻自己說的，大意是：他想到，好像有活的小生物，在那條線裡面來回走。他就從這裡，想到一個點子。",
+    "en": "This is what Tajiri said himself, something like: he thought it was as if living little creatures were moving back and forth inside the cable. That gave him an idea."
+   }
+  },
+  {
+   "id": "pokemon.hard",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "那幾年，他的公司經營得很辛苦。",
+   "en": "In those years, running his company was very hard.",
+   "src": [
+    18
+   ],
+   "facts": [
+    "hard"
+   ]
+  },
+  {
+   "id": "pokemon.hardsay",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他自己說，大意是：又要照顧做遊戲的人，又要顧公司，又要想遊戲怎麼做，已經到了極限。",
+   "en": "He said, in his own words, something like this: caring for the people making the game, running the company, and planning the game, all at once, had reached his limit.",
+   "src": [
+    18
+   ],
+   "facts": [
+    "hard"
+   ]
+  },
+  {
+   "id": "pokemon.done",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "遊戲終於做完了。他自己後來說，大意是：他以為這套遊戲可能不會被接受。",
+   "en": "At last the game was finished. Later he said, in his own words, something like this: he thought it might not be accepted.",
+   "src": [
+    17
+   ],
+   "facts": [
+    "worry"
+   ]
+  },
+  {
+   "id": "pokemon.q6",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "think",
+   "after": "pokemon.done",
+   "src": [
+    17
+   ],
+   "facts": [
+    "worry"
+   ],
+   "stem": {
+    "zh": "如果是你，東西已經做完了，可是還擔心人家不要，你會怎麼想？",
+    "en": "If you had finished making something, but still worried that people might not want it, what would you think?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "先深呼吸，再看看會怎麼樣",
+     "en": "Take a deep breath, then see what happens",
+     "note": {
+      "zh": "深呼吸，是讓自己慢下來的好方法。",
+      "en": "Deep breaths are a good way to slow down."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "找一個人，說說我的擔心",
+     "en": "Find someone and tell them my worry",
+     "note": {
+      "zh": "把擔心說出來，心裡常常會輕一點。",
+      "en": "Saying a worry out loud can make it feel lighter."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我會很緊張，不知道怎麼辦",
+     "en": "I would feel nervous and not know what to do",
+     "note": {
+      "zh": "覺得緊張很正常。不用急，慢慢來。",
+      "en": "Feeling nervous is normal. No need to rush."
+     }
+    }
+   ],
+   "result": {
+    "zh": "田尻也有這樣的擔心。他後來用棒球來比喻這件事。",
+    "en": "Tajiri had a worry like this too. Later he used baseball to explain it."
+   }
+  },
+  {
+   "id": "pokemon.base",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他用棒球來比喻，大意是：我好像一個棒球員，要滑進壘包。",
+   "en": "He used baseball to explain it, something like this: I felt like a baseball player about to slide into a base.",
+   "src": [
+    17
+   ],
+   "facts": [
+    "slide"
+   ]
+  },
+  {
+   "id": "pokemon.explain",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "棒球裡，跑的人有時用身體滑過去，去碰那個墊子。碰到了才算安全。也可能被判出局，就不能再跑。",
+   "en": "In baseball, a runner sometimes slides on the ground to touch the base. If the runner touches it in time, the runner is safe. A runner can also be called out, and cannot keep running.",
+   "src": []
+  },
+  {
+   "id": "pokemon.fig-slide",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "illus",
+   "title": {
+    "zh": "滑進壘包",
+    "en": "Sliding into a base"
+   },
+   "src": [
+    17
+   ],
+   "data": {
+    "slot": "slide",
+    "aspect": "4/3",
+    "scene": "A person with no visible face, shown as a back view or a gentle silhouette, sliding along the ground toward a simple base pad, to illustrate the baseball metaphor of sliding into a base. The mood is calm, not violent, with no injury. No real likeness, no official characters, no brand logos, no text.",
+    "alt": {
+     "zh": "一個穿球衣、戴帽子的人，只看到背影，手伸向白色墊子。示意圖，不是真人。",
+     "en": "A person in a sports uniform and cap, seen from behind, reaching a white base pad. A diagram, not a real person."
+    },
+    "caption": {
+     "zh": "示意圖：一個戴帽子的人，從背影看過去，正滑向墊子。不是真人。",
+     "en": "A diagram: a person in a cap, seen from behind, sliding toward a base pad. Not a real person."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" role=\"img\" aria-label=\"示意圖：棒球跑者用身體滑向壘包，碰到墊子就安全，被判出局就不能再跑\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"294\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">滑進壘包</text><path d=\"M3 205 H477 V282 a18 18 0 0 1 -18 18 H21 a18 18 0 0 1 -18 -18z\" fill=\"#e2b987\"/><rect x=\"3\" y=\"196\" width=\"474\" height=\"14\" fill=\"#a9d68f\"/><path d=\"M328 204 L402 204 L414 220 L316 220z\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"365\" y=\"250\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">墊子</text><circle cx=\"262\" cy=\"222\" r=\"15\" fill=\"#f3dcb6\" fill-opacity=\".9\"/><circle cx=\"290\" cy=\"226\" r=\"11\" fill=\"#f3dcb6\" fill-opacity=\".9\"/><circle cx=\"244\" cy=\"228\" r=\"10\" fill=\"#f3dcb6\" fill-opacity=\".9\"/><path d=\"M222 196 L322 210\" stroke=\"#2f4f77\" stroke-width=\"18\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M222 200 L246 226 L210 232\" stroke=\"#2f4f77\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><ellipse cx=\"326\" cy=\"211\" rx=\"11\" ry=\"8\" fill=\"#4a2f1a\"/><path d=\"M140 168 Q 150 184, 224 198\" stroke=\"#3a78c2\" stroke-width=\"34\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M150 176 L112 204\" stroke=\"#f4c9a3\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"132\" cy=\"152\" r=\"19\" fill=\"#f4c9a3\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M113 150 Q 132 126, 152 146 Z\" fill=\"#2f5fa6\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"244\" y=\"66\" width=\"214\" height=\"36\" rx=\"18\" fill=\"#d9f2e4\" stroke=\"#3aa876\" stroke-width=\"2.5\"/><text x=\"351.0\" y=\"91.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">碰到墊子：安全</text><rect x=\"244\" y=\"110\" width=\"214\" height=\"36\" rx=\"18\" fill=\"#ece8e0\" stroke=\"#9a8f80\" stroke-width=\"2.5\"/><text x=\"351.0\" y=\"135.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">被判出局：不能再跑</text></svg>",
+    "src": "/mag/pokemon/images/slide.webp"
+   }
+  },
+  {
+   "id": "pokemon.meaning",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "田尻的意思是：他以為這次大概沒辦法了。",
+   "en": "Tajiri meant: he thought this time it probably would not work.",
+   "src": [
+    17
+   ],
+   "facts": [
+    "slide"
+   ]
+  },
+  {
+   "id": "pokemon.ask",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "遊戲做完了。你猜，後來怎麼樣了？",
+   "en": "The game was finished. What do you guess happened next?",
+   "src": []
+  },
+  {
+   "id": "pokemon.q7",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "predict",
+   "after": "pokemon.ask",
+   "src": [
+    24
+   ],
+   "facts": [
+    "release"
+   ],
+   "stem": {
+    "zh": "你猜，這套遊戲後來怎麼樣了？",
+    "en": "What do you guess happened to the game?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "沒有人要，沒有人玩",
+     "en": "Nobody wanted it, and nobody played it",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "真的發行了，小朋友可以玩",
+     "en": "It really came out, and kids could play it",
+     "actual": true
+    },
+    {
+     "k": "C",
+     "zh": "做完就收起來，沒有拿出去",
+     "en": "It was put away and never shown",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "pokemon.rel1",
+    "pokemon.safe",
+    "pokemon.rel2",
+    "pokemon.fig-swap",
+    "pokemon.end",
+    "pokemon.open",
+    "pokemon.tell"
+   ],
+   "hint": {
+    "zh": "想一想：這套遊戲，後來有沒有真的給小朋友玩？",
+    "en": "Think: did this game later really come out for kids to play?"
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "不一樣也沒關係，我們看看真正發生了什麼。",
+    "en": "It is okay if it was different. Let’s see what really happened."
+   },
+   "result": {
+    "zh": "我們來看看真正發生的事。",
+    "en": "Let’s see what really happened."
+   }
+  },
+  {
+   "id": "pokemon.rel1",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "這套遊戲真的發行了。時間是 1996 年 2 月 27 日。",
+   "en": "The game really came out. The date was February 27, 1996.",
+   "src": [
+    24
+   ],
+   "facts": [
+    "release"
+   ]
+  },
+  {
+   "id": "pokemon.safe",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "田尻的意思是：結果還是過關了。",
+   "en": "Tajiri meant: in the end, he made it.",
+   "src": []
+  },
+  {
+   "id": "pokemon.rel2",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "它有紅、綠兩個版本。有些小怪物只在紅，有些只在綠。想收集得更齊，就要用線跟別人交換。",
+   "en": "It had a Red version and a Green version. Some little monsters showed up only in Red, and some only in Green. To collect more, players trade with others over the cable.",
+   "src": [
+    24
+   ],
+   "facts": [
+    "release"
+   ]
+  },
+  {
+   "id": "pokemon.fig-swap",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "illus",
+   "title": {
+    "zh": "用線交換",
+    "en": "Trading over the cable"
+   },
+   "src": [
+    24
+   ],
+   "data": {
+    "slot": "swap",
+    "aspect": "4/3",
+    "scene": "Two generic unbranded handheld game machines joined by a cable. One side is suggested with a simple red mark, the other with a simple green mark (these are version colors, not characters). Simple geometric shapes, such as a square and a triangle, appear to be exchanged along the cable; these are only marks, not official monsters or creatures. No faces, no official characters, no brand logos or identifiable commercial hardware, no text.",
+    "alt": {
+     "zh": "野餐墊上兩台沒有廠牌記號的遊戲機，一台偏紅、一台偏綠，中間有方塊和三角在交換。示意圖。",
+     "en": "Two unbranded game machines on a picnic blanket, one reddish and one green, with a cube and a triangle being exchanged. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：野餐墊上兩台遊戲機，一台偏紅、一台偏綠，用線連著；中間交換的是方塊和三角，不是角色。",
+     "en": "A diagram: two game machines on a picnic blanket, one reddish and one green, joined by a cable; a cube and a triangle being exchanged are only marks, not characters."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" role=\"img\" aria-label=\"示意圖：紅版和綠版兩台機器用一條線交換小記號，方塊和三角形互換位置\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"294\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">用線交換</text><rect x=\"40\" y=\"94\" width=\"110\" height=\"140\" rx=\"14\" fill=\"#d6ecee\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><rect x=\"54\" y=\"108\" width=\"82\" height=\"64.4\" rx=\"8\" fill=\"#5b6070\"/><rect x=\"62\" y=\"116\" width=\"66\" height=\"48.400000000000006\" rx=\"4\" fill=\"#cfe6b0\"/><rect x=\"62\" y=\"124\" width=\"14\" height=\"14\" fill=\"#8e6bd1\"/><circle cx=\"96\" cy=\"131\" r=\"7\" fill=\"#3aa8a0\"/><circle cx=\"76\" cy=\"207.2\" r=\"14\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"207.2\" r=\"5\" fill=\"#4a2f1a\"/><circle cx=\"110\" cy=\"209.2\" r=\"7.5\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"199.2\" r=\"7.5\" fill=\"#ffd36b\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><rect x=\"330\" y=\"94\" width=\"110\" height=\"140\" rx=\"14\" fill=\"#d6ecee\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><rect x=\"344\" y=\"108\" width=\"82\" height=\"64.4\" rx=\"8\" fill=\"#5b6070\"/><rect x=\"352\" y=\"116\" width=\"66\" height=\"48.400000000000006\" rx=\"4\" fill=\"#cfe6b0\"/><path d=\"M365 138 l8 -14 l8 14z\" fill=\"#f08a3c\"/><circle cx=\"398\" cy=\"131\" r=\"7\" fill=\"#3aa8a0\"/><circle cx=\"366\" cy=\"207.2\" r=\"14\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><circle cx=\"366\" cy=\"207.2\" r=\"5\" fill=\"#4a2f1a\"/><circle cx=\"400\" cy=\"209.2\" r=\"7.5\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><circle cx=\"418\" cy=\"199.2\" r=\"7.5\" fill=\"#ffd36b\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"82\" r=\"22\" fill=\"#e5533d\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><text x=\"95\" y=\"91\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">紅</text><circle cx=\"385\" cy=\"82\" r=\"22\" fill=\"#3aa876\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><text x=\"385\" y=\"91\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">綠</text><path d=\"M150 214 C 200 240, 280 240, 330 214\" stroke=\"#4a2f1a\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"144\" y=\"204\" width=\"14\" height=\"22\" rx=\"4\" fill=\"#4a2f1a\"/><rect x=\"322\" y=\"204\" width=\"14\" height=\"22\" rx=\"4\" fill=\"#4a2f1a\"/><rect x=\"172\" y=\"120\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#8e6bd1\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><path d=\"M204 132 H290 M278 122 L292 132 L278 142\" stroke=\"#f08a3c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M284 186 L297.0 160 L310 186z\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M274 180 H190 M202 170 L188 180 L202 190\" stroke=\"#326891\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"288\" font-size=\"20\" fill=\"#9a8f80\" text-anchor=\"middle\" font-weight=\"400\">示意圖：方塊和三角只是記號，不是角色</text></svg>",
+    "src": "/mag/pokemon/images/swap.webp"
+   }
+  },
+  {
+   "id": "pokemon.end",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "田尻小時候喜歡收集昆蟲。後來，變成一套大家可以一起玩的遊戲。",
+   "en": "Tajiri liked collecting insects as a boy. Later, it became a game that everyone could play together.",
+   "src": [
+    16,
+    24
+   ],
+   "facts": [
+    "bug-to-game"
+   ]
+  },
+  {
+   "id": "pokemon.open",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "最後問你一個問題：如果有一件事你很想做，可是要等很久，你會怎麼讓自己繼續等下去？",
+   "en": "One last question: if there is something you really want to do, but you must wait a long time, how will you keep waiting?",
+   "src": []
+  },
+  {
+   "id": "pokemon.tell",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "想好了，就跟身邊的大人說說看。",
+   "en": "When you have an answer, tell a grown-up near you.",
+   "src": []
+  },
+  {
+   "id": "pokemon.try",
+   "type": "practice",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "title": {
+    "zh": "現在就試：慢慢數到 20，再抓",
+    "en": "Try it now: count slowly to 20, then catch"
+   },
+   "data": {
+    "tag": {
+     "zh": "本刊設計的小遊戲，不是田尻說的。",
+     "en": "This mini game is ours. Tajiri did not say this."
+    },
+    "steps": [
+     {
+      "zh": "想一隻你最喜歡的寶可夢。在心裡想，或在紙上畫下來都可以。",
+      "en": "Think of a Pokémon you like best. You can just think it, or draw it on paper."
+     },
+     {
+      "zh": "按「開始數」，跟著數字，慢慢數到 20。",
+      "en": "Press “Start counting”, and count along slowly to 20."
+     },
+     {
+      "zh": "數完 20，才可以按「抓」。",
+      "en": "Only after 20 can you press “Catch”."
+     },
+     {
+      "zh": "想先抓的時候，先吸一口氣，慢慢吐氣，再接著數。",
+      "en": "If you want to catch early, breathe in, breathe out slowly, and keep counting."
+     }
+    ],
+    "count": 20,
+    "tickMs": 1000,
+    "labels": {
+     "start": {
+      "zh": "開始數",
+      "en": "Start counting"
+     },
+     "pause": {
+      "zh": "先停一下",
+      "en": "Pause"
+     },
+     "resume": {
+      "zh": "接著數",
+      "en": "Keep counting"
+     },
+     "catch": {
+      "zh": "抓！",
+      "en": "Catch!"
+     },
+     "again": {
+      "zh": "再玩一次",
+      "en": "Play again"
+     }
+    },
+    "msg": {
+     "ready": {
+      "zh": "準備好了就按「開始數」。",
+      "en": "Press “Start counting” when you are ready."
+     },
+     "early": {
+      "zh": "想先抓嗎？沒關係。先吸一口氣，再慢慢吐氣。",
+      "en": "Want to catch early? That is okay. Breathe in, then breathe out slowly."
+     },
+     "breathe": {
+      "zh": "吸氣……慢慢吐氣……好了就接著數。",
+      "en": "Breathe in… breathe out slowly… keep counting when you are ready."
+     },
+     "ready20": {
+      "zh": "數到 20 了！可以抓囉。",
+      "en": "You counted to 20! Now you can catch."
+     },
+     "win": {
+      "zh": "抓到了！你數完 20 才動手，很棒。",
+      "en": "Caught! You counted all 20 before you moved. Nice work."
+     },
+     "badge": {
+      "zh": "你得到「耐心小勳章」了。它存在這台裝置上。",
+      "en": "You earned the “Patience Badge”. It is saved on this device."
+     }
+    },
+    "badge": {
+     "id": "patience",
+     "name": {
+      "zh": "耐心小勳章",
+      "en": "Patience Badge"
+     },
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 156\" role=\"img\" aria-label=\"耐心小勳章：一個金色勳章，中間有沙漏\" font-family=\"inherit\" font-weight=\"700\"><path d=\"M38 80 L24 134 L50 124 L62 150 L78 92z\" fill=\"#d6453a\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M82 80 L96 134 L70 124 L58 150 L42 92z\" fill=\"#e5533d\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"58\" r=\"48\" fill=\"#f5b83d\" stroke=\"#4a2f1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"58\" r=\"37\" fill=\"#ffe08a\" stroke=\"#d9941c\" stroke-width=\"3\"/><path d=\"M44 38 H76 M44 78 H76\" stroke=\"#4a2f1a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M48 40 H72 C72 52 64 56 60 58 C56 56 48 52 48 40z\" fill=\"#fff8ea\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M48 76 H72 C72 66 64 62 60 58 C56 62 48 66 48 76z\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M92 14 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\" fill=\"#fff\" stroke=\"#d9941c\" stroke-width=\"1.5\"/></svg>"
+    },
+    "icons": {
+     "net": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><line x1=\"26\" y1=\"22\" x2=\"42\" y2=\"44\" stroke=\"#a9753f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M6 14 Q6 36 18 38 Q30 36 30 14z\" fill=\"#e8f1f7\" stroke=\"#7a8c9e\" stroke-width=\"2\"/><ellipse cx=\"18\" cy=\"14\" rx=\"12\" ry=\"5\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"3\"/></svg>"
+    }
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "rev": 1,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "本機樣品初版：由 bedtime-pokemon.md 與 sources.md 已查證事實改寫成短段落互動版。"
+  },
+  {
+   "rev": 2,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "問答砍到 5 題（保留花多久、你會怎麼辦、線裡的小生物、擔心人家不要、後來怎麼樣）；正文合併求連貫；插圖改為可替換的 png／webp 插槽。"
+  },
+  {
+   "rev": 3,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "插畫風格改為可配置（articleStyle 與 styles/illustration-styles.json）；首圖換上繪本風 webp；其他圖仍是插槽加 SVG 後備。"
+  },
+  {
+   "rev": 4,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "四張繪本圖入頁（aspect 改 4/3，版面依圖自適應不裁切）；時間軸繪本圖下方保留調過色的 SVG 輔助圖對照年數。"
+  }
+ ]
+}

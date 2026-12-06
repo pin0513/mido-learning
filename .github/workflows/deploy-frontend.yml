@@ -39,6 +39,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: mag-check
+        run: bash tools/mag-check/check-all.sh
+
       - name: Google Auth
         id: auth
         uses: google-github-actions/auth@v2

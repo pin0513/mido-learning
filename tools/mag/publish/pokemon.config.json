@@ -1,0 +1,21 @@
+{
+  "theme": "blog",
+  "page": {
+    "draft": false,
+    "category": "人物故事",
+    "tags": [
+      "#等待",
+      "#耐心",
+      "#低年級"
+    ],
+    "author": "Paul",
+    "date": "2026年12月6日",
+    "brand": "100x",
+    "brandSub": "學習天地",
+    "srcNote": "只用第一手來源（田尻本人的訪問與談話、官方網站）。人物的話都標「大意是」，是中文意思，不是逐字翻譯。圖是自己畫的示意圖，沒有使用任何官方圖片，也沒有孩子的照片。"
+  },
+  "engine": {
+    "quizDefault": "on",
+    "titleTpl": "{title}｜100x學習天地・第 {no} 篇"
+  }
+}

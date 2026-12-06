@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+{{ROBOTS}}
+{{HEAD_ASSETS}}
+</head>
+<body {{BODY_ATTRS}}>
+<div class="wrap">
+  <header class="top">{{LOGO}}<span>{{BRAND}}</span></header>
+  {{BANNER}}
+  <header class="head">
+    <div class="chips"><span class="chip">{{CATEGORY}}</span><span class="chip time"><span data-mins>中文約 — 分鐘</span></span><span class="chip no" data-no>第 {{NO}} 篇</span></div>
+    <h1 class="art-h t" id="mag-title"></h1>
+    <p class="deck t" id="mag-deck"></p>
+    <p class="rt-note" data-rt-note></p>
+  </header>
+</div>
+<nav class="wrap ctl sticky" aria-label="閱讀設定">
+  {{LEVEL_GROUP}}
+  <div class="ctl-g"><span class="ctl-l" id="l-rd">三輪閱讀</span>
+    <div class="seg" role="group" aria-labelledby="l-rd">
+      <button type="button" data-round-btn="1" aria-pressed="{{R1}}">中文先讀</button>
+      <button type="button" data-round-btn="2" aria-pressed="{{R2}}">中英對照</button>
+      <button type="button" data-round-btn="3" aria-pressed="{{R3}}">全英文</button>
+    </div></div>
+</nav>
+<div class="wrap layout">
+  <aside class="toc" aria-label="目錄"><h2>這一篇的頁</h2><ol id="mag-toc"></ol></aside>
+  <main>
+    <div class="pages" id="mag-body"></div>
+    <div class="answers" id="mag-answers"></div>
+  </main>
+</div>
+<section class="wrap srcs" aria-labelledby="src-h">
+  <h2 id="src-h">資料來源 <span lang="en" style="font-size:1.0625rem;color:var(--ink-2)">Sources</span></h2>
+  <p class="src-note" lang="zh-Hant">{{SRC_NOTE}}</p>
+  <ol id="mag-src" class="src-list"></ol>
+</section>
+<footer class="wrap foot"><button type="button" class="btn" id="clear">清除這台裝置上的作答</button><button type="button" class="btn quizonly" id="copy-summary">複製作答摘要</button><span lang="zh-Hant">作答只存在這個瀏覽器，不會上傳。</span><span class="quizonly" id="copy-status" role="status" aria-live="polite"></span><div class="sum quizonly"><textarea id="summary-box" readonly hidden aria-label="作答摘要文字"></textarea></div>
+  <p class="pv" lang="zh-Hant" style="flex-basis:100%">想存成 PDF？用瀏覽器的「列印」（Windows 按 Ctrl＋P，Mac 按 ⌘＋P），印表機選「另存為 PDF」。<span class="quizonly">紙本會多一頁答案頁，預測題的答案在最後一頁。</span>這一篇不另外提供 PDF 檔下載。</p></footer>
+<div id="pop" class="pop" role="dialog" aria-label="字詞解釋" hidden>
+  <div class="ph"><div><div class="po" data-pop-orig></div><div class="po" style="font-size:1.0625rem;font-weight:700;color:var(--ink-2)" data-pop-head></div></div><button type="button" class="px" data-pop-close aria-label="關閉">✕</button></div>
+  <div class="pm" data-pop-meta></div><p data-pop-note></p>
+</div>
+{{SCRIPTS}}
+</body>
+</html>

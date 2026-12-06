@@ -1,0 +1,21 @@
+{
+  "id": "classic",
+  "nameZh": "經典版（巴菲特試點原版）",
+  "description": "巴菲特試點的原版版面：深綠＋奶油色、控制列（深淺／三輪閱讀／預覽呈現）。保留給舊內容相容與對照用。",
+  "css": "theme.css",
+  "shell": "shell.html",
+  "defaults": {
+    "roundDefault": 2,
+    "titleTpl": "{title}｜100x學習天地・第 {no} 篇",
+    "rtMode": "levels",
+    "noteTag": "off",
+    "voice": "classic",
+    "quizDefault": "on"
+  },
+  "pageDefaults": {
+    "brand": "100x學習天地",
+    "srcNote": "文中的 [數字] 對應這份清單。標「第一手」的是原文或官方網站；其餘是轉述或第三方轉載，已在清單上標明。",
+    "category": "人物"
+  },
+  "logo": "logo.svg"
+}
