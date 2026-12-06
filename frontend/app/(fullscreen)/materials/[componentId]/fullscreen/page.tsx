@@ -47,7 +47,7 @@ export default function FullscreenMaterialPage({
   // 教材版型：responsive 教材自適應、不需縮放；fixed 教材維持縮放 fallback
   const isResponsive = manifest?.layoutMode === 'responsive';
 
-  // 自動適應螢幕寬度（僅固定尺寸教材需要）
+  // 手動適應螢幕寬度（僅固定尺寸教材需要；不在載入或視窗大小改變時自動執行）
   const fitToScreen = useCallback(() => {
     if (isResponsive) {
       setScale(1);
@@ -61,13 +61,6 @@ export default function FullscreenMaterialPage({
       setScale(1);
     }
   }, [isResponsive]);
-
-  // 手機版自動適應 + 監聽視窗大小變化
-  useEffect(() => {
-    fitToScreen();
-    window.addEventListener('resize', fitToScreen);
-    return () => window.removeEventListener('resize', fitToScreen);
-  }, [fitToScreen]);
 
   // 發送鍵盤事件到 iframe
   const sendKeyToIframe = useCallback((key: string, type: 'keydown' | 'keyup') => {
