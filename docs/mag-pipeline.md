@@ -1,6 +1,6 @@
 # 100x學習天地文章管線
 
-刊物頁在 `frontend/public/mag`。Wright、Apple、Musk 仍用各自的 `mag.js`。巴菲特、寶可夢、忍者用同一份共用引擎。
+刊物頁在 `frontend/public/mag`。萊特兄弟、巴菲特、寶可夢、忍者用同一份共用引擎。Apple、Musk 仍用各自的 `mag.js`。萊特的舊版（含進階與 PDF）留在 `/mag/wright/classic`。
 
 ## 資料夾
 
@@ -14,7 +14,7 @@
 | `tools/mag/publish/*.config.json` | 上線用的主題設定（`draft: false`、問答開啟、標題含篇號）。 |
 | `tools/mag-check/` | CI 跑的檢查程式。`stage-for-repo.py` 會用 `tools/mag` 裡的版本覆寫這裡。 |
 
-`next.config.ts` 用一條 rewrite：`/mag/:slug([a-z][a-z0-9-]*)` → `/mag/:slug/index.html`。`_core` 有底線，不會被這條吃掉。Next 會把結尾斜線 308 到沒有斜線的網址，所以圖、字型、引擎都用絕對路徑：`/mag/_core/…`、`/mag/<slug>/images/….webp`。
+`next.config.ts` 用一條 rewrite：`/mag/:slug([a-z][a-z0-9-]*)` → `/mag/:slug/index.html`。`_core` 有底線，不會被這條吃掉。萊特舊版要另外一條，而且寫在通用規則上面：`/mag/wright/classic` → `/mag/wright/classic/index.html`。`frontend/app/sitemap.ts` 只列 `/mag/wright`，不列 `/mag/wright/classic`。Next 會把結尾斜線 308 到沒有斜線的網址，所以圖、字型、引擎都用絕對路徑：`/mag/_core/…`、`/mag/<slug>/images/….webp`。
 
 ## 篇號
 
@@ -22,7 +22,7 @@
 
 | 篇號 | slug | 引擎 |
 |---|---|---|
-| 1 | wright | 自己的 `mag.js` |
+| 1 | wright | 共用引擎，blog 主題（只有入門）。舊版在 `/mag/wright/classic` |
 | 2 | apple | 自己的 `mag.js` |
 | 3 | musk | 自己的 `mag.js` |
 | 4 | （金錢，尚未撰寫） | 不建目錄卡、不發明內容 |
@@ -69,6 +69,27 @@ python3 tools/mag/tools/stage-for-repo.py --out /tmp/mag-out \
 bash tools/mag-check/check-all.sh
 ```
 
-這支腳本會先確認 `test/broken.json` 失敗（6 個錯誤、3 個警告），再檢查每一篇 `content.json`。寶可夢、忍者的 `mag-check.json` 打開 `--kids`；忍者另外掃禁用詞。
+這支腳本會先確認 `test/broken.json` 失敗（6 個錯誤、3 個警告），再檢查每一篇 `content.json`。萊特、寶可夢、忍者的 `mag-check.json` 打開 `--kids`；忍者另外掃禁用詞。
 
 `.github/workflows/deploy-frontend.yml` 在 docker build 之前跑這支腳本。沒過就不會做出 image，也不會部署。`.github/workflows/frontend-image-smoke.yml` 在 PR 與 push 時也會跑，所以壞掉的文章在合併前就會被擋。
+
+## 改版舊文章（萊特兄弟是例子）
+
+舊的 `mag.js` 頁可以改成共用引擎，只留入門版，舊頁另開網址。萊特兄弟是第一篇這樣做的：
+
+1. 舊的 `index.html`、`mag.js`、`content.js`、`base.css`、`style.css`、`hero-flyer.jpg` 搬到 `frontend/public/mag/wright/classic/`。HTML 裡的 `/mag/wright/base.css` 這類資源改成 `/mag/wright/classic/…`。`data-slug` 仍是 `wright`，PDF 仍由 `mag.js` 指到 `/mag/wright/pdf/`，六份 PDF 留在原處。
+2. 用 `tools/mag/tools/build-article.py` 做出上線版，不要用開發版 `index.html`，也不要放離線單檔：
+
+```bash
+python3 tools/mag/tools/build-article.py \
+  --content frontend/public/mag/wright/content.json \
+  --config tools/mag/publish/wright.config.json \
+  --out-dir /tmp/wright-out \
+  --asset-base /mag/_core --page-base /mag/wright \
+  --no-single --pyftsubset "$(command -v pyftsubset)"
+python3 tools/mag/tools/add-classic-link.py frontend/public/mag/wright/index.html
+```
+
+   blog 主題的 `footNote` 只在草稿時出現，而且會跳脫 HTML，放不進連結。所以每次重建 `index.html` 都要再跑 `add-classic-link.py`，頁尾才有「進階版（舊版面）」。
+3. `mag-check.json` 設 `{"kids": true}`，跟寶可夢、忍者一樣由 `check-all.sh` 加 `--kids`。
+4. 目錄封面改用新的 `images/hero.webp`。`sitemap.ts` 不加 `/mag/wright/classic`。

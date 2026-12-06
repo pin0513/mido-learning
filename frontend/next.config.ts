@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
       // 兒童雙語刊物：public/mag 下的靜態 HTML。目錄網址不會自動找 index.html，所以改寫成各篇的 index.html。
       // slug 以字母開頭，不會吃到 _core。結尾斜線由 Next 預設轉成不帶斜線（308），所以靜態頁裡的資源一律用絕對路徑。
       { source: "/mag", destination: "/mag/index.html" },
+      // 萊特舊版（含進階與 PDF）在子路徑。必須寫在通用 slug 規則上面，否則進不到 classic。
+      { source: "/mag/wright/classic", destination: "/mag/wright/classic/index.html" },
       { source: "/mag/:slug([a-z][a-z0-9-]*)", destination: "/mag/:slug/index.html" },
     ];
   },
