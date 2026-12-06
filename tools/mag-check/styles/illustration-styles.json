@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "default": "picture-book-gouache",
+  "notes": "插畫風格可配置，不寫死在文章裡。content.json 的 articleStyle 選一個 preset id；單張圖可用 styleOverride 覆寫。改風格或加新 preset 只改這份檔，再跑 tools/build-image-prompts。forbiddenShared 只放『每一篇都適用』的禁止項；某一篇另外不准畫的東西（例如某個品牌的官方角色）寫在該篇 content.json 的 imageForbidden，或用 --extra-forbidden 檔。",
+  "forbiddenShared": {
+    "zh": [
+      "任何品牌、遊戲、電影的官方角色、官方標誌、遊戲畫面或受著作權保護的造型",
+      "任何品牌 logo、商標，或可辨識的廠牌實機外形",
+      "真人長相或可辨認的肖像",
+      "孩子的照片；若畫小孩，只能是繪畫中的背影或不露臉，不能是照片",
+      "圖裡的文字、字母、數字、標題、對白框、浮水印或簽名"
+    ],
+    "en": [
+      "No official characters, official logos, game screenshots, or copyrighted designs from any brand, game, or film",
+      "No brand logos, trademarks, or identifiable commercial hardware",
+      "No real people's faces or identifiable likeness",
+      "No photographs of children; if a child appears, it must be a drawing, shown only from behind or with no visible face",
+      "No text, letters, numbers, typography, titles, captions, speech bubbles, watermarks, or signatures in the image"
+    ]
+  },
+  "presets": [
+    {
+      "id": "picture-book-gouache",
+      "nameZh": "繪本水粉",
+      "nameEn": "Picture-book gouache",
+      "prompt": "Warm children's picture-book illustration, soft gouache and colored pencil texture, cream and pastel palette. Gentle natural light, a slight grain of paper, hand-painted edges, cozy and clear for young readers. Not photorealistic, not 3D, not an anime screenshot, not glossy digital airbrush.",
+      "colors": {
+        "zh": "暖奶油底，淡綠、淺天空、沙色、柔和土橘，褐色鉛筆線。",
+        "en": "Cream paper base, pastel green, pale sky, warm sand, soft terracotta, brown pencil lines.",
+        "swatches": [
+          "#fff3e0",
+          "#d7ead0",
+          "#cde4ef",
+          "#f3e0c4",
+          "#f0a56c",
+          "#6b4a2e"
+        ]
+      }
+    },
+    {
+      "id": "flat-vector",
+      "nameZh": "平面向量",
+      "nameEn": "Flat vector",
+      "prompt": "Flat vector children's illustration, clean geometric shapes, limited flat color blocks, soft rounded corners, a hint of paper grain, no heavy gradients. Friendly and simple, like cut-paper in a modern picture book. Not photorealistic, not 3D, not a glossy icon set.",
+      "colors": {
+        "zh": "奶油底，珊瑚、藍綠、淡黃、暖褐線，顏色分區清楚。",
+        "en": "Cream background, coral, teal, soft yellow, warm brown outlines, clearly separated color areas.",
+        "swatches": [
+          "#fff6ea",
+          "#e8896a",
+          "#3f8f8a",
+          "#f3d36b",
+          "#4a2f1a",
+          "#d6ecee"
+        ]
+      }
+    },
+    {
+      "id": "ink-line-watercolor",
+      "nameZh": "墨線淡彩",
+      "nameEn": "Ink line and watercolor",
+      "prompt": "Ink line and light watercolor children's illustration, visible gentle ink outlines, soft watercolor washes on cream paper, plenty of breathing space, light blooms of color. Not photorealistic, not dense comic hatching, not a dark ink wash painting.",
+      "colors": {
+        "zh": "米色紙，淡墨或褐色線，淺層水彩：綠、赭、天空藍。",
+        "en": "Cream paper, light ink or brown lines, thin washes of green, ochre, and sky blue.",
+        "swatches": [
+          "#f7f1e4",
+          "#2b2a28",
+          "#7a5a3a",
+          "#b7cbb0",
+          "#d9b789",
+          "#b9d3e0"
+        ]
+      }
+    }
+  ]
+}

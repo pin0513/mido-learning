@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""依 content.json 與 styles/illustration-styles.json，為每張故事圖組出完整 prompt。
+風格不寫死：articleStyle 選 preset，單張可用 styleOverride。輸出 content.json 旁的 image-prompts.json。
+禁止項 = 風格檔 forbiddenShared（每篇都適用）＋ content.json 的 imageForbidden（這篇另外不准畫的）＋ --extra-forbidden 檔（舊內容不改 content 時用）。"""
+import json, argparse, datetime, pathlib, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent  # engine-shared/
+
+def die(msg):
+    print('ERROR', msg, file=sys.stderr); sys.exit(1)
+
+def load_styles(path):
+    s = json.loads(path.read_text(encoding='utf-8'))
+    presets = {p['id']: p for p in s.get('presets') or []}
+    if not presets:
+        die(f'{path} 沒有 presets')
+    return s, presets
+
+def images_of(content):
+    out = []
+    hero = (content.get('meta') or {}).get('hero')
+    if hero:
+        out.append({'id': 'hero', 'title': (content.get('meta') or {}).get('title'), **hero})
+    for n in content.get('nodes') or []:
+        if n.get('type') == 'fig' and n.get('figId') == 'illus':
+            d = dict(n.get('data') or {})
+            out.append({'id': n['id'], 'title': n.get('title'), **d})
+    return out
+
+def compose(style, scene, aspect, shared_en, colors):
+    forbidden = '\n'.join(f'- {x}' for x in shared_en)
+    color_en = (colors or {}).get('en') or ''
+    sw = (colors or {}).get('swatches') or []
+    sw_txt = (' Color swatches: ' + ', '.join(sw) + '.') if sw else ''
+    return (
+        f"{style['prompt'].rstrip('.')}.\n\n"
+        f"Scene:\n{scene.strip()}\n\n"
+        f"Aspect ratio: {aspect} (exactly this ratio; compose to fill the frame, do not letterbox inside the artwork).\n"
+        f"Color guidance: {color_en}{sw_txt}\n\n"
+        f"Do not include:\n{forbidden}\n\n"
+        "Single illustration, whole picture first, then main, secondary, and supporting details. "
+        "Not a crowded infographic, not a collage, not a comic page with panels."
+    )
+
+def main():
+    ap = argparse.ArgumentParser(description='為故事圖組出完整生圖 prompt')
+    ap.add_argument('--content', required=True, help='文章的 content.json')
+    ap.add_argument('--styles', default=str(ROOT / 'styles' / 'illustration-styles.json'))
+    ap.add_argument('--out', default=None, help='預設：content.json 旁的 image-prompts.json')
+    ap.add_argument('--extra-forbidden', default=None, help='JSON：{"zh":[...],"en":[...]}，這篇另外不准畫的東西')
+    args = ap.parse_args()
+    cpath, spath = map(pathlib.Path, (args.content, args.styles))
+    opath = pathlib.Path(args.out) if args.out else cpath.parent / 'image-prompts.json'
+    content = json.loads(cpath.read_text(encoding='utf-8'))
+    styles, presets = load_styles(spath)
+    article = content.get('articleStyle') or styles.get('default')
+    if article not in presets:
+        die(f'articleStyle「{article}」不在 {spath.name} 的 presets 裡（現有：{", ".join(presets)}）')
+    shared_en = (styles.get('forbiddenShared') or {}).get('en') or []
+    if not shared_en:
+        die('風格檔缺少 forbiddenShared.en')
+    extra_en = list((content.get('imageForbidden') or {}).get('en') or [])
+    if args.extra_forbidden:
+        extra_en += list(json.loads(pathlib.Path(args.extra_forbidden).read_text(encoding='utf-8')).get('en') or [])
+    shared_en = shared_en + extra_en
+    items = []
+    for im in images_of(content):
+        sid = im.get('styleOverride') or article
+        if sid not in presets:
+            die(f'{im["id"]} 的 styleOverride「{sid}」不在風格檔裡')
+        scene, aspect = (im.get('scene') or '').strip(), im.get('aspect') or im.get('ratio')
+        if not scene:
+            die(f'{im["id"]} 缺少 scene（英文場景描述）')
+        if not aspect:
+            die(f'{im["id"]} 缺少 aspect')
+        st = presets[sid]
+        items.append({
+            'id': im['id'],
+            'slot': im.get('slot') or im['id'],
+            'aspect': aspect,
+            'style': sid,
+            'styleNameZh': st.get('nameZh'),
+            'alt': im.get('alt'),
+            'caption': im.get('caption'),
+            'scene': scene,
+            'prompt': compose(st, scene, aspect, shared_en, st.get('colors')),
+        })
+    out = {
+        'articleStyle': article,
+        'stylesFile': str(spath),
+        'extraForbiddenCount': len(extra_en),
+        'generated': datetime.date.today().isoformat(),
+        'count': len(items),
+        'images': items,
+    }
+    opath.write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(f'ok {opath}  {len(items)} 張，文章風格 {article}')
+    for it in items:
+        print(f'  {it["id"]}  {it["aspect"]}  {it["style"]}')
+
+if __name__ == '__main__':
+    main()

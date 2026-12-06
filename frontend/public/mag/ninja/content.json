@@ -1,0 +1,1076 @@
+{
+ "$schema": "mag-article/1",
+ "slug": "ninja",
+ "articleRev": 2,
+ "articleStyle": "picture-book-gouache",
+ "updated": "2026-12-06",
+ "meta": {
+  "title": {
+   "zh": "忍者書裡的第一句話",
+   "en": "The First Line of a Ninja Book"
+  },
+  "pdfTitle": "忍者書裡的第一句話",
+  "deck": {
+   "zh": "很多忍者故事是傳說。我們來看一本真的留下來的書，看看它開頭先寫了什麼，再試試看自己能不能先停一下。",
+   "en": "Many ninja stories are legends. Let’s look at a real book that has survived, see what it says first, and try pausing before we act."
+  },
+  "status": "published",
+  "hero": {
+   "slot": "hero",
+   "aspect": "16/9",
+   "scene": "A quiet interior still life in soft window light: a very old closed book with a plain, worn, handmade cover tied with a cord, lying on a warm wooden table. Behind it, a window frames a green mountain valley with a few old farmhouses far away. The book cover and pages carry no writing at all, only worn texture. Calm and gentle mood, whole room first, then the table, then the book. No people, no faces, no weapons, no text, no real museum or identifiable building.",
+   "alt": {
+    "zh": "榻榻米房間裡，矮木桌上放著一本用細繩綁著的舊書；推開的窗戶外是山谷和遠遠的老房子。示意圖，不是真的書。",
+    "en": "In a tatami room, a very old book tied with a cord lies on a low wooden table; through the open window, a valley and far-off old houses. A diagram, not the real book."
+   },
+   "caption": {
+    "zh": "示意圖：榻榻米房間裡，矮木桌上放著一本用細繩綁著的舊書；窗外是山谷和老房子。這不是《萬川集海》真正的樣子，只是畫出來幫你想像。",
+    "en": "A diagram: in a tatami room, a very old book tied with a cord sits on a low wooden table; through the window are a valley and old houses. This is not how the real “Bansenshukai” looks. It is drawn to help you imagine."
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" role=\"img\" aria-label=\"示意圖：木桌上放著一本很舊的書，窗外是山谷和老房子\" font-family=\"inherit\" font-weight=\"700\"><rect width=\"480\" height=\"270\" fill=\"#fff3e0\"/><rect x=\"110\" y=\"26\" width=\"260\" height=\"140\" rx=\"10\" fill=\"#d8ecf0\" stroke=\"#4a2f1a\" stroke-width=\"4\"/><path d=\"M110 130 L170 80 L215 118 L270 62 L330 110 L370 90 V166 H110z\" fill=\"#b7d6a6\" stroke=\"#5f9a63\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(150 118) scale(0.5)\"><rect x=\"0\" y=\"22\" width=\"70\" height=\"40\" fill=\"#f1dfbf\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M-8 24 L35 0 L78 24z\" fill=\"#8a5a38\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"34\" width=\"16\" height=\"16\" fill=\"#d8ecf0\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><rect x=\"44\" y=\"38\" width=\"14\" height=\"24\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/></g><g transform=\"translate(300 122) scale(0.45)\"><rect x=\"0\" y=\"22\" width=\"70\" height=\"40\" fill=\"#f6e8cf\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M-8 24 L35 0 L78 24z\" fill=\"#8a5a38\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"34\" width=\"16\" height=\"16\" fill=\"#d8ecf0\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><rect x=\"44\" y=\"38\" width=\"14\" height=\"24\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/></g><g transform=\"translate(240 126) scale(0.6)\"><rect x=\"-4\" y=\"0\" width=\"8\" height=\"26\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"-6\" r=\"22\" fill=\"#9cc98a\" stroke=\"#5f9a63\" stroke-width=\"3\"/></g><path d=\"M240 26 V166 M110 96 H370\" stroke=\"#4a2f1a\" stroke-width=\"4\"/><rect x=\"0\" y=\"176\" width=\"480\" height=\"94\" fill=\"#c99a62\"/><path d=\"M0 206 H480 M0 236 H480\" stroke=\"#a8763f\" stroke-width=\"3\" opacity=\".6\"/><g transform=\"translate(160 150) rotate(-4)\"><rect x=\"0\" y=\"12\" width=\"170\" height=\"86\" rx=\"6\" fill=\"#b9854e\" stroke=\"#4a2f1a\" stroke-width=\"4\"/><rect x=\"8\" y=\"2\" width=\"162\" height=\"86\" rx=\"6\" fill=\"#d9a56a\" stroke=\"#4a2f1a\" stroke-width=\"4\"/><rect x=\"20\" y=\"14\" width=\"138\" height=\"62\" rx=\"4\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><path d=\"M30 2 V88 M36 2 V88\" stroke=\"#8a5a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"45\" r=\"13\" fill=\"#f4e6c8\" stroke=\"#4a2f1a\" stroke-width=\"3\"/></g></svg>",
+   "src": "/mag/ninja/images/hero.webp"
+  },
+  "no": 7
+ },
+ "levels": {
+  "beg": {
+   "label": {
+    "zh": "低年級",
+    "en": "Lower grades"
+   },
+   "pages": [
+    {
+     "id": "ninja.pg1",
+     "h": {
+      "zh": "傳說，和一本真的書",
+      "en": "Legends, and a Real Book"
+     },
+     "nodes": [
+      "ninja.intro",
+      "ninja.legend",
+      "ninja.today",
+      "ninja.book",
+      "ninja.year",
+      "ninja.q1",
+      "ninja.open1",
+      "ninja.open2",
+      "ninja.q2"
+     ]
+    },
+    {
+     "id": "ninja.pg2",
+     "h": {
+      "zh": "一句很老的話",
+      "en": "A Very Old Saying"
+     },
+     "nodes": [
+      "ninja.virtue",
+      "ninja.lunyu",
+      "ninja.quote",
+      "ninja.modern",
+      "ninja.unchecked",
+      "ninja.fig-water",
+      "ninja.q3"
+     ]
+    },
+    {
+     "id": "ninja.pg3",
+     "h": {
+      "zh": "後來呢？",
+      "en": "And Then?"
+     },
+     "nodes": [
+      "ninja.ask",
+      "ninja.q4",
+      "ninja.copied",
+      "ninja.kept",
+      "ninja.fig-valley",
+      "ninja.result",
+      "ninja.q5",
+      "ninja.open",
+      "ninja.tell"
+     ]
+    },
+    {
+     "id": "ninja.pg4",
+     "h": {
+      "zh": "現在就試",
+      "en": "Try It Now"
+     },
+     "nodes": [
+      "ninja.fig-breath",
+      "ninja.try"
+     ]
+    }
+   ]
+  }
+ },
+ "lexicon": {},
+ "sources": [
+  {
+   "n": 19,
+   "t": "伊賀流忍者相關舊站所載『萬川集海』「正心第一」「刃心」現代日文語譯（只用「正心」與孔子那一句的出現；不用同節其他內容）",
+   "u": "https://www.iganinja.jp/old/japanese/mansen/mansen11.html",
+   "grade": "B（博物館系統提供的現代語譯，不是 1676 年抄本的逐字對照）",
+   "primary": false
+  },
+  {
+   "n": 21,
+   "t": "伊賀市數位博物館 ADEAC：『萬川集海』卷之一「正心一」（伊賀流忍者博物館藏）與翻刻正文",
+   "u": "https://adeac.jp/iga-city/texthtml/d200020/mp000090-100020/ht200090",
+   "grade": "A（博物館藏本的官方翻刻）／B（解題整理）",
+   "primary": true
+  },
+  {
+   "n": 25,
+   "t": "《論語・衛靈公第十五》：「巧言亂德，小不忍則亂大謀。」（傳世經典原文，不是《萬川集海》本文）",
+   "u": "https://zh.wikisource.org/wiki/論語/衞靈公第十五",
+   "grade": "A（傳世經典原文）",
+   "primary": true
+  },
+  {
+   "n": 26,
+   "t": "日本國立公文書館數位檔案：內閣文庫本『万川集海』（特113-0005）的書誌；本次沒有逐頁判讀內文",
+   "u": "https://www.digital.archives.go.jp/file/1271625",
+   "grade": "A（國家檔案館藏本的官方書誌）",
+   "primary": true
+  }
+ ],
+ "facts": {
+  "book": {
+   "id": "book",
+   "label": {
+    "zh": "《萬川集海》是一本忍者的書",
+    "en": "“Bansenshukai” is a book about ninja"
+   },
+   "src": [
+    21
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "year": {
+   "id": "year",
+   "label": {
+    "zh": "傳統說法：1676 年（延寶四年）編成",
+    "en": "Traditional account: compiled in 1676"
+   },
+   "src": [
+    21
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "seishin": {
+   "id": "seishin",
+   "label": {
+    "zh": "開頭原文：忍者最根本的是「正心」；正心在於守住仁義忠信",
+    "en": "The opening text says the root of a ninja is “seishin” (a right heart), which means keeping humaneness, justice, loyalty and trust"
+   },
+   "src": [
+    21
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "lunyu": {
+   "id": "lunyu",
+   "label": {
+    "zh": "《論語》：小不忍則亂大謀",
+    "en": "Analects: if you cannot bear small things, big plans get spoiled"
+   },
+   "src": [
+    25
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "modern": {
+   "id": "modern",
+   "label": {
+    "zh": "現代日文語譯裡引了孔子這一句（原書那一頁還沒對過）",
+    "en": "The modern Japanese translation quotes Confucius on this (the original page has not been checked)"
+   },
+   "src": [
+    19
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "survived": {
+   "id": "survived",
+   "label": {
+    "zh": "三百多年後，還讀得到書開頭那句",
+    "en": "More than 300 years later, the opening line can still be read"
+   },
+   "src": [
+    21,
+    26
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "copied": {
+   "id": "copied",
+   "label": {
+    "zh": "書有抄本傳下來",
+    "en": "Handwritten copies have survived"
+   },
+   "src": [
+    26
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "kept": {
+   "id": "kept",
+   "label": {
+    "zh": "伊賀的博物館收著它；日本國立公文書館也收著一部抄本",
+    "en": "A museum in Iga keeps a copy; the National Archives of Japan keeps another"
+   },
+   "src": [
+    21,
+    26
+   ],
+   "layers": [
+    "beg"
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "id": "ninja.intro",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "先說一件很重要的事：很多忍者的故事，其實是傳說。",
+   "en": "First, something important: many ninja stories are really legends.",
+   "src": []
+  },
+  {
+   "id": "ninja.legend",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "傳說，是大家一說再說的故事。很好玩，可是不一定和真正發生過的事一樣。傳說和歷史，常常混在一起。",
+   "en": "A legend is a story that people tell again and again. It can be fun, but it may not match what really happened. Legends and history often get mixed together.",
+   "src": []
+  },
+  {
+   "id": "ninja.today",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "所以今天，我們不講傳說，來看一本真的留下來的書。",
+   "en": "So today we skip the legends and look at a real book that has survived.",
+   "src": []
+  },
+  {
+   "id": "ninja.book",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "大約三百多年前，有一本忍者的書，叫做《萬川集海》。",
+   "en": "More than 300 years ago, there was a book about ninja called “Bansenshukai”.",
+   "src": [
+    21
+   ],
+   "facts": [
+    "book"
+   ]
+  },
+  {
+   "id": "ninja.year",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "人們通常說，它是在 1676 年編成的。這是傳統的說法。",
+   "en": "People usually say it was put together in 1676. That is the traditional account.",
+   "src": [
+    21
+   ],
+   "facts": [
+    "year"
+   ]
+  },
+  {
+   "id": "ninja.q1",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "predict",
+   "after": "ninja.year",
+   "src": [
+    21
+   ],
+   "facts": [
+    "seishin"
+   ],
+   "stem": {
+    "zh": "你猜，這本忍者的書，一開頭先寫什麼？",
+    "en": "What do you guess this ninja book wrote first, at the very beginning?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "怎麼跑得很快",
+     "en": "How to run very fast",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "先把心放正",
+     "en": "First, set your heart right",
+     "actual": true
+    },
+    {
+     "k": "C",
+     "zh": "怎麼躲起來",
+     "en": "How to hide",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "ninja.open1",
+    "ninja.open2",
+    "ninja.q2"
+   ],
+   "hint": {
+    "zh": "想一想：一本書的第一句，常常是最重要的話。",
+    "en": "Think: the first line of a book is often the most important one."
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看，博物館整理出來的開頭原文。",
+    "en": "Let’s see the opening text that the museum has written out."
+   }
+  },
+  {
+   "id": "ninja.open1",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "伊賀市的數位博物館，把這本書開頭的原文整理出來了。",
+   "en": "A digital museum in Iga City has written out the opening of this book.",
+   "src": [
+    21
+   ],
+   "facts": [
+    "seishin"
+   ]
+  },
+  {
+   "id": "ninja.open2",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "原文的大意是：忍者最根本的，是「正心」，也就是先把心放正。",
+   "en": "The text says, roughly: the root of a ninja is “seishin”, which means setting your heart right first.",
+   "src": [
+    21
+   ],
+   "facts": [
+    "seishin"
+   ]
+  },
+  {
+   "id": "ninja.q2",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "think",
+   "after": "ninja.open2",
+   "src": [
+    21
+   ],
+   "facts": [
+    "seishin"
+   ],
+   "stem": {
+    "zh": "「先把心放正」，你覺得是什麼意思？",
+    "en": "What do you think “set your heart right first” means?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "先冷靜下來",
+     "en": "Calm down first",
+     "note": {
+      "zh": "冷靜下來，是一個很好的想法。",
+      "en": "Calming down is a good idea."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "想一想，做對的事",
+     "en": "Think, and do the right thing",
+     "note": {
+      "zh": "想一想什麼是對的，也是一個好想法。",
+      "en": "Thinking about what is right is a good idea too."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我還不太確定",
+     "en": "I am not sure yet",
+     "note": {
+      "zh": "不確定也沒關係，我們再往下看。",
+      "en": "Not being sure is fine. Let’s keep reading."
+     }
+    }
+   ],
+   "result": {
+    "zh": "書裡的原文是「正心」，我們把它說成「先把心放正」。每個人想的可以不一樣。",
+    "en": "The book’s word is “seishin”, and we say it as “set your heart right first”. Everyone can think about it in their own way."
+   }
+  },
+  {
+   "id": "ninja.virtue",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "書裡說，正心就是守住「仁、義、忠、信」。這是四個很老的好品格。本刊的白話說法：對人好、做對的事、對人忠心、說話算話。",
+   "en": "The book says seishin means keeping four old good qualities. In our own plain words: be kind, do what is right, stay loyal, and keep your word.",
+   "src": []
+  },
+  {
+   "id": "ninja.lunyu",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "還有一句很老的話，出自《論語》。孔子是很久以前的一位老師。",
+   "en": "There is also a very old saying from the “Analects”. Confucius was a teacher from long, long ago.",
+   "src": [
+    25
+   ],
+   "facts": [
+    "lunyu"
+   ]
+  },
+  {
+   "id": "ninja.quote",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "原文是：「小不忍則亂大謀。」大意是：小事如果忍不住，更重要的事就會亂掉。",
+   "en": "The original line is: “If you cannot bear small things, big plans get spoiled.” It means: if you cannot hold back on little things, the more important things can get messy.",
+   "src": [
+    25
+   ],
+   "facts": [
+    "lunyu"
+   ]
+  },
+  {
+   "id": "ninja.modern",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "後來有人把《萬川集海》翻成現代日文。那個翻譯裡，也引了孔子這句話。",
+   "en": "Later, someone translated “Bansenshukai” into modern Japanese. That translation also quotes Confucius on this.",
+   "src": [
+    19
+   ],
+   "facts": [
+    "modern"
+   ]
+  },
+  {
+   "id": "ninja.unchecked",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "提醒一下：這句話在忍者書原本的那一頁長什麼樣子，本刊還沒有一筆一筆對過。",
+   "en": "A reminder: we have not yet checked, word by word, how this line looks on the original page of the ninja book.",
+   "src": []
+  },
+  {
+   "id": "ninja.fig-water",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "illus",
+   "title": {
+    "zh": "兩個水面",
+    "en": "Two pools of water"
+   },
+   "src": [
+    25
+   ],
+   "data": {
+    "slot": "water",
+    "aspect": "4/3",
+    "scene": "A calm, simple comparison in one picture: two small ponds side by side in soft daylight, seen from slightly above. The left pond is perfectly still and clear, reflecting pale sky and a few green leaves. The right pond has gentle rings of ripples spreading from a small pebble that has just dropped in. Shared ground of grass and smooth stones around both ponds. No people, no animals, no text.",
+    "alt": {
+     "zh": "草地裡兩個小水池並排：左邊的水面平平的、映著雲，右邊的水面有一圈一圈的波紋。示意圖。",
+     "en": "Two small ponds side by side in a meadow: still and reflecting clouds on the left, with rings of ripples on the right. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：本刊自己的比喻，不是書上說的。草地裡有兩個小水池，左邊平靜得映出雲，右邊有一圈圈波紋。",
+     "en": "A diagram: this picture is our own comparison, not something the book says. In a meadow are two small ponds: the left one is still and reflects the clouds; the right one has rings of ripples."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：左邊的水面很平靜，右邊的水面有一圈一圈的波動\" font-family=\"inherit\" font-weight=\"700\"><rect width=\"480\" height=\"360\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"40\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"44\" font-size=\"26\" fill=\"#4a2f1a\">兩個水面</text><rect x=\"24\" y=\"90\" width=\"204\" height=\"190\" rx=\"14\" fill=\"#bfe0ea\" stroke=\"#6fb2c6\" stroke-width=\"3\"/><path d=\"M54 160 H198 M74 210 H178\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"126\" cy=\"186\" r=\"22\" fill=\"#fff\" opacity=\".55\"/><rect x=\"252\" y=\"90\" width=\"204\" height=\"190\" rx=\"14\" fill=\"#bfe0ea\" stroke=\"#6fb2c6\" stroke-width=\"3\"/><path d=\"M266 130 q 18 -18 36 0 t 36 0 t 36 0 t 36 0 t 36 0\" stroke=\"#6fb2c6\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M266 168 q 18 -18 36 0 t 36 0 t 36 0 t 36 0 t 36 0\" stroke=\"#6fb2c6\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M266 206 q 18 -18 36 0 t 36 0 t 36 0 t 36 0 t 36 0\" stroke=\"#6fb2c6\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M266 244 q 18 -18 36 0 t 36 0 t 36 0 t 36 0 t 36 0\" stroke=\"#6fb2c6\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"296\" width=\"180\" height=\"40\" rx=\"20\" fill=\"#d9f2e4\" stroke=\"#3aa876\" stroke-width=\"2.5\"/><text x=\"126\" y=\"324\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">平靜</text><rect x=\"264\" y=\"296\" width=\"180\" height=\"40\" rx=\"20\" fill=\"#fdf0b8\" stroke=\"#e0b84a\" stroke-width=\"2.5\"/><text x=\"354\" y=\"324\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">有波動</text></svg>",
+    "src": "/mag/ninja/images/water.webp"
+   }
+  },
+  {
+   "id": "ninja.q3",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "think",
+   "after": "ninja.fig-water",
+   "src": [
+    25
+   ],
+   "facts": [
+    "lunyu"
+   ],
+   "stem": {
+    "zh": "小事如果忍不住，後面更重要的事就會亂掉。你有沒有遇過這樣的時候？",
+    "en": "If you cannot hold back on a little thing, the more important things can get messy. Have you ever had a time like that?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "很想馬上拿到玩具",
+     "en": "I wanted a toy right away",
+     "note": {
+      "zh": "想馬上拿，很正常。有時候停一下，會更順利。",
+      "en": "Wanting it right away is normal. A short pause can make things go better."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "很想大叫一聲",
+     "en": "I wanted to shout",
+     "note": {
+      "zh": "想大叫，也很正常。先吸一口氣，會舒服一點。",
+      "en": "Wanting to shout is normal too. A deep breath can help you feel better."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "很想先吃糖",
+     "en": "I wanted to eat the candy first",
+     "note": {
+      "zh": "想先吃，很正常。停一下，等一下吃會更開心。",
+      "en": "Wanting to eat first is normal. If you pause, it can feel even happier later."
+     }
+    },
+    {
+     "k": "D",
+     "zh": "好像還沒遇過",
+     "en": "I do not think so",
+     "note": {
+      "zh": "沒遇過也很好。以後遇到，可以想起這句話。",
+      "en": "That is fine. If it happens later, you can remember this saying."
+     }
+    }
+   ],
+   "result": {
+    "zh": "這句老話想說的，大意是：先停一停。",
+    "en": "This old saying is about this, roughly: pause first."
+   }
+  },
+  {
+   "id": "ninja.ask",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "這本很老的書，後來怎麼樣了？",
+   "en": "What happened to this very old book later?",
+   "src": []
+  },
+  {
+   "id": "ninja.q4",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "predict",
+   "after": "ninja.ask",
+   "src": [
+    26
+   ],
+   "facts": [
+    "copied"
+   ],
+   "stem": {
+    "zh": "你猜，這本很老的書，後來怎麼樣了？",
+    "en": "What do you guess happened to this very old book later?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "不見了，沒有人知道",
+     "en": "It disappeared and nobody knows",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "一筆一筆被抄下來，傳到現在",
+     "en": "It was copied by hand, stroke by stroke, and passed down until now",
+     "actual": true
+    },
+    {
+     "k": "C",
+     "zh": "被丟掉了",
+     "en": "It was thrown away",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "ninja.copied",
+    "ninja.kept",
+    "ninja.fig-valley",
+    "ninja.result",
+    "ninja.q5",
+    "ninja.open",
+    "ninja.tell"
+   ],
+   "hint": {
+    "zh": "想一想：如果大家都覺得這本書重要，會怎麼做？",
+    "en": "Think: if many people thought the book was important, what would they do?"
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看，這本書現在在哪裡。",
+    "en": "Let’s see where the book is now."
+   }
+  },
+  {
+   "id": "ninja.copied",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "它被一筆一筆抄下來，一直傳到現在。",
+   "en": "It was copied by hand, stroke by stroke, and passed down until now.",
+   "src": [
+    26
+   ],
+   "facts": [
+    "copied"
+   ]
+  },
+  {
+   "id": "ninja.kept",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "伊賀的博物館收著它。日本的國家檔案館，也收著一部抄本。",
+   "en": "A museum in Iga keeps a copy. The National Archives of Japan keeps another copy.",
+   "src": [
+    21,
+    26
+   ],
+   "facts": [
+    "kept"
+   ]
+  },
+  {
+   "id": "ninja.fig-valley",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "illus",
+   "title": {
+    "zh": "山谷裡的老房子",
+    "en": "Old houses in a valley"
+   },
+   "src": [
+    21
+   ],
+   "data": {
+    "slot": "valley",
+    "aspect": "4/3",
+    "scene": "A peaceful green mountain valley in soft daylight, seen as a whole first: gentle hills on both sides, a small stream winding through the middle, and a few old traditional wooden farmhouses with dark tiled roofs and paper-screen windows, with big trees and rice fields around them. Calm and quiet, no people, no animals, no vehicles, not a real identifiable building or landmark, no signs, no text.",
+    "alt": {
+     "zh": "綠色的山谷裡有幾間老房子、一層層稻田，中間有一條小河。示意圖，不是真的地方。",
+     "en": "A green valley with a few old houses, terraced rice fields, and a stream in the middle. A diagram, not a real place."
+    },
+    "caption": {
+     "zh": "示意圖：山谷裡有幾間老房子、一層層稻田，中間有一條小河。不是某個真的地方，也不是真的博物館。",
+     "en": "A diagram: a few old houses in a valley, with terraced rice fields and a stream in the middle. It is not a real place and not a real museum."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：山谷裡有幾間老房子，旁邊有樹和小河\" font-family=\"inherit\" font-weight=\"700\"><rect width=\"480\" height=\"360\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"40\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"44\" font-size=\"26\" fill=\"#4a2f1a\">山谷裡的老房子</text><circle cx=\"395\" cy=\"105\" r=\"26\" fill=\"#ffe27a\"/><path d=\"M3 250 L90 140 L150 205 L240 112 L330 200 L400 150 L477 240 V340 H3z\" fill=\"#b7d6a6\" stroke=\"#5f9a63\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M3 290 Q120 250 240 285 T477 275 V340 H3z\" fill=\"#a6cd93\"/><g transform=\"translate(70 222) scale(0.9)\"><rect x=\"0\" y=\"22\" width=\"70\" height=\"40\" fill=\"#f1dfbf\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M-8 24 L35 0 L78 24z\" fill=\"#8a5a38\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"34\" width=\"16\" height=\"16\" fill=\"#d8ecf0\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><rect x=\"44\" y=\"38\" width=\"14\" height=\"24\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/></g><g transform=\"translate(205 238) scale(1.05)\"><rect x=\"0\" y=\"22\" width=\"70\" height=\"40\" fill=\"#f6e8cf\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M-8 24 L35 0 L78 24z\" fill=\"#8a5a38\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"34\" width=\"16\" height=\"16\" fill=\"#d8ecf0\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><rect x=\"44\" y=\"38\" width=\"14\" height=\"24\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/></g><g transform=\"translate(350 226) scale(0.85)\"><rect x=\"0\" y=\"22\" width=\"70\" height=\"40\" fill=\"#f1dfbf\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M-8 24 L35 0 L78 24z\" fill=\"#8a5a38\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"34\" width=\"16\" height=\"16\" fill=\"#d8ecf0\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><rect x=\"44\" y=\"38\" width=\"14\" height=\"24\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/></g><g transform=\"translate(165 250) scale(0.9)\"><rect x=\"-4\" y=\"0\" width=\"8\" height=\"26\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"-6\" r=\"22\" fill=\"#9cc98a\" stroke=\"#5f9a63\" stroke-width=\"3\"/></g><g transform=\"translate(310 262) scale(0.8)\"><rect x=\"-4\" y=\"0\" width=\"8\" height=\"26\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"-6\" r=\"22\" fill=\"#9cc98a\" stroke=\"#5f9a63\" stroke-width=\"3\"/></g><g transform=\"translate(430 255) scale(0.7)\"><rect x=\"-4\" y=\"0\" width=\"8\" height=\"26\" fill=\"#a8763f\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"-6\" r=\"22\" fill=\"#9cc98a\" stroke=\"#5f9a63\" stroke-width=\"3\"/></g><path d=\"M150 335 Q230 300 330 335\" stroke=\"#6fb2c6\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "src": "/mag/ninja/images/valley.webp"
+   }
+  },
+  {
+   "id": "ninja.result",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "所以過了三百多年，我們還讀得到開頭那句：先把心放正。",
+   "en": "So after more than 300 years, we can still read the first line: set your heart right first.",
+   "src": [
+    21,
+    26
+   ],
+   "facts": [
+    "survived"
+   ]
+  },
+  {
+   "id": "ninja.q5",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "kind": "choice",
+   "after": "ninja.result",
+   "src": [
+    21
+   ],
+   "facts": [
+    "seishin"
+   ],
+   "stem": {
+    "zh": "這本書的開頭，要我們先記得什麼？",
+    "en": "What does the beginning of this book want us to remember first?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "先把心放正",
+     "en": "Set your heart right first",
+     "correct": true
+    },
+    {
+     "k": "B",
+     "zh": "比誰跑得快",
+     "en": "Who runs fastest",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：書的第一句，寫的是心。",
+      "en": "Think again: the first line is about the heart."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "趕快做完",
+     "en": "Finish in a hurry",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：書的第一句，寫的是心。",
+      "en": "Think again: the first line is about the heart."
+     }
+    }
+   ],
+   "why": {
+    "zh": "書開頭的原文，大意是：忍者最根本的，是「正心」，也就是先把心放正。",
+    "en": "The opening text says, roughly: the root of a ninja is “seishin”, which means setting your heart right first."
+   }
+  },
+  {
+   "id": "ninja.open",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "最後問你一個問題：下一次你心裡很想馬上去做一件事，你會先停一下嗎？",
+   "en": "One last question: next time you really want to do something right away, will you pause first?",
+   "src": []
+  },
+  {
+   "id": "ninja.tell",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "想好了，就跟身邊的大人說說看。然後，我們一起來試試看。",
+   "en": "When you have an answer, tell a grown-up near you. Then let’s try it together.",
+   "src": []
+  },
+  {
+   "id": "ninja.fig-breath",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "illus",
+   "title": {
+    "zh": "先停一下",
+    "en": "Pause first"
+   },
+   "src": [
+    25
+   ],
+   "data": {
+    "slot": "breath",
+    "aspect": "4/3",
+    "scene": "A child seen only from behind, sitting cross-legged on soft grass near a quiet pond at golden hour, shoulders relaxed, as if breathing slowly. Soft, pale circles of light and mist drift around the child, like gentle rings of breath. The child's face is not visible and there is no photograph-like realism. A few leaves on the grass. Calm and warm, no weapons, no other people, no text.",
+    "alt": {
+     "zh": "一個小孩的背影，穿黃上衣，坐在草地和水池旁邊，頭周圍有淡淡的光。示意圖，不是真人。",
+     "en": "A child seen from behind, in a yellow shirt, sitting on the grass by a pond, with a soft glow around the head. A diagram, not a real person."
+    },
+    "caption": {
+     "zh": "示意圖：本刊自己畫的，是小遊戲的樣子，不是書上說的。一個小孩的背影，坐在水池旁邊，頭周圍有淡淡的光。",
+     "en": "A diagram: our own drawing of the mini game, not something the book says. A child seen from behind, sitting by a pond, with a soft glow around the head."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：一個小孩的背影，盤腿坐著，旁邊有一圈一圈的呼吸圈\" font-family=\"inherit\" font-weight=\"700\"><rect width=\"480\" height=\"360\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"40\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"44\" font-size=\"26\" fill=\"#4a2f1a\">先停一下</text><ellipse cx=\"240\" cy=\"300\" rx=\"170\" ry=\"26\" fill=\"#9cc98a\" opacity=\".6\"/><circle cx=\"240\" cy=\"190\" r=\"118\" fill=\"none\" stroke=\"#6fb2c6\" stroke-width=\"4\" stroke-dasharray=\"8 8\" opacity=\".7\"/><circle cx=\"240\" cy=\"190\" r=\"82\" fill=\"#bfe0ea\" opacity=\".45\"/><ellipse cx=\"240\" cy=\"268\" rx=\"78\" ry=\"22\" fill=\"#f0b97c\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M190 262 Q192 190 240 186 Q288 190 290 262z\" fill=\"#fbf2dc\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"240\" cy=\"160\" r=\"30\" fill=\"#3b2a20\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><path d=\"M222 186 Q240 196 258 186\" stroke=\"#f0c79b\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M196 238 Q178 262 204 270 M284 238 Q302 262 276 270\" stroke=\"#4a2f1a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "src": "/mag/ninja/images/breath.webp"
+   }
+  },
+  {
+   "id": "ninja.try",
+   "type": "practice",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "title": {
+    "zh": "現在就試：先停五次呼吸，再去做",
+    "en": "Try it now: take five breaths, then go"
+   },
+   "data": {
+    "mode": "breath",
+    "tag": {
+     "zh": "本刊設計的小遊戲，不是《萬川集海》說的。",
+     "en": "This mini game is ours. The book does not say this."
+    },
+    "steps": [
+     {
+      "zh": "先選一件你現在很想馬上做的小事。",
+      "en": "First, choose one small thing you really want to do right now."
+     },
+     {
+      "zh": "按「開始呼吸」，看著圓圈：變大就吸氣，變小就吐氣。",
+      "en": "Press “Start breathing”. Watch the circle: breathe in when it grows, breathe out when it shrinks."
+     },
+     {
+      "zh": "做滿五次呼吸，才可以按「去做那件事」。",
+      "en": "After five full breaths, you can press “Go and do it”."
+     },
+     {
+      "zh": "想先去的時候，先吸一口氣。圓圈會繼續，次數不會歸零。",
+      "en": "If you want to go early, take a breath first. The circle keeps going, and your count does not reset."
+     }
+    ],
+    "ask": {
+     "zh": "你現在，最想馬上去做哪一件小事？",
+     "en": "Which small thing do you most want to do right now?"
+    },
+    "choices": [
+     {
+      "zh": "玩玩具",
+      "en": "play with toys"
+     },
+     {
+      "zh": "吃點心",
+      "en": "have a snack"
+     },
+     {
+      "zh": "看影片",
+      "en": "watch a video"
+     },
+     {
+      "zh": "我心裡想的那件事",
+      "en": "the thing in my mind"
+     }
+    ],
+    "count": 5,
+    "tickMs": 6000,
+    "labels": {
+     "start": {
+      "zh": "開始呼吸",
+      "en": "Start breathing"
+     },
+     "pause": {
+      "zh": "先停一下",
+      "en": "Pause"
+     },
+     "resume": {
+      "zh": "接著呼吸",
+      "en": "Keep breathing"
+     },
+     "catch": {
+      "zh": "去做那件事",
+      "en": "Go and do it"
+     },
+     "again": {
+      "zh": "再練一次",
+      "en": "Practice again"
+     }
+    },
+    "msg": {
+     "ready": {
+      "zh": "先選一件你現在很想馬上做的小事。",
+      "en": "First, choose one small thing you really want to do right now."
+     },
+     "chosen": {
+      "zh": "你很想去「{x}」。好，先做五次呼吸，再去。",
+      "en": "You really want to go for “{x}”. Okay, take five breaths first, then go."
+     },
+     "early": {
+      "zh": "想先去嗎？沒關係。先跟著圓圈呼吸，次數不會歸零。",
+      "en": "Want to go early? That is okay. Keep breathing with the circle. Your count does not reset."
+     },
+     "breathe": {
+      "zh": "圓圈變大，慢慢吸氣；圓圈變小，慢慢吐氣。",
+      "en": "When the circle grows, breathe in slowly. When it shrinks, breathe out slowly."
+     },
+     "ready20": {
+      "zh": "五次呼吸做完了！現在可以去做你選的那件事。",
+      "en": "Five breaths done! Now you can go and do the thing you chose."
+     },
+     "win": {
+      "zh": "你先停了五次呼吸，才去做。很棒。",
+      "en": "You took five breaths first, and then you went. Nice work."
+     },
+     "badge": {
+      "zh": "你得到「忍者靜心小勳章」了。它存在這台裝置上。",
+      "en": "You earned the “Ninja Calm Badge”. It is saved on this device."
+     }
+    },
+    "badge": {
+     "id": "calm",
+     "name": {
+      "zh": "忍者靜心小勳章",
+      "en": "Ninja Calm Badge"
+     },
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 156\" role=\"img\" aria-label=\"忍者靜心小勳章：同心圓的水波\" font-family=\"inherit\" font-weight=\"700\"><path d=\"M52 100 L62 154 L76 140 L102 150 L90 96z\" fill=\"#3f7677\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M30 96 L18 150 L44 140 L58 154 L68 100z\" fill=\"#4f8a8b\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"62\" r=\"52\" fill=\"#f6d57a\" stroke=\"#4a2f1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"62\" r=\"40\" fill=\"#fff3d6\" stroke=\"#4a2f1a\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"62\" r=\"26\" fill=\"none\" stroke=\"#6fb2c6\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"62\" r=\"14\" fill=\"none\" stroke=\"#6fb2c6\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"62\" r=\"4\" fill=\"#3f7677\"/><path d=\"M96 22 l5 10 11 1 -8 8 2 11 -10 -6 -10 6 2 -11 -8 -8 11 -1z\" fill=\"#fff\" stroke=\"#4a2f1a\" stroke-width=\"2\" transform=\"translate(-6 -8) scale(.8)\"/></svg>"
+    },
+    "icons": {
+     "go": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" role=\"img\" aria-label=\"葉子\" font-family=\"inherit\" font-weight=\"700\"><path d=\"M8 38 C8 14 24 6 42 6 C42 26 32 40 10 40z\" fill=\"#9cc98a\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M10 38 L34 16\" stroke=\"#4a2f1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    }
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "rev": 1,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "本機樣品初版：由 bedtime-ninja.md 與 sources.md 已查證事實改寫；五題（含 2 題你會怎麼想）；呼吸小遊戲；4 張圖留插槽加 SVG 後備，圖由 Paul 另外生。"
+  },
+  {
+   "rev": 2,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "四張繪本圖入頁（依實際比例自適應）；圖說對齊畫面並標示意圖；usedPrompt 記入 image-prompts.json。頁面期數標籤改為 meta.no 留空即不顯示（編號方式尚未定案）。"
+  }
+ ]
+}

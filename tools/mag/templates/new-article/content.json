@@ -1,0 +1,417 @@
+{
+ "$schema": "mag-article/1",
+ "slug": "example",
+ "articleRev": 1,
+ "updated": "2026-12-06",
+ "meta": {
+  "no": 99,
+  "title": {
+   "zh": "【範本】把這裡換成文章標題",
+   "en": "[Template] Replace this with the article title"
+  },
+  "pdfTitle": "範本",
+  "deck": {
+   "zh": "【範本】一兩句話：這篇會讓孩子想一想什麼？",
+   "en": "[Template] One or two sentences: what will this make a child think about?"
+  },
+  "status": "pilot-draft",
+  "page": {
+   "category": "人物故事",
+   "tags": [
+    "#範本"
+   ],
+   "draft": true,
+   "draftLabel": "範本・不是文章",
+   "footNote": "這是新文章的範本，內容是佔位文字，不是史實。"
+  }
+ },
+ "levels": {
+  "beg": {
+   "label": {
+    "zh": "低年級",
+    "en": "Lower grades"
+   },
+   "pages": [
+    {
+     "id": "example.page.1",
+     "h": {
+      "zh": "【範本】第一頁小標",
+      "en": "[Template] Page one heading"
+     },
+     "nodes": [
+      "example.intro",
+      "example.p1",
+      "example.p2",
+      "example.q1",
+      "example.p3",
+      "example.p4",
+      "example.q2"
+     ]
+    },
+    {
+     "id": "example.page.2",
+     "h": {
+      "zh": "【範本】第二頁小標",
+      "en": "[Template] Page two heading"
+     },
+     "nodes": [
+      "example.p5",
+      "example.note1",
+      "example.p6",
+      "example.q3",
+      "example.end"
+     ]
+    }
+   ]
+  }
+ },
+ "lexicon": {},
+ "sources": [
+  {
+   "n": 1,
+   "t": "（範本）請換成第一手來源：官方網站、論文、本人訪問",
+   "u": "https://example.com/replace-me",
+   "grade": "A（範本）",
+   "primary": true
+  }
+ ],
+ "facts": {
+  "example": {
+   "id": "example",
+   "label": {
+    "zh": "範本事實",
+    "en": "Template fact"
+   },
+   "src": [
+    1
+   ],
+   "layers": [
+    "beg"
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "id": "example.intro",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】這是一個真實的故事。換成你的開場。",
+   "en": "[Template] This is a true story. Replace this opening.",
+   "src": []
+  },
+  {
+   "id": "example.p1",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】第一段：一句一個意思，每段中文不超過 60 字。",
+   "en": "[Template] First paragraph: one idea per sentence, no more than 60 Chinese characters per paragraph.",
+   "src": [
+    1
+   ],
+   "facts": [
+    "example"
+   ]
+  },
+  {
+   "id": "example.p2",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】第二段：只寫查證過的事；人物的話標「大意是」。",
+   "en": "[Template] Second paragraph: write only checked facts; mark a person's words as “something like this”.",
+   "src": [
+    1
+   ],
+   "facts": [
+    "example"
+   ]
+  },
+  {
+   "id": "example.q1",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "src": [
+    1
+   ],
+   "kind": "predict",
+   "after": "example.p2",
+   "facts": [
+    "example"
+   ],
+   "stem": {
+    "zh": "【範本】你猜，接下來會怎麼樣？",
+    "en": "[Template] What do you guess happens next?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "【範本】選項甲",
+     "en": "[Template] Choice A",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "【範本】選項乙（史實）",
+     "en": "[Template] Choice B (the fact)",
+     "actual": true
+    },
+    {
+     "k": "C",
+     "zh": "【範本】選項丙",
+     "en": "[Template] Choice C",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "example.p3",
+    "example.p4"
+   ],
+   "hint": {
+    "zh": "想一想：線索在前面那一段。",
+    "en": "Think: the clue is in the paragraph before."
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is fine if it is different. Guessing is part of the fun."
+   },
+   "result": {
+    "zh": "我們來看看真正發生的事。",
+    "en": "Let’s see what really happened."
+   }
+  },
+  {
+   "id": "example.p3",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】第三段：揭曉答案。",
+   "en": "[Template] Third paragraph: reveal the answer.",
+   "src": [
+    1
+   ],
+   "facts": [
+    "example"
+   ]
+  },
+  {
+   "id": "example.p4",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】第四段。",
+   "en": "[Template] Fourth paragraph.",
+   "src": [
+    1
+   ],
+   "facts": [
+    "example"
+   ]
+  },
+  {
+   "id": "example.q2",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "src": [
+    1
+   ],
+   "kind": "think",
+   "after": "example.p4",
+   "facts": [
+    "example"
+   ],
+   "stem": {
+    "zh": "【範本】如果是你，你會怎麼做？",
+    "en": "[Template] What would you do?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "【範本】做法甲",
+     "en": "[Template] Way A",
+     "note": {
+      "zh": "這是個好辦法。",
+      "en": "That is a good way."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "【範本】做法乙",
+     "en": "[Template] Way B",
+     "note": {
+      "zh": "這樣做，也會有收穫。",
+      "en": "That can help, too."
+     }
+    }
+   ],
+   "result": {
+    "zh": "【範本】接回史實：故事裡的人是這樣做的。",
+    "en": "[Template] Back to the facts: this is what the person in the story did."
+   }
+  },
+  {
+   "id": "example.p5",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】第五段。",
+   "en": "[Template] Fifth paragraph.",
+   "src": [
+    1
+   ],
+   "facts": [
+    "example"
+   ]
+  },
+  {
+   "id": "example.note1",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】小知識框：解釋一個孩子可能不懂的詞。",
+   "en": "[Template] A small note box: explain a word a child may not know.",
+   "src": []
+  },
+  {
+   "id": "example.p6",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】第六段。",
+   "en": "[Template] Sixth paragraph.",
+   "src": [
+    1
+   ],
+   "facts": [
+    "example"
+   ]
+  },
+  {
+   "id": "example.q3",
+   "type": "quiz",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "src": [
+    1
+   ],
+   "kind": "choice",
+   "after": "example.p6",
+   "facts": [
+    "example"
+   ],
+   "stem": {
+    "zh": "【範本】故事裡，那個人做了什麼？",
+    "en": "[Template] In the story, what did the person do?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "【範本】正確答案",
+     "en": "[Template] The right answer",
+     "correct": true
+    },
+    {
+     "k": "B",
+     "zh": "【範本】選項乙",
+     "en": "[Template] Choice B",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：回頭看看第二段。",
+      "en": "Think again: look back at paragraph two."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "【範本】選項丙",
+     "en": "[Template] Choice C",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：這個選項跟故事對不上喔。",
+      "en": "Think again: this choice does not match the story."
+     }
+    }
+   ],
+   "why": {
+    "zh": "【範本】因為故事裡寫了這件事。",
+    "en": "[Template] Because the story says so."
+   }
+  },
+  {
+   "id": "example.end",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "【範本】結尾：問一個讓孩子自己想的問題。",
+   "en": "[Template] Ending: ask one question for the child to think about.",
+   "src": []
+  }
+ ],
+ "changelog": [
+  {
+   "rev": 1,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "新文章範本。"
+  }
+ ]
+}

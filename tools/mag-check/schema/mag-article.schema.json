@@ -1,80 +1,962 @@
 {
-  "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "mag-article/1",
-  "title": "100x學習天地 文章資料 v1（原型）",
-  "type": "object",
-  "required": ["$schema", "slug", "articleRev", "updated", "meta", "levels", "lexicon", "sources", "facts", "nodes", "changelog"],
-  "additionalProperties": false,
-  "properties": {
-    "$schema": {"const": "mag-article/1"},
-    "slug": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
-    "articleRev": {"type": "integer", "minimum": 1},
-    "updated": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-    "meta": {
-      "type": "object", "required": ["no", "title", "pdfTitle", "deck", "status"], "additionalProperties": false,
-      "properties": {"no": {"type": "integer"}, "title": {"$ref": "#/definitions/zhen"}, "pdfTitle": {"type": "string"}, "deck": {"$ref": "#/definitions/zhen"}, "status": {"enum": ["pilot-draft", "draft", "published"]}}
-    },
-    "levels": {
-      "type": "object", "minProperties": 1, "propertyNames": {"enum": ["beg", "adv"]},
-      "additionalProperties": {
-        "type": "object", "required": ["label", "pages"], "additionalProperties": false,
-        "properties": {
-          "label": {"$ref": "#/definitions/zhen"},
-          "pages": {"type": "array", "minItems": 1, "items": {
-            "type": "object", "required": ["id", "h", "nodes"], "additionalProperties": false,
-            "properties": {"id": {"$ref": "#/definitions/id"}, "h": {"$ref": "#/definitions/zhen"}, "nodes": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/id"}}}
-          }}
-        }
-      }
-    },
-    "lexicon": {"type": "object", "additionalProperties": {
-      "type": "object", "required": ["zh", "en", "ipa", "pos", "note"], "additionalProperties": false,
-      "properties": {"zh": {"type": "string"}, "en": {"type": "string"}, "ipa": {"type": "string"}, "pos": {"type": "string"},
-        "note": {"type": "object", "additionalProperties": {"type": "string"}}, "noteSrc": {"type": "object", "additionalProperties": {"type": "string"}}}}},
-    "sources": {"type": "array", "minItems": 1, "items": {
-      "type": "object", "required": ["n", "t", "u", "grade", "primary"], "additionalProperties": false,
-      "properties": {"n": {"type": "integer"}, "t": {"type": "string", "minLength": 1}, "u": {"type": "string", "pattern": "^https?://"}, "grade": {"type": "string", "minLength": 1}, "primary": {"type": "boolean"}}}},
-    "facts": {"type": "object", "additionalProperties": {
-      "type": "object", "required": ["id", "label", "src", "layers"], "additionalProperties": false,
-      "properties": {"id": {"type": "string"}, "label": {"type": "object", "required": ["zh"], "properties": {"zh": {"type": "string"}, "en": {"type": "string"}}}, "src": {"type": "array", "items": {"type": "integer"}}, "layers": {"type": "array", "items": {"enum": ["beg", "adv", "ext"]}}}}},
-    "nodes": {"type": "array", "minItems": 1, "items": {"oneOf": [
-      {"$ref": "#/definitions/textNode"}, {"$ref": "#/definitions/figNode"}, {"$ref": "#/definitions/quizNode"}]}},
-    "changelog": {"type": "array", "items": {
-      "type": "object", "required": ["rev", "date", "kind", "nodes", "note"], "additionalProperties": false,
-      "properties": {"rev": {"type": "integer"}, "date": {"type": "string"}, "kind": {"enum": ["add-quiz", "edit-quiz", "add-fact", "fix-text", "other"]}, "nodes": {"type": "array", "items": {"type": "string"}}, "src": {"type": "array", "items": {"type": "integer"}}, "note": {"type": "string"}, "approvedBy": {"type": "string"}}}}
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "$id": "mag-article/1",
+ "title": "100x學習天地 文章資料 v1（共用版：含 think 題型、illus 插圖、practice 小遊戲、meta.page／meta.engine、imageForbidden）",
+ "type": "object",
+ "required": [
+  "$schema",
+  "slug",
+  "articleRev",
+  "updated",
+  "meta",
+  "levels",
+  "lexicon",
+  "sources",
+  "facts",
+  "nodes",
+  "changelog"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "$schema": {
+   "const": "mag-article/1"
   },
-  "definitions": {
-    "id": {"type": "string", "pattern": "^[a-z0-9-]+\\.[a-z0-9+.-]+$"},
-    "zhen": {"type": "object", "required": ["zh", "en"], "additionalProperties": false, "properties": {"zh": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1}}},
-    "layers": {"type": "array", "minItems": 1, "items": {"enum": ["beg", "adv", "ext"]}},
-    "base": {"required": ["id", "type", "layers", "since", "rev"]},
-    "textNode": {
-      "type": "object", "required": ["id", "type", "layers", "since", "rev", "zh", "en", "src"], "additionalProperties": false,
-      "properties": {"id": {"$ref": "#/definitions/id"}, "type": {"enum": ["p", "note", "analogy", "guess", "frame"]}, "layers": {"$ref": "#/definitions/layers"},
-        "since": {"type": "integer", "minimum": 1}, "rev": {"type": "integer", "minimum": 1}, "zh": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1},
-        "src": {"type": "array", "items": {"type": "integer"}}, "facts": {"type": "array", "items": {"type": "string"}},
-        "rel": {"type": "array", "items": {"type": "object", "required": ["to", "kind"], "properties": {"to": {"type": "string"}, "kind": {"enum": ["see-also", "prerequisite", "person"]}}}}}
+  "slug": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9-]*$"
+  },
+  "articleStyle": {
+   "type": "string",
+   "minLength": 1,
+   "description": "styles/illustration-styles.json 裡的 preset id，不寫死風格"
+  },
+  "articleRev": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "updated": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "meta": {
+   "type": "object",
+   "required": [
+    "no",
+    "title",
+    "pdfTitle",
+    "deck",
+    "status"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "no": {
+     "type": "integer"
     },
-    "figNode": {
-      "type": "object", "required": ["id", "type", "layers", "since", "rev", "figId", "title", "src", "data"], "additionalProperties": false,
-      "properties": {"id": {"$ref": "#/definitions/id"}, "type": {"const": "fig"}, "layers": {"$ref": "#/definitions/layers"}, "since": {"type": "integer"}, "rev": {"type": "integer"},
-        "figId": {"enum": ["timeline"]}, "title": {"$ref": "#/definitions/zhen"}, "src": {"type": "array", "minItems": 1, "items": {"type": "integer"}}, "data": {"type": "object"}}
+    "title": {
+     "$ref": "#/definitions/zhen"
     },
-    "option": {
-      "type": "object", "required": ["k", "zh", "en"], "additionalProperties": false,
-      "properties": {"k": {"type": "string", "pattern": "^[A-D]$"}, "zh": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1},
-        "correct": {"const": true}, "actual": {"const": true}, "distractor": {"const": true}, "note": {"$ref": "#/definitions/zhen"}, "hint": {"$ref": "#/definitions/zhen"}}
+    "pdfTitle": {
+     "type": "string"
     },
-    "quizNode": {
-      "type": "object", "required": ["id", "type", "kind", "layers", "after", "since", "rev", "src", "facts", "stem", "options"], "additionalProperties": false,
-      "properties": {"id": {"$ref": "#/definitions/id"}, "type": {"const": "quiz"}, "kind": {"enum": ["choice", "predict"]}, "layers": {"$ref": "#/definitions/layers"},
-        "after": {"$ref": "#/definitions/id"}, "gate": {"type": "array", "items": {"$ref": "#/definitions/id"}},
-        "since": {"type": "integer", "minimum": 1}, "rev": {"type": "integer", "minimum": 1},
-        "src": {"type": "array", "minItems": 1, "items": {"type": "integer"}}, "facts": {"type": "array", "minItems": 1, "items": {"type": "string"}},
-        "scenario": {"type": "boolean"}, "stem": {"$ref": "#/definitions/zhen"},
-        "options": {"type": "array", "minItems": 2, "maxItems": 4, "items": {"$ref": "#/definitions/option"}},
-        "why": {"$ref": "#/definitions/zhen"}, "hint": {"$ref": "#/definitions/zhen"}, "result": {"$ref": "#/definitions/zhen"}, "same": {"$ref": "#/definitions/zhen"}, "diff": {"$ref": "#/definitions/zhen"},
-        "checks": {"type": "array", "items": {"type": "object", "required": ["expr", "eq"], "additionalProperties": false, "properties": {"expr": {"type": "string"}, "eq": {"type": "number"}}}}}
+    "deck": {
+     "$ref": "#/definitions/zhen"
+    },
+    "status": {
+     "enum": [
+      "pilot-draft",
+      "draft",
+      "published"
+     ]
+    },
+    "hero": {
+     "type": "object",
+     "required": [
+      "slot",
+      "aspect",
+      "scene",
+      "alt",
+      "caption"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "slot": {
+       "type": "string",
+       "minLength": 1
+      },
+      "aspect": {
+       "type": "string",
+       "pattern": "^[0-9]+/[0-9]+$"
+      },
+      "ratio": {
+       "type": "string",
+       "pattern": "^[0-9]+/[0-9]+$",
+       "description": "舊欄位，改用 aspect"
+      },
+      "scene": {
+       "type": "string",
+       "minLength": 8,
+       "description": "英文場景描述，只寫已查證的事"
+      },
+      "styleOverride": {
+       "type": "string",
+       "minLength": 1,
+       "description": "覆寫 articleStyle 的 preset id"
+      },
+      "alt": {
+       "$ref": "#/definitions/zhen"
+      },
+      "caption": {
+       "$ref": "#/definitions/zhen"
+      },
+      "src": {
+       "type": "string",
+       "description": "images/{slot}.webp 或 .png，或 data:image/png|webp"
+      },
+      "svg": {
+       "type": "string",
+       "pattern": "^<svg",
+       "description": "沒有繪本檔時的暫用圖"
+      }
+     }
+    },
+    "page": {
+     "type": "object",
+     "additionalProperties": false,
+     "description": "版面上的文字資訊（主題 shell 會用）。全部可省略，有預設。",
+     "properties": {
+      "category": {
+       "type": "string"
+      },
+      "tags": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "author": {
+       "type": "string"
+      },
+      "authorInitial": {
+       "type": "string",
+       "maxLength": 2
+      },
+      "date": {
+       "type": "string",
+       "description": "顯示用日期文字，例如 2026年12月6日；省略時用 content.updated"
+      },
+      "draft": {
+       "type": "boolean",
+       "description": "true 會顯示「草稿」標籤與頁尾提醒；正式發布前改 false"
+      },
+      "draftLabel": {
+       "type": "string"
+      },
+      "banner": {
+       "type": "string",
+       "description": "classic 主題頁首的橫幅文字"
+      },
+      "srcNote": {
+       "type": "string",
+       "description": "『資料來源』說明（給大人看）"
+      },
+      "footNote": {
+       "type": "string",
+       "description": "頁尾提醒（draft 為 true 時顯示）"
+      },
+      "brand": {
+       "type": "string"
+      },
+      "brandSub": {
+       "type": "string"
+      },
+      "adultToggle": {
+       "type": "string"
+      },
+      "bannerHtml": {
+       "type": "string",
+       "description": "classic 主題橫幅，可含 <code>、<b>（自己寫的 HTML，不要貼外部內容）"
+      }
+     }
+    },
+    "engine": {
+     "type": "object",
+     "additionalProperties": false,
+     "description": "引擎設定（會寫成 <body data-*>）。省略的用主題預設。",
+     "properties": {
+      "roundDefault": {
+       "enum": [
+        1,
+        2,
+        3
+       ]
+      },
+      "titleTpl": {
+       "type": "string",
+       "description": "{title} {no}"
+      },
+      "rtMode": {
+       "enum": [
+        "story",
+        "levels"
+       ]
+      },
+      "noteTag": {
+       "enum": [
+        "on",
+        "off"
+       ]
+      },
+      "voice": {
+       "enum": [
+        "kids",
+        "classic"
+       ]
+      },
+      "quizDefault": {
+       "enum": [
+        "on",
+        "off"
+       ]
+      },
+      "analogyLabel": {
+       "$ref": "#/definitions/zhen"
+      }
+     }
     }
+   }
+  },
+  "levels": {
+   "type": "object",
+   "minProperties": 1,
+   "propertyNames": {
+    "enum": [
+     "beg",
+     "adv"
+    ]
+   },
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "label",
+     "pages"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "label": {
+      "$ref": "#/definitions/zhen"
+     },
+     "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "h",
+        "nodes"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "$ref": "#/definitions/id"
+        },
+        "h": {
+         "$ref": "#/definitions/zhen"
+        },
+        "nodes": {
+         "type": "array",
+         "minItems": 1,
+         "items": {
+          "$ref": "#/definitions/id"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "lexicon": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "zh",
+     "en",
+     "ipa",
+     "pos",
+     "note"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "zh": {
+      "type": "string"
+     },
+     "en": {
+      "type": "string"
+     },
+     "ipa": {
+      "type": "string"
+     },
+     "pos": {
+      "type": "string"
+     },
+     "note": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "string"
+      }
+     },
+     "noteSrc": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "sources": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "n",
+     "t",
+     "u",
+     "grade",
+     "primary"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "n": {
+      "type": "integer"
+     },
+     "t": {
+      "type": "string",
+      "minLength": 1
+     },
+     "u": {
+      "type": "string",
+      "pattern": "^https?://"
+     },
+     "grade": {
+      "type": "string",
+      "minLength": 1
+     },
+     "primary": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "facts": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "id",
+     "label",
+     "src",
+     "layers"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "label": {
+      "type": "object",
+      "required": [
+       "zh"
+      ],
+      "properties": {
+       "zh": {
+        "type": "string"
+       },
+       "en": {
+        "type": "string"
+       }
+      }
+     },
+     "src": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "layers": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "beg",
+        "adv",
+        "ext"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "nodes": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "oneOf": [
+     {
+      "$ref": "#/definitions/textNode"
+     },
+     {
+      "$ref": "#/definitions/figNode"
+     },
+     {
+      "$ref": "#/definitions/quizNode"
+     },
+     {
+      "$ref": "#/definitions/practiceNode"
+     }
+    ]
+   }
+  },
+  "changelog": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "rev",
+     "date",
+     "kind",
+     "nodes",
+     "note"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "rev": {
+      "type": "integer"
+     },
+     "date": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "add-quiz",
+       "edit-quiz",
+       "add-fact",
+       "fix-text",
+       "other"
+      ]
+     },
+     "nodes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "src": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "note": {
+      "type": "string"
+     },
+     "approvedBy": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "imageForbidden": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "en"
+   ],
+   "description": "這篇另外不准畫的東西（會接在風格檔 forbiddenShared 後面，給 tools/build-image-prompts）",
+   "properties": {
+    "zh": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "en": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
   }
+ },
+ "definitions": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9-]+\\.[a-z0-9+.-]+$"
+  },
+  "zhen": {
+   "type": "object",
+   "required": [
+    "zh",
+    "en"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "zh": {
+     "type": "string",
+     "minLength": 1
+    },
+    "en": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "layers": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "enum": [
+     "beg",
+     "adv",
+     "ext"
+    ]
+   }
+  },
+  "base": {
+   "required": [
+    "id",
+    "type",
+    "layers",
+    "since",
+    "rev"
+   ]
+  },
+  "textNode": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "layers",
+    "since",
+    "rev",
+    "zh",
+    "en",
+    "src"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/definitions/id"
+    },
+    "type": {
+     "enum": [
+      "p",
+      "note",
+      "analogy",
+      "guess",
+      "frame"
+     ]
+    },
+    "layers": {
+     "$ref": "#/definitions/layers"
+    },
+    "since": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "rev": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "zh": {
+     "type": "string",
+     "minLength": 1
+    },
+    "en": {
+     "type": "string",
+     "minLength": 1
+    },
+    "src": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     }
+    },
+    "facts": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "rel": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "to",
+       "kind"
+      ],
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "kind": {
+        "enum": [
+         "see-also",
+         "prerequisite",
+         "person"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "figNode": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "layers",
+    "since",
+    "rev",
+    "figId",
+    "title",
+    "src",
+    "data"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/definitions/id"
+    },
+    "type": {
+     "const": "fig"
+    },
+    "layers": {
+     "$ref": "#/definitions/layers"
+    },
+    "since": {
+     "type": "integer"
+    },
+    "rev": {
+     "type": "integer"
+    },
+    "figId": {
+     "enum": [
+      "timeline",
+      "illus"
+     ]
+    },
+    "title": {
+     "$ref": "#/definitions/zhen"
+    },
+    "src": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "integer"
+     }
+    },
+    "data": {
+     "type": "object"
+    }
+   }
+  },
+  "option": {
+   "type": "object",
+   "required": [
+    "k",
+    "zh",
+    "en"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "k": {
+     "type": "string",
+     "pattern": "^[A-D]$"
+    },
+    "zh": {
+     "type": "string",
+     "minLength": 1
+    },
+    "en": {
+     "type": "string",
+     "minLength": 1
+    },
+    "correct": {
+     "const": true
+    },
+    "actual": {
+     "const": true
+    },
+    "distractor": {
+     "const": true
+    },
+    "note": {
+     "$ref": "#/definitions/zhen"
+    },
+    "hint": {
+     "$ref": "#/definitions/zhen"
+    }
+   }
+  },
+  "quizNode": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "kind",
+    "layers",
+    "after",
+    "since",
+    "rev",
+    "src",
+    "facts",
+    "stem",
+    "options"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/definitions/id"
+    },
+    "type": {
+     "const": "quiz"
+    },
+    "kind": {
+     "enum": [
+      "choice",
+      "predict",
+      "think"
+     ]
+    },
+    "layers": {
+     "$ref": "#/definitions/layers"
+    },
+    "after": {
+     "$ref": "#/definitions/id"
+    },
+    "gate": {
+     "type": "array",
+     "items": {
+      "$ref": "#/definitions/id"
+     }
+    },
+    "since": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "rev": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "src": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "integer"
+     }
+    },
+    "facts": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "string"
+     }
+    },
+    "scenario": {
+     "type": "boolean"
+    },
+    "stem": {
+     "$ref": "#/definitions/zhen"
+    },
+    "options": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 4,
+     "items": {
+      "$ref": "#/definitions/option"
+     }
+    },
+    "why": {
+     "$ref": "#/definitions/zhen"
+    },
+    "hint": {
+     "$ref": "#/definitions/zhen"
+    },
+    "result": {
+     "$ref": "#/definitions/zhen"
+    },
+    "same": {
+     "$ref": "#/definitions/zhen"
+    },
+    "diff": {
+     "$ref": "#/definitions/zhen"
+    },
+    "checks": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "expr",
+       "eq"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "expr": {
+        "type": "string"
+       },
+       "eq": {
+        "type": "number"
+       }
+      }
+     }
+    }
+   }
+  },
+  "practiceNode": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "layers",
+    "since",
+    "rev",
+    "title",
+    "data"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/definitions/id"
+    },
+    "type": {
+     "const": "practice"
+    },
+    "layers": {
+     "$ref": "#/definitions/layers"
+    },
+    "since": {
+     "type": "integer"
+    },
+    "rev": {
+     "type": "integer"
+    },
+    "title": {
+     "$ref": "#/definitions/zhen"
+    },
+    "data": {
+     "type": "object",
+     "required": [
+      "tag",
+      "steps",
+      "count",
+      "tickMs",
+      "labels",
+      "msg",
+      "badge",
+      "icons"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "tag": {
+       "$ref": "#/definitions/zhen"
+      },
+      "steps": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "$ref": "#/definitions/zhen"
+       }
+      },
+      "count": {
+       "type": "integer",
+       "minimum": 5,
+       "maximum": 60
+      },
+      "tickMs": {
+       "type": "integer",
+       "minimum": 300
+      },
+      "labels": {
+       "type": "object",
+       "required": [
+        "start",
+        "pause",
+        "resume",
+        "catch",
+        "again"
+       ],
+       "additionalProperties": {
+        "$ref": "#/definitions/zhen"
+       }
+      },
+      "msg": {
+       "type": "object",
+       "required": [
+        "ready",
+        "early",
+        "breathe",
+        "ready20",
+        "win",
+        "badge"
+       ],
+       "additionalProperties": {
+        "$ref": "#/definitions/zhen"
+       }
+      },
+      "badge": {
+       "type": "object",
+       "required": [
+        "id",
+        "name",
+        "svg"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "id": {
+         "type": "string",
+         "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "name": {
+         "$ref": "#/definitions/zhen"
+        },
+        "svg": {
+         "type": "string",
+         "pattern": "^<svg"
+        }
+       }
+      },
+      "icons": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "string",
+        "pattern": "^<svg"
+       }
+      },
+      "mode": {
+       "enum": ["count", "breath"],
+       "description": "沒寫就是慢慢數到 N。breath 是先選一件小事、做完呼吸才按下去。"
+      },
+      "ask": {
+       "$ref": "#/definitions/zhen"
+      },
+      "choices": {
+       "type": "array",
+       "minItems": 2,
+       "items": {
+        "$ref": "#/definitions/zhen"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
 }

@@ -1,5 +1,7 @@
 # Dependencies
 node_modules/
+# Huninn 完整字型約 4.6MB，只在重新裁子集時放本機
+tools/mag/themes/blog/fonts/*.ttf
 .pnp/
 .pnp.js
 
