@@ -1,0 +1,3622 @@
+{
+ "$schema": "mag-article/1",
+ "slug": "buffett",
+ "articleRev": 2,
+ "updated": "2026-12-06",
+ "meta": {
+  "no": 5,
+  "title": {
+   "zh": "巴菲特：從賣可樂的小男孩，到把財富送去幫助別人",
+   "en": "Warren Buffett: From a Boy Who Sold Cokes to a Man Who Gave His Wealth to Others"
+  },
+  "pdfTitle": "巴菲特",
+  "deck": {
+   "zh": "一個賣可樂、愛學習的小男孩，後來怎麼成了「股神」，又為什麼把財富送給別人？",
+   "en": "How did a boy who sold Cokes and loved to learn become known as the “God of Stocks,” and why did he give his wealth to others?"
+  },
+  "status": "pilot-draft"
+ },
+ "levels": {
+  "beg": {
+   "label": {
+    "zh": "入門版",
+    "en": "Beginner"
+   },
+   "pages": [
+    {
+     "id": "buffett.page.1",
+     "h": {
+      "zh": "股神，小時候也是個小孩",
+      "en": "The “God of Stocks” Was Once a Kid"
+     },
+     "nodes": [
+      "buffett.intro-money.beg",
+      "buffett.born-omaha.beg",
+      "buffett.not-advice.beg",
+      "buffett.timeline.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.2",
+     "h": {
+      "zh": "小時候的故事（一）：賣可樂，還有按指紋",
+      "en": "Stories from When He Was Little (1): Selling Cokes, and Fingerprinting"
+     },
+     "nodes": [
+      "buffett.coke.beg",
+      "buffett.q.coke-profit.beg",
+      "buffett.fingerprint-hospital.beg",
+      "buffett.fingerprint-nuns.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.3",
+     "h": {
+      "zh": "小時候的故事（二）：三股，還有 14 歲的報稅單",
+      "en": "Stories from When He Was Little (2): Three Shares, and a Tax Form at 14"
+     },
+     "nodes": [
+      "buffett.cities-buy.beg",
+      "buffett.q.cities-sell.beg",
+      "buffett.cities-result.beg",
+      "buffett.cities-abel.beg",
+      "buffett.tax-1944.beg",
+      "buffett.tax-expenses.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.4",
+     "h": {
+      "zh": "長大了：老師、家鄉，和最好的朋友",
+      "en": "Growing Up: A Teacher, a Hometown, and a Best Friend"
+     },
+     "nodes": [
+      "buffett.speaking-fear.beg",
+      "buffett.graham-meet.beg",
+      "buffett.home-1958.beg",
+      "buffett.munger-1940.beg",
+      "buffett.munger-1959.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.5",
+     "h": {
+      "zh": "為什麼大家叫他「股神」？",
+      "en": "Why Do People Call Him the “God of Stocks”?"
+     },
+     "nodes": [
+      "buffett.nickname-abel.beg",
+      "buffett.owner-view.beg",
+      "buffett.lemonade.beg",
+      "buffett.mr-market.beg",
+      "buffett.price-value.beg",
+      "buffett.speculation.beg",
+      "buffett.god-of-stocks.beg",
+      "buffett.q.speculation-ming-hua.beg",
+      "buffett.not-advice-2.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.6",
+     "h": {
+      "zh": "他自己承認的大錯：一間快撐不住的紡織廠",
+      "en": "A Big Mistake He Admitted: A Mill That Was Struggling"
+     },
+     "nodes": [
+      "buffett.berkshire-textile.beg",
+      "buffett.berkshire-offer.beg",
+      "buffett.q.berkshire-offer.beg",
+      "buffett.berkshire-control.beg",
+      "buffett.textile-stupid.beg",
+      "buffett.dog.beg",
+      "buffett.admit-mistakes.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.7",
+     "h": {
+      "zh": "櫻桃可樂、冰淇淋，還有他想被記成的人",
+      "en": "Cherry Coke, Ice Cream, and How He Wanted to Be Remembered"
+     },
+     "nodes": [
+      "buffett.birthday-90.beg",
+      "buffett.dairy-queen.beg",
+      "buffett.teacher-word.beg",
+      "buffett.annual-meeting.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.8",
+     "h": {
+      "zh": "把財富送出去",
+      "en": "Giving the Wealth Away"
+     },
+     "nodes": [
+      "buffett.giving-2006.beg",
+      "buffett.claim-checks.beg",
+      "buffett.wants-friends.beg"
+     ]
+    },
+    {
+     "id": "buffett.page.9",
+     "h": {
+      "zh": "最後的話：善意，會滾雪球",
+      "en": "His Last Words: Kindness Grows Like a Snowball"
+     },
+     "nodes": [
+      "buffett.passing.beg",
+      "buffett.q.kindness-message.beg",
+      "buffett.kindness-message.beg",
+      "buffett.kindness-thanks.beg",
+      "buffett.compound-link.beg",
+      "buffett.not-advice-3.beg"
+     ]
+    }
+   ]
+  },
+  "adv": {
+   "label": {
+    "zh": "進階版",
+    "en": "Advanced"
+   },
+   "pages": [
+    {
+     "id": "buffett.page.1",
+     "h": {
+      "zh": "股神，小時候也是個小孩",
+      "en": "The “God of Stocks” Was Once a Kid"
+     },
+     "nodes": [
+      "buffett.intro-money.adv",
+      "buffett.born-omaha.adv",
+      "buffett.not-advice.adv",
+      "buffett.timeline.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.2",
+     "h": {
+      "zh": "小時候的故事（一）：賣可樂，還有按指紋",
+      "en": "Stories from When He Was Little (1): Selling Cokes, and Fingerprinting"
+     },
+     "nodes": [
+      "buffett.coke.adv",
+      "buffett.fingerprint-hospital.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.3",
+     "h": {
+      "zh": "小時候的故事（二）：三股，還有 14 歲的報稅單",
+      "en": "Stories from When He Was Little (2): Three Shares, and a Tax Form at 14"
+     },
+     "nodes": [
+      "buffett.cities-buy.adv",
+      "buffett.cities-result.adv",
+      "buffett.q.cities-loss.adv",
+      "buffett.tax-1944.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.4",
+     "h": {
+      "zh": "長大了：怕上台的人、老師、家鄉，和朋友",
+      "en": "Growing Up: A Man Afraid of Speaking, a Teacher, a Hometown, and a Friend"
+     },
+     "nodes": [
+      "buffett.speaking-fear.adv",
+      "buffett.graham-meet.adv",
+      "buffett.munger-1940.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.5",
+     "h": {
+      "zh": "為什麼大家叫他「股神」？價值投資和投機",
+      "en": "Why Do People Call Him the “God of Stocks”? Value Investing and Speculation"
+     },
+     "nodes": [
+      "buffett.nickname-abel.adv",
+      "buffett.owner-view.adv",
+      "buffett.four-questions.adv",
+      "buffett.mr-market.adv",
+      "buffett.lemonade.adv",
+      "buffett.vote-weigh.adv",
+      "buffett.speculation.adv",
+      "buffett.track-record.adv",
+      "buffett.god-of-stocks.adv",
+      "buffett.q.speculation-definition.adv",
+      "buffett.not-advice-2.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.6",
+     "h": {
+      "zh": "他自己承認的大錯：一間快撐不住的紡織廠",
+      "en": "A Big Mistake He Admitted: A Mill That Was Struggling"
+     },
+     "nodes": [
+      "buffett.berkshire-textile.adv",
+      "buffett.berkshire-offer.adv",
+      "buffett.q.berkshire-offer.adv",
+      "buffett.berkshire-control.adv",
+      "buffett.dog.adv",
+      "buffett.textile-closed.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.7",
+     "h": {
+      "zh": "可口可樂、Dairy Queen 和櫻桃可樂",
+      "en": "Coca-Cola, Dairy Queen, and Cherry Coke"
+     },
+     "nodes": [
+      "buffett.coke-1989.adv",
+      "buffett.dairy-queen.adv",
+      "buffett.birthday-90.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.8",
+     "h": {
+      "zh": "他想被記成「老師」",
+      "en": "He Wanted to Be Remembered as a “Teacher”"
+     },
+     "nodes": [
+      "buffett.teacher-word.adv",
+      "buffett.munger-death.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.9",
+     "h": {
+      "zh": "運氣、美國、複利，和把財富送出去",
+      "en": "Luck, America, Compounding, and Giving the Wealth Away"
+     },
+     "nodes": [
+      "buffett.giving-2006.adv",
+      "buffett.lucky-wealth.adv",
+      "buffett.donation-2025-26.adv",
+      "buffett.q.donation-ratio.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.10",
+     "h": {
+      "zh": "安靜下來：Father Time 總是贏",
+      "en": "Going Quiet: Father Time Always Wins"
+     },
+     "nodes": [
+      "buffett.going-quiet.adv",
+      "buffett.emeritus.adv"
+     ]
+    },
+    {
+     "id": "buffett.page.11",
+     "h": {
+      "zh": "最後的話：善意，會滾雪球",
+      "en": "His Last Words: Kindness Grows Like a Snowball"
+     },
+     "nodes": [
+      "buffett.passing.adv",
+      "buffett.q.kindness-message.adv",
+      "buffett.kindness-message.adv",
+      "buffett.compound-link.adv",
+      "buffett.not-advice-3.adv"
+     ]
+    }
+   ]
+  }
+ },
+ "lexicon": {
+  "stock": {
+   "zh": "股票",
+   "en": "stock",
+   "ipa": "/stɑːk/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "一家公司的一小份。價錢會漲，也會跌。",
+    "adv": "一家公司的一小份。價錢會漲，也會跌。"
+   },
+   "noteSrc": {
+    "beg": "錢篇已教",
+    "adv": "錢篇已教"
+   }
+  },
+  "tax": {
+   "zh": "稅",
+   "en": "tax",
+   "ipa": "/tæks/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "大家繳給政府的錢，政府用它蓋公園、圖書館、學校這些大家一起用的東西。",
+    "adv": "大家繳給政府的錢，政府用它蓋公園、圖書館、學校這些大家一起用的東西。"
+   },
+   "noteSrc": {
+    "beg": "出處 [8]",
+    "adv": "出處 [8]"
+   }
+  },
+  "speculation": {
+   "zh": "投機",
+   "en": "speculation",
+   "ipa": "/ˌspɛkjəˈleɪʃən/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "只猜價錢這幾天會漲還是會跌，像在賭一把。",
+    "adv": "明知道付的錢比價值還多，只是希望很快用更高的價錢賣掉；或只猜價錢短時間會漲還是跌。"
+   },
+   "noteSrc": {
+    "beg": "本刊用小朋友的話解釋，巴菲特的原文見 [22]",
+    "adv": "巴菲特的定義見 [27]"
+   }
+  },
+  "value": {
+   "zh": "價值投資",
+   "en": "value investing",
+   "ipa": "/ˈvæljuː ɪnˈvɛstɪŋ/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "把股票想成擁有一家公司的一小份，看公司真正值多少，有耐心。",
+    "adv": "把股票想成擁有一家公司的一小份，看公司真正值多少，付合理的價錢，有耐心。"
+   },
+   "noteSrc": {
+    "beg": "本刊用小朋友的話解釋，見 [18][19][20][21]",
+    "adv": "本刊用小朋友的話解釋，見 [18][19][20][21][27]"
+   }
+  },
+  "compound": {
+   "zh": "複利",
+   "en": "compound interest",
+   "ipa": "/ˈkɑːmpaʊnd ˈɪntrəst/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "利息留著，利息也會再生利息。",
+    "adv": "利息留著，利息也會再生利息。"
+   },
+   "noteSrc": {
+    "beg": "錢篇已教",
+    "adv": "錢篇已教"
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "t": "波克夏 1989 年度股東信（巴菲特寫）",
+   "u": "https://www.berkshirehathaway.com/letters/1989.html",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 2,
+   "t": "波克夏新聞稿 2026-12-01：巴菲特過世，附 CEO Greg Abel 悼念文",
+   "u": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 3,
+   "t": "2018 年波克夏股東會逐字稿（巴菲特演講；由 The Berkshire Archive 留存）",
+   "u": "https://berkshireletters.com/2018/meeting/",
+   "grade": "B（他本人的話；網站為第三方）",
+   "primary": false
+  },
+  {
+   "n": 4,
+   "t": "CNBC 2018-05-07 Squawk Box 訪談逐字稿（非官方逐字）",
+   "u": "https://www.cnbc.com/2018/05/07/full-transcript-billionaire-investor-warren-buffett-speaks-with-cnbcs-becky-quick-on-squawk-box-today.html",
+   "grade": "B",
+   "primary": false
+  },
+  {
+   "n": 5,
+   "t": "PBS NewsHour 2017-06-26〈Here is Warren Buffett's first tax return, filed at age 14〉",
+   "u": "https://www.pbs.org/newshour/economy/warren-buffetts-first-tax-return-filed-age-14",
+   "grade": "B（巴菲特本人帶報稅單接受訪問，製作人轉述）",
+   "primary": false
+  },
+  {
+   "n": 6,
+   "t": "波克夏新聞稿 2025-11-10：巴菲特給股東的信（感恩節訊息）",
+   "u": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 7,
+   "t": "波克夏新聞稿 2026-11-16：感恩節訊息",
+   "u": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 8,
+   "t": "屏東縣政府財稅局兒童網〈什麼是「稅」〉",
+   "u": "https://kids.pttb.gov.tw/%E4%BB%80%E9%BA%BC%E6%98%AF%E3%80%8C%E7%A8%85%E3%80%8D/",
+   "grade": "政府兒童網",
+   "primary": false
+  },
+  {
+   "n": 9,
+   "t": "波克夏 2014 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 10,
+   "t": "波克夏 1997 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/1997.html",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 11,
+   "t": "波克夏 2010 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/2010ltr.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 12,
+   "t": "Giving Pledge 官網：Warren Buffett 的信",
+   "u": "https://www.givingpledge.org/pledger/warren-buffett/",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 13,
+   "t": "波克夏新聞稿 2023-11-28：蒙格過世",
+   "u": "https://www.berkshirehathaway.com/news/nov2823.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 14,
+   "t": "波克夏新聞稿 2026-09-18：巴菲特成為名譽主席（含給股東的信）",
+   "u": "https://berkshirehathaway.com/news/sep1826.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 18,
+   "t": "波克夏〈An Owner's Manual〉（巴菲特 1996 年小冊，附更新版；13 條「股東相關的經營原則」）",
+   "u": "https://www.berkshirehathaway.com/ownman.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 19,
+   "t": "波克夏 1987 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/1987.html",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 20,
+   "t": "波克夏 2008 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 21,
+   "t": "波克夏 1988 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/1988.html",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 22,
+   "t": "波克夏 2019 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/2019ltr.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 24,
+   "t": "波克夏 2024 年度股東信（表格：波克夏對標普 500）",
+   "u": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+   "grade": "A",
+   "primary": true
+  },
+  {
+   "n": 25,
+   "t": "2008 年波克夏股東會問答逐字稿（brkdaily 轉錄；問題：內向的人怎麼提升能見度）",
+   "u": "https://www.brkdaily.com/p/2008-how-can-introverts-improve-their",
+   "grade": "B（他本人的話；網站為第三方，內文與 CNBC 檔案逐字稿一致）",
+   "primary": false
+  },
+  {
+   "n": 26,
+   "t": "CBS《Person to Person》2012-11-16 巴菲特專訪逐字稿",
+   "u": "https://www.cbsnews.com/news/person-to-person-warren-buffett/",
+   "grade": "B",
+   "primary": false
+  },
+  {
+   "n": 27,
+   "t": "波克夏 1992 年度股東信",
+   "u": "https://www.berkshirehathaway.com/letters/1992.html",
+   "grade": "A",
+   "primary": true
+  }
+ ],
+ "facts": {
+  "abel-tax": {
+   "id": "abel-tax",
+   "label": {
+    "zh": "工廠後來繳了最多公司稅"
+   },
+   "src": [
+    2,
+    6,
+    9
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "admit-mistakes": {
+   "id": "admit-mistakes",
+   "label": {
+    "zh": "他不怕說自己錯了"
+   },
+   "src": [
+    2,
+    6,
+    9,
+    20
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "annual-meeting": {
+   "id": "annual-meeting",
+   "label": {
+    "zh": "每年春天好幾萬人到奧馬哈"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "berkshire-control": {
+   "id": "berkshire-control",
+   "label": {
+    "zh": "他不賣、買更多，1965 年取得控制權"
+   },
+   "src": [
+    9,
+    14
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "berkshire-offer": {
+   "id": "berkshire-offer",
+   "label": {
+    "zh": "負責人出價少了八分之一美元"
+   },
+   "src": [
+    9,
+    14
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "berkshire-textile": {
+   "id": "berkshire-textile",
+   "label": {
+    "zh": "波克夏本來是紡織廠，1962 年開始買股票"
+   },
+   "src": [
+    9
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "birthday-90": {
+   "id": "birthday-90",
+   "label": {
+    "zh": "2020 年 90 歲生日"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "born-omaha": {
+   "id": "born-omaha",
+   "label": {
+    "zh": "1930 年出生在奧馬哈，1956 年回到奧馬哈"
+   },
+   "src": [
+    2,
+    6
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "cities-abel": {
+   "id": "cities-abel",
+   "label": {
+    "zh": "Abel 說這是一堂耐心課"
+   },
+   "src": [
+    2,
+    3,
+    4
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "cities-buy": {
+   "id": "cities-buy",
+   "label": {
+    "zh": "1942 年買三股 Cities Service（每股 38 又 1/4 美元）"
+   },
+   "src": [
+    2,
+    3,
+    4
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "cities-result": {
+   "id": "cities-result",
+   "label": {
+    "zh": "價錢掉到 27 美元，約 40 美元賣出，賺約 5 美元，後來超過 200 美元"
+   },
+   "src": [
+    2,
+    3,
+    4
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "claim-checks": {
+   "id": "claim-checks",
+   "label": {
+    "zh": "股票是「兌換券」"
+   },
+   "src": [
+    12
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "coke": {
+   "id": "coke",
+   "label": {
+    "zh": "1936 年賣可樂（六份 25 分，每份賣 5 分）"
+   },
+   "src": [
+    1
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "coke-1989": {
+   "id": "coke-1989",
+   "label": {
+    "zh": "1989 年股東信談可樂"
+   },
+   "src": [
+    1
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "dairy-queen": {
+   "id": "dairy-queen",
+   "label": {
+    "zh": "1997 年買下 Dairy Queen"
+   },
+   "src": [
+    10,
+    11
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "donation-2025-26": {
+   "id": "donation-2025-26",
+   "label": {
+    "zh": "2025、2026 年的捐贈"
+   },
+   "src": [
+    6,
+    7
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "emeritus": {
+   "id": "emeritus",
+   "label": {
+    "zh": "2026 年成為名譽主席"
+   },
+   "src": [
+    14
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "fingerprint-hospital": {
+   "id": "fingerprint-hospital",
+   "label": {
+    "zh": "1938 年住院三個星期"
+   },
+   "src": [
+    6
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "fingerprint-nuns": {
+   "id": "fingerprint-nuns",
+   "label": {
+    "zh": "在醫院替修女按指紋"
+   },
+   "src": [
+    6
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "four-questions": {
+   "id": "four-questions",
+   "label": {
+    "zh": "1992 年信引用的四個問題"
+   },
+   "src": [
+    27
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "giving-2006": {
+   "id": "giving-2006",
+   "label": {
+    "zh": "2006 年決定捐出股票"
+   },
+   "src": [
+    12
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "giving-2010": {
+   "id": "giving-2010",
+   "label": {
+    "zh": "2010 年 Giving Pledge 超過 99%"
+   },
+   "src": [
+    12
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "god-of-stocks": {
+   "id": "god-of-stocks",
+   "label": {
+    "zh": "為什麼叫他「股神」的總結"
+   },
+   "src": [
+    18,
+    19,
+    20,
+    21,
+    27
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "going-quiet": {
+   "id": "going-quiet",
+   "label": {
+    "zh": "2025 年說自己要安靜下來"
+   },
+   "src": [
+    6
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "graham-meet": {
+   "id": "graham-meet",
+   "label": {
+    "zh": "1954 年在紐約認識老師 Ben Graham"
+   },
+   "src": [
+    6,
+    18
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "home-1958": {
+   "id": "home-1958",
+   "label": {
+    "zh": "1958 年買下唯一的家"
+   },
+   "src": [
+    2,
+    6
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "kindness-message": {
+   "id": "kindness-message",
+   "label": {
+    "zh": "最後的感恩節訊息：善意"
+   },
+   "src": [
+    2,
+    6,
+    7
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "kindness-thanks": {
+   "id": "kindness-thanks",
+   "label": {
+    "zh": "請大家謝謝一位善待自己的人"
+   },
+   "src": [
+    6,
+    7
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "lucky-wealth": {
+   "id": "lucky-wealth",
+   "label": {
+    "zh": "財富來自美國、幸運的基因和複利"
+   },
+   "src": [
+    12
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "mr-market": {
+   "id": "mr-market",
+   "label": {
+    "zh": "Graham 的市場先生"
+   },
+   "src": [
+    19,
+    20
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "munger-1940": {
+   "id": "munger-1940",
+   "label": {
+    "zh": "1940 年蒙格在外公的店打工，兩人沒遇見"
+   },
+   "src": [
+    2,
+    6
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "munger-1959": {
+   "id": "munger-1959",
+   "label": {
+    "zh": "1959 年第一次見面，當了 64 年朋友"
+   },
+   "src": [
+    2,
+    6
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "munger-death": {
+   "id": "munger-death",
+   "label": {
+    "zh": "2023 年蒙格過世"
+   },
+   "src": [
+    2,
+    13
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "nickname-abel": {
+   "id": "nickname-abel",
+   "label": {
+    "zh": "「股神」的說法與 Abel 的看法"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "owner-view": {
+   "id": "owner-view",
+   "label": {
+    "zh": "股東是公司的一部分主人"
+   },
+   "src": [
+    18,
+    19
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "passing": {
+   "id": "passing",
+   "label": {
+    "zh": "2026 年 12 月 1 日過世，享年 96 歲"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "price-value": {
+   "id": "price-value",
+   "label": {
+    "zh": "價格是付出的，價值是得到的"
+   },
+   "src": [
+    19,
+    20
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "speaking-fear": {
+   "id": "speaking-fear",
+   "label": {
+    "zh": "怕在人前說話，後來上課練習"
+   },
+   "src": [
+    25,
+    26
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "speculation": {
+   "id": "speculation",
+   "label": {
+    "zh": "投機的定義"
+   },
+   "src": [
+    9,
+    21,
+    22,
+    27
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "speculation-forever": {
+   "id": "speculation-forever",
+   "label": {
+    "zh": "最喜歡的持有時間是永遠"
+   },
+   "src": [
+    9,
+    19,
+    21
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "tax-1944": {
+   "id": "tax-1944",
+   "label": {
+    "zh": "1944 年 14 歲報稅（收入 592.50 美元，繳 7 美元）"
+   },
+   "src": [
+    2,
+    5,
+    8
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "tax-expenses": {
+   "id": "tax-expenses",
+   "label": {
+    "zh": "報稅單上列了腳踏車與修手錶的花費"
+   },
+   "src": [
+    2,
+    5,
+    8
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "teacher-word": {
+   "id": "teacher-word",
+   "label": {
+    "zh": "他希望被記成「老師」"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "textile-closed": {
+   "id": "textile-closed",
+   "label": {
+    "zh": "1985 年關掉工廠"
+   },
+   "src": [
+    2,
+    6,
+    9
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "textile-stupid": {
+   "id": "textile-stupid",
+   "label": {
+    "zh": "他自己寫這是「大蠢事」"
+   },
+   "src": [
+    9,
+    14
+   ],
+   "layers": [
+    "adv",
+    "beg"
+   ]
+  },
+  "track-record": {
+   "id": "track-record",
+   "label": {
+    "zh": "1965 到 2024 年的成績表"
+   },
+   "src": [
+    6,
+    24
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "vote-weigh": {
+   "id": "vote-weigh",
+   "label": {
+    "zh": "短期像投票機，長期像秤重機"
+   },
+   "src": [
+    9,
+    19,
+    21
+   ],
+   "layers": [
+    "adv"
+   ]
+  },
+  "wants-friends": {
+   "id": "wants-friends",
+   "label": {
+    "zh": "想要的都有了，最看重朋友"
+   },
+   "src": [
+    12
+   ],
+   "layers": [
+    "beg"
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "id": "buffett.intro-money.beg",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "上一篇的最後，我們認識了一個新詞：<w k=\"stock\">股票</w>，就是一家公司的一小份，價錢會漲，也會跌。今天，我們要來讀一個因為股票而很有名的人：巴菲特。中文常叫他「股神」。",
+   "en": "At the end of our last story, we learned a new word: <w k=\"stock\">stock</w>. A stock is one small share of a company, and its price can go up or down. Today we meet a man who became famous because of stocks: Warren Buffett. In Chinese, people often call him the “God of Stocks.”",
+   "src": []
+  },
+  {
+   "id": "buffett.born-omaha.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "華倫・巴菲特 1930 年出生在美國的奧馬哈。他長大後，在 1956 年回到奧馬哈，後來就沒有再搬走。為什麼大家叫他「股神」？第 5 頁會告訴你。我們先從他小時候的故事讀起。",
+   "en": "Warren Buffett was born in 1930 in Omaha, a city in the United States. As a grown-up, he came back to Omaha in 1956 and never moved away again. Why do people call him the “God of Stocks”? Page 5 will tell you. First, let’s read stories from when he was little.",
+   "src": [
+    2,
+    6
+   ],
+   "facts": [
+    "born-omaha"
+   ]
+  },
+  {
+   "id": "buffett.not-advice.beg",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "先說一句：這些故事，都是巴菲特自己說過、寫過，或是他的公司寫下來的事。這篇故事不是在教你買什麼、賣什麼。",
+   "en": "One thing first: these stories come from what Warren Buffett said or wrote himself, or from what his company wrote. This story does not tell you what to buy or what to sell.",
+   "src": []
+  },
+  {
+   "id": "buffett.timeline.beg",
+   "type": "fig",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "timeline",
+   "title": {
+    "zh": "巴菲特的一生",
+    "en": "Warren Buffett’s Life"
+   },
+   "src": [
+    2,
+    6,
+    9,
+    10,
+    12,
+    7
+   ],
+   "data": {
+    "lead": {
+     "zh": "從 1930 到 2026：一個愛做生意、愛學習的人，最後把財富送給別人，也留下「善意」這句話。",
+     "en": "From 1930 to 2026: a man who loved business and learning, who gave his wealth to others in the end, and left one last message about kindness."
+    },
+    "start": {
+     "y": "1930",
+     "zh": "出生在奧馬哈",
+     "en": "Born in Omaha",
+     "src": [
+      2,
+      6
+     ]
+    },
+    "main": [
+     {
+      "y": "1936",
+      "zh": "賣可樂",
+      "en": "Sold Cokes",
+      "src": [
+       1
+      ]
+     },
+     {
+      "y": "1942",
+      "zh": "買三股",
+      "en": "Bought three shares",
+      "src": [
+       3,
+       4
+      ]
+     },
+     {
+      "y": "1944",
+      "zh": "14 歲報稅",
+      "en": "Filed taxes at 14",
+      "src": [
+       2,
+       5
+      ]
+     },
+     {
+      "y": "1959",
+      "zh": "認識蒙格",
+      "en": "Met Charlie Munger",
+      "src": [
+       6
+      ]
+     },
+     {
+      "y": "1965",
+      "zh": "取得波克夏控制權",
+      "en": "Took control of Berkshire",
+      "src": [
+       9
+      ]
+     }
+    ],
+    "end": {
+     "y": "2026",
+     "zh": "12 月 1 日過世，96 歲",
+     "en": "Died on December 1, age 96",
+     "src": [
+      2
+     ]
+    },
+    "secondary": [
+     {
+      "h": {
+       "zh": "老師",
+       "en": "Teachers"
+      },
+      "items": [
+       {
+        "zh": "Ben Graham：1954 年在紐約認識",
+        "en": "Ben Graham: met in New York in 1954"
+       },
+       {
+        "zh": "爸爸",
+        "en": "His father"
+       }
+      ],
+      "src": [
+       6,
+       18,
+       2
+      ]
+     },
+     {
+      "h": {
+       "zh": "家鄉奧馬哈",
+       "en": "Hometown Omaha"
+      },
+      "items": [
+       {
+        "zh": "1956 回到奧馬哈",
+        "en": "Came back in 1956"
+       },
+       {
+        "zh": "1958 買下唯一的家",
+        "en": "Bought his only home in 1958"
+       }
+      ],
+      "src": [
+       2,
+       6
+      ]
+     },
+     {
+      "h": {
+       "zh": "冰淇淋與櫻桃可樂",
+       "en": "Ice cream and Cherry Coke"
+      },
+      "items": [
+       {
+        "zh": "1997 買下 Dairy Queen",
+        "en": "Bought Dairy Queen in 1997"
+       },
+       {
+        "zh": "2020 年 90 歲生日",
+        "en": "90th birthday in 2020"
+       }
+      ],
+      "src": [
+       10,
+       2
+      ]
+     }
+    ],
+    "aux": [
+     {
+      "zh": "2006 決定捐出股票",
+      "en": "2006: decided to give away his stock"
+     },
+     {
+      "zh": "2010 Giving Pledge：超過 99%",
+      "en": "2010 Giving Pledge: more than 99%"
+     },
+     {
+      "zh": "2026-11-16 最後的感恩節訊息",
+      "en": "2026-11-16: last Thanksgiving message"
+     }
+    ],
+    "caption": {
+     "zh": "資料：波克夏公司新聞稿與股東信、Giving Pledge 官網、PBS NewsHour。不畫任何財產金額、排名與股價。",
+     "en": "Sources: Berkshire Hathaway news releases and shareholder letters, the Giving Pledge website, PBS NewsHour. No wealth figures, rankings or stock prices are drawn."
+    }
+   }
+  },
+  {
+   "id": "buffett.coke.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "<b>賣可樂。</b>1936 年，巴菲特大約五、六歲。他家有一間雜貨店，叫「Buffett & Son」。他向店裡買可樂，每六份付 25 分錢，再拿到附近一份一份賣，每份 5 分錢。",
+   "en": "<b>Selling Cokes.</b> In 1936, Warren was about five or six years old. His family had a grocery store called “Buffett & Son.” He bought Cokes from the store at six for 25 cents, then sold them around the neighborhood for 5 cents each.",
+   "src": [
+    1
+   ],
+   "facts": [
+    "coke"
+   ]
+  },
+  {
+   "id": "buffett.fingerprint-hospital.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "<b>按指紋。</b>1938 年，他的肚子很痛，醫生請他到醫院開刀。他在醫院住了三個星期。他愛說話，照顧他的修女們都很喜歡他。三年級的老師還請全班同學寫信給他。",
+   "en": "<b>Fingerprinting.</b> In 1938, Warren had a bad stomachache, and the doctor sent him to the hospital for an operation. He stayed there for three weeks. He loved to talk, and the nuns who took care of him liked him very much. His third-grade teacher even asked every child in the class to write him a letter.",
+   "src": [
+    6
+   ],
+   "facts": [
+    "fingerprint-hospital"
+   ]
+  },
+  {
+   "id": "buffett.fingerprint-nuns.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他的阿姨送給他一套看起來很專業的指紋組。他就把照顧他的修女們，一個一個都按了指紋！他的想法是：萬一以後有修女變成壞人，警察就找得到她。他自己寫說，這個想法「完全是瘋的」。",
+   "en": "His aunt gave him a very professional-looking fingerprint set. So he fingerprinted all of the nuns who took care of him, one by one! His idea was that if a nun ever turned bad, the police could find her. He wrote that this idea was “totally nutty.”",
+   "src": [
+    6
+   ],
+   "facts": [
+    "fingerprint-nuns"
+   ]
+  },
+  {
+   "id": "buffett.cities-buy.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "<b>三股。</b>1942 年，巴菲特 11 歲。他把存了好幾年的錢，全部拿去買一家公司的三股股票，公司的名字叫 Cities Service。他請爸爸第二天一早去幫他買。買的價錢是每股 38 又 4 分之 1 美元，他後來說，那剛好是那一天的最高價。",
+   "en": "<b>Three shares.</b> In 1942, Warren was 11. He put all the money he had saved over several years into three shares of a company called Cities Service. He asked his father to buy them the next morning. The price was 38 and a quarter dollars a share. Warren said later that this was the highest price of the whole day.",
+   "src": [
+    2,
+    3,
+    4
+   ],
+   "facts": [
+    "cities-buy"
+   ]
+  },
+  {
+   "id": "buffett.cities-result.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "買了以後，價錢掉到 27 美元。後來他在大約 40 美元時，把三股賣掉了，一共賺大約 5 美元。可是，這種股票後來漲到每股超過 200 美元。巴菲特在 2018 年的股東會上，自己講了這個故事。",
+   "en": "After he bought them, the price fell to 27 dollars. Later, at about 40 dollars, he sold all three shares and made about 5 dollars in all. But that kind of stock later went above 200 dollars a share. Warren told this story himself at a shareholders’ meeting in 2018.",
+   "src": [
+    3,
+    4
+   ],
+   "facts": [
+    "cities-result"
+   ]
+  },
+  {
+   "id": "buffett.cities-abel.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "波克夏公司的執行長 Greg Abel（葛瑞格・阿貝爾）在悼念文裡說，這是一堂巴菲特一輩子沒忘的「耐心課」。這是 Abel 的看法。",
+   "en": "Greg Abel, the CEO of Warren’s company, wrote in his tribute that this was “a lesson in patience he never forgot.” That is how Abel saw it.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "cities-abel"
+   ]
+  },
+  {
+   "id": "buffett.tax-1944.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "<b>14 歲的報稅單。</b>1944 年，巴菲特 14 歲，住在美國首都華盛頓，每天早上和下午都去送兩家報紙。那一年他的收入是 592.50 美元。當時的規定是，賺到 500 美元以上就要報稅，所以他交了報稅單，繳了 7 美元的<w k=\"tax\">稅</w>。",
+   "en": "<b>A tax form at 14.</b> In 1944, Warren was 14 and lived in Washington, D.C. He delivered two newspapers, morning and afternoon. That year his income was 592.50 dollars. The rule back then was that anyone who earned 500 dollars or more had to file a tax form, so he did, and he paid 7 dollars in <w k=\"tax\">tax</w>.",
+   "src": [
+    2,
+    5,
+    8
+   ],
+   "facts": [
+    "tax-1944"
+   ]
+  },
+  {
+   "id": "buffett.tax-expenses.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "報稅單上，他很仔細，把送報要花的錢也寫進去：腳踏車 35 美元，修手錶 10 美元。他告訴 PBS 的記者，路線上有六位參議員的家。",
+   "en": "On the form he was very careful. He wrote down what it cost him to do the job: 35 dollars for his bicycle and 10 dollars to fix his watch. He told a PBS reporter that his route passed the homes of six senators.",
+   "src": [
+    2,
+    5
+   ],
+   "facts": [
+    "tax-expenses"
+   ]
+  },
+  {
+   "id": "buffett.speaking-fear.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他以前很怕在很多人面前說話，連自己的名字都說不出口。後來他花 100 美元上了一堂教人說話的課，又跑去大學自願教書，逼自己多練習。那張證書，他一直掛在辦公室裡。",
+   "en": "When Warren was young, he was so afraid of speaking in front of people that he could hardly say his own name. Later he paid 100 dollars for a class on public speaking, then volunteered to teach at a university to make himself practice. He kept the certificate on the wall of his office.",
+   "src": [
+    25,
+    26
+   ],
+   "facts": [
+    "speaking-fear"
+   ]
+  },
+  {
+   "id": "buffett.graham-meet.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1954 年，他到紐約工作，在那裡認識了後來成為他老師的 Ben Graham（班・葛拉漢）。他說葛拉漢是「金融史上最偉大的老師」。1956 年，他回到家鄉奧馬哈。",
+   "en": "In 1954, he went to work in New York, where he met Ben Graham, who became his teacher. He called Graham “the greatest teacher in the history of finance.” In 1956, he came back to his hometown, Omaha.",
+   "src": [
+    6,
+    18
+   ],
+   "facts": [
+    "graham-meet"
+   ]
+  },
+  {
+   "id": "buffett.home-1958.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1958 年，他買了人生中第一個、也是唯一一個家，就在奧馬哈。他一直住在那裡。",
+   "en": "In 1958, he bought the first home he ever owned, and the only one, in Omaha. He lived there for the rest of his life.",
+   "src": [
+    2,
+    6
+   ],
+   "facts": [
+    "home-1958"
+   ]
+  },
+  {
+   "id": "buffett.munger-1940.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他一輩子最好的朋友，叫查理・蒙格（Charlie Munger）。有趣的是，1940 年夏天，蒙格在巴菲特外公的雜貨店打工，一天工作 10 小時，賺 2 美元。隔一年，巴菲特也在同一家店做類似的工作。他們一前一後，卻沒有遇到彼此！",
+   "en": "His best friend for a lifetime was Charlie Munger. Here is a funny thing. In the summer of 1940, Charlie worked at Warren’s grandfather’s grocery store, 10 hours a day for 2 dollars. The next year, Warren did similar work at the same store. One right after the other, but they never met!",
+   "src": [
+    6
+   ],
+   "facts": [
+    "munger-1940"
+   ]
+  },
+  {
+   "id": "buffett.munger-1959.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他們到 1959 年才第一次見面，那年巴菲特 28 歲，蒙格 35 歲。巴菲特寫道，他們當了 64 年的好朋友，有過不同的想法，卻從來沒有吵過架。蒙格像個保護他的「大哥哥」，也是他的老師。",
+   "en": "They first met in 1959, when Warren was 28 and Charlie was 35. Warren wrote that they were best friends for 64 years. They sometimes disagreed, but they never had an argument. He called Charlie a protective “big brother” and a teacher.",
+   "src": [
+    6
+   ],
+   "facts": [
+    "munger-1959"
+   ]
+  },
+  {
+   "id": "buffett.nickname-abel.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "「股神」是中文裡常用的外號，意思是在股票世界裡很厲害的人。Abel 在悼念文裡寫，歷史會記得巴菲特是「史上最偉大的投資人」。這是 Abel 的看法。那麼，巴菲特是怎麼看股票的？",
+   "en": "“God of Stocks” is a nickname often used in Chinese. It means someone who is very good in the world of stocks. In his tribute, Abel wrote that history will record Warren as “the greatest investor of all time.” That is Abel’s view. So how did Warren look at stocks?",
+   "src": [
+    2
+   ],
+   "facts": [
+    "nickname-abel"
+   ]
+  },
+  {
+   "id": "buffett.owner-view.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "巴菲特說，他希望股東不要只覺得自己擁有「一張價格每天跳來跳去的紙」。他希望大家想成自己是一家公司的「部分主人」，就像和家人一起擁有一座農場，打算長長久久擁有它。",
+   "en": "Warren said he hoped shareholders would not think they just owned “a piece of paper whose price wiggles around daily.” He hoped they would see themselves as part owners of a business, a bit like owning a farm together with family, planning to keep it for a long time.",
+   "src": [
+    18
+   ],
+   "facts": [
+    "owner-view"
+   ]
+  },
+  {
+   "id": "buffett.lemonade.beg",
+   "type": "analogy",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "你和朋友合開一個檸檬汁攤子，你擁有「一小份」。你會想：檸檬新不新鮮？客人喜不喜歡？一年後還賣得好嗎？這些，就是這個攤子真正「值多少」。",
+   "en": "You and your friends run a lemonade stand together, and you own “one small share.” You would ask: Are the lemons fresh? Do customers like it? Will it still sell well a year from now? These things are what the stand is really “worth.”",
+   "src": []
+  },
+  {
+   "id": "buffett.mr-market.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他的老師 Ben Graham 說過一個故事：想像你有一位合夥人「市場先生」。他每天來喊一個價錢，問你要不要賣你的那一份給他，或買他的那一份。可是他心情不穩：太開心就喊很高，太難過就喊很低。巴菲特寫道，市場先生是來「服務你」的，不是來「指揮你」的。",
+   "en": "His teacher, Ben Graham, told a story: imagine a business partner called “Mr. Market.” Every day he comes and shouts a price, asking whether you want to sell your share to him or buy his share. But his mood is unsteady: when he is too happy he shouts a very high price, and when he is too sad he shouts a very low one. Warren wrote that Mr. Market is there “to serve you, not to guide you.”",
+   "src": [
+    19
+   ],
+   "facts": [
+    "mr-market"
+   ]
+  },
+  {
+   "id": "buffett.price-value.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "Graham 也教過他：「價格是你付出的，價值是你得到的。」價格是標籤上的數字，價值是它真正的好處。巴菲特說，不管是買襪子還是買股票，他都喜歡買品質好、又在打折的東西。這是他說他自己的喜好。",
+   "en": "Graham also taught him: “Price is what you pay; value is what you get.” The price is the number on the tag. The value is the real good you get. Warren said that whether it is socks or stocks, he likes to buy good-quality things that are marked down. That is what he said about his own taste.",
+   "src": [
+    20
+   ],
+   "facts": [
+    "price-value"
+   ]
+  },
+  {
+   "id": "buffett.speculation.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "如果明知道付的錢比它真正的價值還多，只是希望很快用更高的價錢賣給別人，巴菲特說，這該叫「<w k=\"speculation\">投機</w>」。至於很好的公司，他說他最喜歡的持有時間是「永遠」。",
+   "en": "If someone knowingly pays more than something is truly worth, only hoping to sell it soon for an even higher price, Warren said that should be called “<w k=\"speculation\">speculation</w>.” As for a very good company, he said his favorite time to hold it is “forever.”",
+   "src": [
+    27,
+    21
+   ],
+   "facts": [
+    "speculation"
+   ]
+  },
+  {
+   "id": "buffett.god-of-stocks.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "所以人們叫他「股神」，是因為他把股票當成「擁有一家公司的一小份」：看公司真正值多少、有耐心、不被每天的價錢牽著走。這叫「<w k=\"value\">價值投資</w>」。",
+   "en": "So people call him the “God of Stocks” because he treated a stock as owning a small piece of a real company: he looked at what the company was truly worth, was patient, and did not let daily prices push him around. This is called “<w k=\"value\">value investing</w>.”",
+   "src": [
+    18,
+    19,
+    27
+   ],
+   "facts": [
+    "god-of-stocks"
+   ]
+  },
+  {
+   "id": "buffett.not-advice-2.beg",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "提醒：這一頁只是在說明巴菲特自己說過的想法。本刊不是在告訴任何人買或賣什麼。",
+   "en": "Reminder: this page only explains ideas Warren Buffett said himself. This magazine is not telling anyone what to buy or sell.",
+   "src": []
+  },
+  {
+   "id": "buffett.berkshire-textile.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "波克夏（Berkshire Hathaway）本來是美國東北部的一間紡織廠，是做布的工廠。那個行業愈來愈難做，工廠一直在虧錢。1962 年，巴菲特開始買它的股票。",
+   "en": "Berkshire Hathaway began as a textile mill in the northeastern United States. It made cloth. That kind of business was getting harder and harder, and the mill kept losing money. In 1962, Warren started buying its stock.",
+   "src": [
+    9
+   ],
+   "facts": [
+    "berkshire-textile"
+   ]
+  },
+  {
+   "id": "buffett.berkshire-offer.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "後來，波克夏的負責人說要用某個價錢買他的股票，卻少給了「八分之一美元」，大約 12 又 2 分之 1 美分。",
+   "en": "Later, the man who ran Berkshire offered to buy Warren’s stock, but at a price one-eighth of a dollar lower than they had talked about. That is about 12 and a half cents.",
+   "src": [
+    9
+   ],
+   "facts": [
+    "berkshire-offer"
+   ]
+  },
+  {
+   "id": "buffett.berkshire-control.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "巴菲特很生氣，不賣了，反而買得更多。1965 年，他拿到了這間公司的控制權。",
+   "en": "Warren was angry. He did not sell, and bought even more. In 1965, he took control of the company.",
+   "src": [
+    9
+   ],
+   "facts": [
+    "berkshire-control"
+   ]
+  },
+  {
+   "id": "buffett.textile-stupid.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "這個決定，他後來寫道是「大蠢事」，說自己像「追到車子的狗」。他苦撐了很多年，1985 年終於關掉那間工廠。",
+   "en": "Later he wrote that this decision was “monumentally stupid,” and that he was like “the dog who caught the car.” He struggled with the mill for many years, and in 1985 he finally closed it.",
+   "src": [
+    9
+   ],
+   "facts": [
+    "textile-stupid"
+   ]
+  },
+  {
+   "id": "buffett.dog.beg",
+   "type": "analogy",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "狗追車子，真的追上了，卻不知道接下來該怎麼辦。",
+   "en": "A dog chases a car, catches it, and has no idea what to do next.",
+   "src": []
+  },
+  {
+   "id": "buffett.admit-mistakes.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "巴菲特不怕說自己錯了。2008 年他寫過，那年他在投資上做了一些「蠢事」。2025 年他又寫：別一直責怪自己犯過的錯，學一點，然後往前走。改進永遠不嫌晚。",
+   "en": "Warren was not afraid to say he was wrong. In 2008 he wrote that he had done some “dumb things” in investments that year. In 2025 he wrote: don’t keep beating yourself up over past mistakes. Learn a little and move on. It is never too late to improve.",
+   "src": [
+    20,
+    6
+   ],
+   "facts": [
+    "admit-mistakes"
+   ]
+  },
+  {
+   "id": "buffett.birthday-90.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2020 年，巴菲特滿 90 歲，那天是星期日。辦公室裡的大家用櫻桃可樂和 Dairy Queen 的冰淇淋點心幫他慶祝。他呢？一直把話題拉回工作。",
+   "en": "In 2020, Warren turned 90, on a Sunday. At the office, everyone celebrated with Cherry Cokes and Dairy Queen treats. And Warren? He kept steering the talk back to work.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "birthday-90"
+   ]
+  },
+  {
+   "id": "buffett.dairy-queen.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "Dairy Queen 是他很愛的冰淇淋店。1997 年，波克夏決定買下整間 Dairy Queen 公司。巴菲特寫道，蒙格在明尼蘇達州的 Dairy Queen 吃了幾十年，他自己在奧馬哈也是常客。他還有一道自己的拿手甜點 Dusty Sundae，只在股東聚會那天賣。",
+   "en": "Dairy Queen is an ice cream chain that Warren loved. In 1997, Berkshire decided to buy the whole Dairy Queen company. Warren wrote that Charlie had been eating at Dairy Queens in Minnesota for decades, and that he himself was a regular in Omaha. He even had his own special dessert, the Dusty Sundae, sold only on the day of the shareholders’ gathering.",
+   "src": [
+    10
+   ],
+   "facts": [
+    "dairy-queen"
+   ]
+  },
+  {
+   "id": "buffett.teacher-word.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "有人問過他，他希望人們怎麼記得他。他選的詞是「老師」，就和他稱呼自己的爸爸是同一個詞。",
+   "en": "Someone once asked him how he wished to be remembered. He chose the word “teacher,” the same word he used for his father.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "teacher-word"
+   ]
+  },
+  {
+   "id": "buffett.annual-meeting.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "每年春天，有好幾萬人到奧馬哈，聽他回答問題。有人帶著孩子來，有人存了很久的錢，只為了買一股。他用股東信和股東會，把自己學到的東西，一點一點教給大家。",
+   "en": "Every spring, tens of thousands of people came to Omaha to hear him answer questions. Some brought their children, and some had saved for a long time just to own a single share. Through his letters and meetings, he passed on what he had learned, bit by bit.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "annual-meeting"
+   ]
+  },
+  {
+   "id": "buffett.giving-2006.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2006 年，巴菲特決定，要慢慢把他所有的波克夏股票，都捐給慈善基金會。2010 年，他寫了一封信，說他會把超過 99% 的財富，在他活著的時候，或是過世以後，捐出去。",
+   "en": "In 2006, Warren decided to gradually give all of his Berkshire stock to charity foundations. In 2010, he wrote a letter saying that more than 99% of his wealth would go to charity, either during his life or after his death.",
+   "src": [
+    12
+   ],
+   "facts": [
+    "giving-2006"
+   ]
+  },
+  {
+   "id": "buffett.claim-checks.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他把股票叫做「兌換券」，意思是：這些券可以換成很多東西，讓別人過得更好。他寫道，如果他和家人多用了超過 1%，他們並不會更快樂，但剩下的 99%，卻可以對別人的健康和生活有很大的幫助。",
+   "en": "He called his stock certificates “claim checks.” That means these papers can be turned into many things that help others. He wrote that if his family used more than 1% on themselves, they would not be any happier, but the other 99% could make a huge difference to other people’s health and well-being.",
+   "src": [
+    12
+   ],
+   "facts": [
+    "claim-checks"
+   ]
+  },
+  {
+   "id": "buffett.wants-friends.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他說，他想要的東西都有了。他最看重的東西（除了健康），是有趣又長久的朋友。",
+   "en": "He said he already had every possession he wanted. The thing he valued most, besides health, was interesting friends he had known for a long time.",
+   "src": [
+    12
+   ],
+   "facts": [
+    "wants-friends"
+   ]
+  },
+  {
+   "id": "buffett.passing.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2026 年 12 月 1 日，巴菲特過世了，他活了 96 歲。波克夏公司的新聞稿說，他是平靜地離開的。這是美國奧馬哈當地的日期。",
+   "en": "On December 1, 2026, Warren Buffett died. He was 96 years old. Berkshire Hathaway’s news release said he passed away peacefully. This is the date in Omaha, in the United States.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "passing"
+   ]
+  },
+  {
+   "id": "buffett.kindness-message.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他寫的最後一篇感恩節訊息，只有一個重點：善意。他說，善意不花錢，卻是無價的。他又說，善意就像<w k=\"compound\">複利</w>，增加的速度，比他和查理買過的任何東西都快。",
+   "en": "His last Thanksgiving message was about just one thing: kindness. He said kindness costs nothing but is priceless. He also wrote that kindness “compounds,” and does so at a better rate than anything he and Charlie ever bought.",
+   "src": [
+    7,
+    2
+   ],
+   "facts": [
+    "kindness-message"
+   ]
+  },
+  {
+   "id": "buffett.kindness-thanks.beg",
+   "type": "p",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他說，他的好運有很多來自對他好、又不求回報的人。他請大家：這個感恩節，謝謝一位這樣的人。更好的是，自己去幫助別人。",
+   "en": "He said that much of his good fortune came from people who were kind to him and expected nothing in return. He asked everyone: this Thanksgiving, thank one of those people. Even better, be that kind of helper for someone else.",
+   "src": [
+    7
+   ],
+   "facts": [
+    "kindness-thanks"
+   ]
+  },
+  {
+   "id": "buffett.compound-link.beg",
+   "type": "frame",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "你還記得錢篇裡的「複利」嗎？利息留著，利息也會再生利息。善意也像這樣：你幫了一個人，他也許會去幫另一個人。想一想，這個星期，誰幫過你？你可以謝謝他。",
+   "en": "Do you remember “compound interest” from our money story? If you leave the interest in, the interest earns interest too. Kindness works that way too: you help one person, and that person may help another. Think about it: who helped you this week? You can say thank you.",
+   "src": []
+  },
+  {
+   "id": "buffett.not-advice-3.beg",
+   "type": "note",
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "這篇故事只是在說巴菲特的一生，不是在告訴任何人買或賣什麼。",
+   "en": "This story is only about Warren Buffett’s life. It is not telling anyone what to buy or sell.",
+   "src": []
+  },
+  {
+   "id": "buffett.intro-money.adv",
+   "type": "frame",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "上一篇的最後，我們認識了一個新詞：<w k=\"stock\">股票</w>，就是一家公司的一小份，價錢會漲，也會跌。今天要讀的，是一個因為股票而很有名的人：華倫・巴菲特。中文常叫他「股神」。",
+   "en": "At the end of our last story, we learned a new word: <w k=\"stock\">stock</w>. A stock is one small share of a company, and its price can go up or down. Today we read about a man who became famous because of stocks: Warren Buffett. In Chinese, people often call him the “God of Stocks.”",
+   "src": []
+  },
+  {
+   "id": "buffett.born-omaha.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他 1930 年出生在美國的奧馬哈，1956 年回到奧馬哈，後來就沒有再搬走。為什麼大家叫他「股神」？第 5 頁會解答。我們先從他小時候的故事讀起。",
+   "en": "He was born in 1930 in Omaha, in the United States. In 1956 he came back to Omaha and never moved away again. Why do people call him the “God of Stocks”? Page 5 will answer that. First, let’s read stories from when he was little.",
+   "src": [
+    2,
+    6
+   ],
+   "facts": [
+    "born-omaha"
+   ]
+  },
+  {
+   "id": "buffett.not-advice.adv",
+   "type": "note",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "先說一句：這些故事，都是巴菲特自己說過、寫過，或是他的公司寫下來的事。這篇故事不是在教你買什麼、賣什麼。",
+   "en": "One thing first: these stories come from what Warren Buffett said or wrote himself, or from what his company wrote. This story does not tell you what to buy or what to sell.",
+   "src": []
+  },
+  {
+   "id": "buffett.timeline.adv",
+   "type": "fig",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "figId": "timeline",
+   "title": {
+    "zh": "巴菲特的一生",
+    "en": "Warren Buffett’s Life"
+   },
+   "src": [
+    2,
+    6,
+    9,
+    10,
+    12,
+    7
+   ],
+   "data": {
+    "lead": {
+     "zh": "從 1930 到 2026：一個愛做生意、愛學習的人，最後把財富送給別人，也留下「善意」這句話。",
+     "en": "From 1930 to 2026: a man who loved business and learning, who gave his wealth to others in the end, and left one last message about kindness."
+    },
+    "start": {
+     "y": "1930",
+     "zh": "出生在奧馬哈",
+     "en": "Born in Omaha",
+     "src": [
+      2,
+      6
+     ]
+    },
+    "main": [
+     {
+      "y": "1936",
+      "zh": "賣可樂",
+      "en": "Sold Cokes",
+      "src": [
+       1
+      ]
+     },
+     {
+      "y": "1942",
+      "zh": "買三股",
+      "en": "Bought three shares",
+      "src": [
+       3,
+       4
+      ]
+     },
+     {
+      "y": "1944",
+      "zh": "14 歲報稅",
+      "en": "Filed taxes at 14",
+      "src": [
+       2,
+       5
+      ]
+     },
+     {
+      "y": "1959",
+      "zh": "認識蒙格",
+      "en": "Met Charlie Munger",
+      "src": [
+       6
+      ]
+     },
+     {
+      "y": "1965",
+      "zh": "取得波克夏控制權",
+      "en": "Took control of Berkshire",
+      "src": [
+       9
+      ]
+     }
+    ],
+    "end": {
+     "y": "2026",
+     "zh": "12 月 1 日過世，96 歲",
+     "en": "Died on December 1, age 96",
+     "src": [
+      2
+     ]
+    },
+    "secondary": [
+     {
+      "h": {
+       "zh": "老師",
+       "en": "Teachers"
+      },
+      "items": [
+       {
+        "zh": "Ben Graham：1954 年在紐約認識",
+        "en": "Ben Graham: met in New York in 1954"
+       },
+       {
+        "zh": "爸爸",
+        "en": "His father"
+       }
+      ],
+      "src": [
+       6,
+       18,
+       2
+      ]
+     },
+     {
+      "h": {
+       "zh": "家鄉奧馬哈",
+       "en": "Hometown Omaha"
+      },
+      "items": [
+       {
+        "zh": "1956 回到奧馬哈",
+        "en": "Came back in 1956"
+       },
+       {
+        "zh": "1958 買下唯一的家",
+        "en": "Bought his only home in 1958"
+       }
+      ],
+      "src": [
+       2,
+       6
+      ]
+     },
+     {
+      "h": {
+       "zh": "冰淇淋與櫻桃可樂",
+       "en": "Ice cream and Cherry Coke"
+      },
+      "items": [
+       {
+        "zh": "1997 買下 Dairy Queen",
+        "en": "Bought Dairy Queen in 1997"
+       },
+       {
+        "zh": "2020 年 90 歲生日",
+        "en": "90th birthday in 2020"
+       }
+      ],
+      "src": [
+       10,
+       2
+      ]
+     }
+    ],
+    "aux": [
+     {
+      "zh": "2006 決定捐出股票",
+      "en": "2006: decided to give away his stock"
+     },
+     {
+      "zh": "2010 Giving Pledge：超過 99%",
+      "en": "2010 Giving Pledge: more than 99%"
+     },
+     {
+      "zh": "2026-11-16 最後的感恩節訊息",
+      "en": "2026-11-16: last Thanksgiving message"
+     }
+    ],
+    "caption": {
+     "zh": "資料：波克夏公司新聞稿與股東信、Giving Pledge 官網、PBS NewsHour。不畫任何財產金額、排名與股價。",
+     "en": "Sources: Berkshire Hathaway news releases and shareholder letters, the Giving Pledge website, PBS NewsHour. No wealth figures, rankings or stock prices are drawn."
+    }
+   }
+  },
+  {
+   "id": "buffett.coke.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1936 年，巴菲特大約五、六歲。他家有一間雜貨店，叫「Buffett & Son」。他向店裡買可樂，每六份付 25 分錢，再拿到附近一份一份賣，每份 5 分錢。後來在 1989 年的股東信裡，他開玩笑說，這是他的一趟「高利潤零售業」之旅。",
+   "en": "In 1936, Warren was about five or six years old. His family had a grocery store called “Buffett & Son.” He bought Cokes from the store at six for 25 cents, then sold them around the neighborhood for 5 cents each. Later, in his 1989 shareholder letter, he joked that this was his “excursion into high-margin retailing.”",
+   "src": [
+    1
+   ],
+   "facts": [
+    "coke"
+   ]
+  },
+  {
+   "id": "buffett.fingerprint-hospital.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1938 年，他的肚子很痛，醫生請他到醫院開刀，他住了三個星期。他愛說話，照顧他的修女們都很喜歡他，三年級的老師還請全班同學寫信給他。阿姨送他一套指紋組，他就把照顧他的修女們一個一個按了指紋。他寫說，自己的想法是萬一以後有修女變成壞人，警察就找得到她，但這個想法「完全是瘋的」。",
+   "en": "In 1938, Warren had a bad stomachache, and the doctor sent him to the hospital for an operation. He stayed for three weeks. He loved to talk, and the nuns who cared for him liked him very much. His third-grade teacher even asked the whole class to write him letters. His aunt gave him a fingerprint set, and he fingerprinted the nuns who took care of him, one by one. He wrote that his idea was that if a nun ever turned bad, the police could find her, but that this idea was “totally nutty.”",
+   "src": [
+    6
+   ],
+   "facts": [
+    "fingerprint-hospital"
+   ]
+  },
+  {
+   "id": "buffett.cities-buy.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1942 年 3 月，巴菲特 11 歲。那時候戰爭的壞消息天天上報。他請爸爸第二天早上，用他存了好幾年的全部的錢，買三股 Cities Service 公司的「優先股」。每股 38 又 4 分之 1 美元，他說那剛好是當天最高價。",
+   "en": "In March 1942, Warren was 11. Bad news about the war was in the papers every day. He asked his father to use all the money he had saved over several years, the next morning, to buy three shares of Cities Service “preferred stock.” The price was 38 and a quarter dollars a share, and he said it was the highest price of that day.",
+   "src": [
+    3,
+    4
+   ],
+   "facts": [
+    "cities-buy"
+   ]
+  },
+  {
+   "id": "buffett.cities-result.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "價錢後來掉到 27 美元。他在大約 40 美元時賣掉，賺大約 5 美元。這種股票後來漲到每股超過 200 美元。他在 2018 年的股東會上自己講了這件事。波克夏公司的執行長 Greg Abel 寫，這是一堂他一輩子沒忘的「耐心課」；這是 Abel 的看法。",
+   "en": "The price later fell to 27 dollars. He sold at about 40 dollars and made about 5 dollars. That kind of stock later went above 200 dollars a share. He told this story himself at the 2018 shareholders’ meeting. Greg Abel, the CEO of Berkshire, wrote that it was “a lesson in patience he never forgot.” That is Abel’s view.",
+   "src": [
+    3,
+    4,
+    2
+   ],
+   "facts": [
+    "cities-result",
+    "cities-abel"
+   ]
+  },
+  {
+   "id": "buffett.tax-1944.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1944 年，14 歲的他住在華盛頓，每天早晚送兩家報紙。那年收入 592.50 美元。當時賺到 500 美元以上就要報稅，所以他繳了 7 美元的<w k=\"tax\">稅</w>。他把腳踏車 35 美元、修手錶 10 美元這些做事花的錢，也寫進報稅單。他告訴 PBS，他的路線上有六位參議員的家。",
+   "en": "In 1944, at 14, he lived in Washington, D.C., and delivered two newspapers morning and afternoon. His income that year was 592.50 dollars. At that time, anyone who earned 500 dollars or more had to file a tax form, so he paid 7 dollars in <w k=\"tax\">tax</w>. He also wrote the costs of doing his job on the form: 35 dollars for his bicycle and 10 dollars for fixing his watch. He told PBS that his route passed the homes of six senators.",
+   "src": [
+    2,
+    5,
+    8
+   ],
+   "facts": [
+    "tax-1944",
+    "tax-expenses"
+   ]
+  },
+  {
+   "id": "buffett.speaking-fear.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "巴菲特年輕時很怕在人前說話。他說，他在高中和大學都避開需要上台的課，一想到就會生病。他先在紐約報名一個教人說話的課，付了 100 美元的支票，回房間又把支票停付。後來他在奧馬哈再報名，這次付現金上完了課，馬上跑去大學自願教書，逼自己練習。那張證書，他一直掛在辦公室裡。",
+   "en": "When he was young, Warren was so afraid of speaking in front of people that he avoided classes that required it, and even thinking about it made him sick. He first signed up for a public-speaking course in New York with a 100-dollar check, then went back to his room and stopped payment on it. Later, in Omaha, he signed up again, paid 100 dollars in cash, finished the course, and went right away to a university to volunteer as a teacher, forcing himself to practice. He kept that certificate on the wall of his office.",
+   "src": [
+    25,
+    26
+   ],
+   "facts": [
+    "speaking-fear"
+   ]
+  },
+  {
+   "id": "buffett.graham-meet.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1954 年，他到紐約工作，在那裡認識了後來成為他老師的 Ben Graham（班・葛拉漢）。巴菲特說葛拉漢是「金融史上最偉大的老師」。1956 年他回到奧馬哈，後來成立一個投資合夥事業，錢來自家人和朋友。1958 年，他買下人生中第一個、也是唯一一個家，就在奧馬哈。",
+   "en": "In 1954, he went to work in New York, where he met Ben Graham, who became his teacher. Warren called Graham “the greatest teacher in the history of finance.” In 1956 he came back to Omaha and later started an investment partnership with money from family and friends. In 1958, he bought the first home he ever owned, and the only one, in Omaha.",
+   "src": [
+    6,
+    18
+   ],
+   "facts": [
+    "graham-meet"
+   ]
+  },
+  {
+   "id": "buffett.munger-1940.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他一輩子最好的朋友是查理・蒙格（Charlie Munger）。1940 年夏天，蒙格在巴菲特外公的雜貨店打工，一天 10 小時賺 2 美元；隔年，巴菲特在同一家店做類似的工作，兩人卻沒遇見。1959 年他們才第一次見面，巴菲特 28 歲，蒙格 35 歲。巴菲特寫，他們當了 64 年的好朋友，有過不同的想法，卻從來沒有吵過架。",
+   "en": "His best friend for a lifetime was Charlie Munger. In the summer of 1940, Charlie worked at Warren’s grandfather’s grocery store, 10 hours a day for 2 dollars. The next year Warren did similar work at the same store, but they never met. They first met in 1959, when Warren was 28 and Charlie was 35. Warren wrote that they were friends for 64 years, and that they sometimes disagreed but never had an argument.",
+   "src": [
+    6,
+    2
+   ],
+   "facts": [
+    "munger-1940",
+    "munger-1959"
+   ]
+  },
+  {
+   "id": "buffett.nickname-abel.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "「股神」是中文裡常用的外號，意思是在股票世界裡很厲害的人。Abel 在悼念文裡寫，歷史會記得巴菲特是「史上最偉大的投資人」；這是 Abel 的看法。那麼，巴菲特是怎麼看股票的？答案藏在他寫了幾十年的股東信裡。",
+   "en": "“God of Stocks” is a nickname often used in Chinese. It means someone who is very good in the world of stocks. In his tribute, Abel wrote that history will record Warren as “the greatest investor of all time”; that is Abel’s view. So how did Warren look at stocks? The answer is in the shareholder letters he wrote for decades.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "nickname-abel"
+   ]
+  },
+  {
+   "id": "buffett.owner-view.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "第一，股票是「一家公司的一小份」。巴菲特希望股東不要只覺得自己擁有「一張價格每天跳來跳去的紙」，而是這家公司的「部分主人」，就像和家人一起擁有一座農場。他說，他和蒙格買股票時，是把自己當成「企業分析師」，不是市場分析師。",
+   "en": "First, a stock is “one small share of a company.” Warren hoped shareholders would not think they just owned “a piece of paper whose price wiggles around daily,” but would see themselves as part owners of the company, like owning a farm together with family. He said that when he and Charlie bought stocks, they saw themselves as business analysts, not market analysts.",
+   "src": [
+    18,
+    19
+   ],
+   "facts": [
+    "owner-view"
+   ]
+  },
+  {
+   "id": "buffett.four-questions.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "第二，要問四件事。他在 1992 年的信裡引用 1977 年寫過的原則：這家公司是不是自己能看懂的？長期的前景好不好？經營的人誠不誠實、有沒有能力？價錢是不是「有吸引力」？他還說，「價值投資」這個詞其實是多餘的，因為「投資」本來就是在找「至少值得這個價錢」的價值。",
+   "en": "Second, he asked four questions. In his 1992 letter he repeated a rule from 1977: Can I understand this business? Are its long-term prospects good? Are the people running it honest and capable? Is the price attractive? He added that the very term “value investing” is redundant, because “investing” already means seeking value at least equal to the amount paid.",
+   "src": [
+    27
+   ],
+   "facts": [
+    "four-questions"
+   ]
+  },
+  {
+   "id": "buffett.mr-market.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "第三，價格和價值不一樣。老師 Graham 講過「市場先生」：他是你的合夥人，每天來喊價，有時太開心喊得很高，有時太難過喊得很低。巴菲特寫道：市場先生是來「服務你」的，不是來「指揮你」的。Graham 也教他：「價格是你付出的，價值是你得到的。」巴菲特說，不管是買襪子還是股票，他都喜歡買品質好、又在打折的東西。這是他說他自己的喜好。",
+   "en": "Third, price and value are not the same. Teacher Graham told a story about “Mr. Market,” a partner who comes every day to name a price, sometimes too happy and very high, sometimes too sad and very low. Warren wrote that Mr. Market is there “to serve you, not to guide you.” Graham also taught him: “Price is what you pay; value is what you get.” Warren said that whether it is socks or stocks, he likes to buy good-quality things that are marked down. That is what he said about his own taste.",
+   "src": [
+    19,
+    20
+   ],
+   "facts": [
+    "mr-market",
+    "price-value"
+   ]
+  },
+  {
+   "id": "buffett.lemonade.adv",
+   "type": "analogy",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "你和朋友合開檸檬汁攤子，你擁有一小份。你關心的是檸檬新不新鮮、客人多不多，而不是今天路人隨口喊的價錢。",
+   "en": "You and your friends run a lemonade stand together and you own one small share. What you care about is whether the lemons are fresh and the customers keep coming, not the price a passer-by shouts today.",
+   "src": []
+  },
+  {
+   "id": "buffett.vote-weigh.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "第四，時間。Graham 說過：短時間，市場像「投票機」；長時間，像「秤重機」。巴菲特說，遇到很好的公司和很好的經營者，他最喜歡的持有時間是「永遠」。",
+   "en": "Fourth, time. Graham said that in the short run the market is a “voting machine,” and in the long run it is a “weighing machine.” Warren said that with outstanding companies and managers, his favorite holding period is “forever.”",
+   "src": [
+    19,
+    9,
+    21
+   ],
+   "facts": [
+    "vote-weigh",
+    "speculation-forever"
+   ]
+  },
+  {
+   "id": "buffett.speculation.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "相反的是「<w k=\"speculation\">投機</w>」。巴菲特在 1992 年寫：明知道付的錢比算出來的價值還多，只是希望很快用更高的價錢賣出去，應該叫投機，而且（他說）投機既不違法、不違反道德，但也不見得會讓人賺大錢。他還說，很久以前的人常把股票看成「短時間對市場漲跌的賭注」，而且很好的公司，如果買的價錢太高，也可能變成賭一把。",
+   "en": "The opposite is “<w k=\"speculation\">speculation</w>.” In 1992 Warren wrote that consciously paying more for a stock than its calculated value, hoping to sell soon at a higher price, should be labeled speculation, which, he said, is neither illegal nor immoral, nor “financially fattening.” He also wrote that long ago people often saw stocks as a “short-term gamble on market movements,” and that even a good company can turn into a rash gamble if it is bought at too high a price.",
+   "src": [
+    27,
+    22,
+    9
+   ],
+   "facts": [
+    "speculation"
+   ]
+  },
+  {
+   "id": "buffett.track-record.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他的成績單呢？波克夏公司 2024 年的股東信有一張表：從 1965 到 2024 年，波克夏每股市值平均每年增加 19.9%，標普 500 指數（含股息）是 10.4%。那 60 年累計，大約是 55,000 倍和 392 倍（程式算的）。不過表裡也有掉下去的年份，例如 1974 年少 48.7%，2008 年少 31.8%。他在 2025 年寫，波克夏的股價在 60 年裡，有三次掉了大約一半。",
+   "en": "What about his record? Berkshire’s 2024 shareholder letter has a table: from 1965 to 2024, Berkshire’s per-share market value grew 19.9% a year on average, and the S&P 500 index with dividends grew 10.4%. Over those 60 years, that adds up to about 55,000 times and about 392 times (worked out by computer). But the table also shows years when it fell, such as 1974 (down 48.7%) and 2008 (down 31.8%). In 2025 he wrote that the stock fell by about half three times in 60 years.",
+   "src": [
+    24,
+    6
+   ],
+   "facts": [
+    "track-record"
+   ]
+  },
+  {
+   "id": "buffett.god-of-stocks.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "所以，人們叫他「股神」，是因為他用「擁有一家公司的一小份」的方法看股票：看公司真正值多少、問清楚四件事、有耐心、不被每天的價錢牽著走。這叫「<w k=\"value\">價值投資</w>」。過去的成績不代表未來，也不是叫誰買什麼。",
+   "en": "So people call him the “God of Stocks” because he looked at a stock as owning a small piece of a company: he asked what the company was truly worth, asked those four questions, was patient, and did not let daily prices push him around. This is called “<w k=\"value\">value investing</w>.” Past results do not predict the future, and this is not telling anyone what to buy.",
+   "src": [
+    18,
+    19,
+    20,
+    21,
+    27
+   ],
+   "facts": [
+    "god-of-stocks"
+   ]
+  },
+  {
+   "id": "buffett.not-advice-2.adv",
+   "type": "note",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "提醒：這一頁只是在說明巴菲特自己說過的想法。本刊不是在告訴任何人買或賣什麼。",
+   "en": "Reminder: this page only explains ideas Warren Buffett said himself. This magazine is not telling anyone what to buy or sell.",
+   "src": []
+  },
+  {
+   "id": "buffett.berkshire-textile.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "波克夏（Berkshire Hathaway）本來是美國東北部的紡織廠。1955 年兩家公司合併後，七年裡一直虧錢，淨值縮水 37%。1962 年底，巴菲特開始買它的股票，當時一股 7.5 美元。他的比喻是：像撿起一根別人丟掉的雪茄菸蒂，上面還有最後一口可以抽。",
+   "en": "Berkshire Hathaway began as a textile mill in the northeastern United States. After two companies merged in 1955, it lost money for seven years, and its net worth shrank by 37%. In late 1962, Warren began buying its stock, at 7.50 dollars a share. His own comparison: it was like picking up a discarded cigar butt that still had one puff left.",
+   "src": [
+    9
+   ],
+   "facts": [
+    "berkshire-textile"
+   ]
+  },
+  {
+   "id": "buffett.berkshire-offer.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1964 年，波克夏的負責人說要用某個價錢買他的股票，卻少給了八分之一美元，約 12.5 美分。",
+   "en": "In 1964, the head of Berkshire offered to buy back his stock, but at a price an eighth of a dollar, about 12.5 cents, lower than they had talked about.",
+   "src": [
+    9,
+    14
+   ],
+   "facts": [
+    "berkshire-offer"
+   ]
+  },
+  {
+   "id": "buffett.berkshire-control.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "巴菲特很生氣，不賣了，反而買得更多。1965 年，他拿到了這間公司的控制權，那年他 34 歲。他後來寫，這個決定是「大蠢事」，自己像「追到車子的狗」。",
+   "en": "Warren was angry. He did not sell, and bought even more. In 1965 he took control of the company, when he was 34. He later wrote that this decision was “monumentally stupid,” and that he was like “the dog who caught the car.”",
+   "src": [
+    9,
+    14
+   ],
+   "facts": [
+    "berkshire-control",
+    "textile-stupid"
+   ]
+  },
+  {
+   "id": "buffett.dog.adv",
+   "type": "analogy",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "狗追車子，真的追上了，卻不知道接下來該怎麼辦。",
+   "en": "A dog chases a car, catches it, and has no idea what to do next.",
+   "src": []
+  },
+  {
+   "id": "buffett.textile-closed.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "從 1966 年起的 18 年，他一直想救這間紡織廠，都沒成功，1985 年終於關掉它。但 Abel 寫道，那間以前好幾年都不用繳稅的工廠，後來繳了美國歷史上最多的公司稅。2025 年巴菲特給大家的話是：別一直責怪自己犯過的錯，學一點，然後往前走，改進永遠不嫌晚。",
+   "en": "For 18 years after 1966 he kept trying to save the mill and never succeeded, and in 1985 he closed it. But Abel wrote that the same company that for years had paid no income tax later paid the largest corporate tax bill in American history. In 2025 Warren’s words to everyone were: don’t beat yourself up over past mistakes. Learn a little and move on. It is never too late to improve.",
+   "src": [
+    9,
+    2,
+    6
+   ],
+   "facts": [
+    "textile-closed",
+    "abel-tax",
+    "admit-mistakes"
+   ]
+  },
+  {
+   "id": "buffett.coke-1989.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "還記得 1936 年賣可樂的小男孩嗎？巴菲特在 1989 年的信裡寫，他看出可樂很受歡迎，卻整整等了 52 年，到 1988 年夏天才買可口可樂公司的股票。他自嘲：「我的大腦，終於和我的眼睛接上線了。」",
+   "en": "Remember the boy who sold Cokes in 1936? In his 1989 letter, Warren wrote that he had seen how popular Coke was, yet he waited a full 52 years, until the summer of 1988, to buy shares in the Coca-Cola company. He joked that only then did his “brain finally establish contact with [his] eyes.”",
+   "src": [
+    1
+   ],
+   "facts": [
+    "coke-1989"
+   ]
+  },
+  {
+   "id": "buffett.dairy-queen.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "1997 年，波克夏同意買下 International Dairy Queen，交易在 1998 年初完成，當時在 23 個國家共有 5,792 家 Dairy Queen。巴菲特寫道，蒙格在明尼蘇達州的 Dairy Queen 吃了幾十年，他自己是奧馬哈的常客。他有一道自己的拿手甜點 Dusty Sundae，只在股東聚會那天賣。後來在一次股東會上，九個小時裡就賣出 8,000 杯 Blizzard。",
+   "en": "In 1997, Berkshire agreed to buy International Dairy Queen, and the deal closed in early 1998. There were 5,792 Dairy Queen stores in 23 countries. Warren wrote that Charlie had eaten at Dairy Queens in Minnesota for decades and that he himself was a regular in Omaha. He had his own special dessert, the Dusty Sundae, sold only on the day of the shareholders’ gathering. At one shareholders’ meeting, 8,000 Blizzards were sold in nine hours.",
+   "src": [
+    10,
+    11
+   ],
+   "facts": [
+    "dairy-queen"
+   ]
+  },
+  {
+   "id": "buffett.birthday-90.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2020 年，他在一個星期日滿 90 歲。辦公室裡的大家用櫻桃可樂和 Dairy Queen 的冰淇淋點心幫他慶祝，他一直把話題拉回工作。Abel 還寫到，就在他過世前一週，兩個人還一邊吃 Dilly Bar，一邊聊生意。",
+   "en": "In 2020, he turned 90 on a Sunday. The people at the office celebrated with Cherry Cokes and Dairy Queen treats, and he kept steering the talk back to work. Abel also wrote that just a week before Warren died, the two of them were still talking business over another Dilly Bar.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "birthday-90"
+   ]
+  },
+  {
+   "id": "buffett.teacher-word.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "有人問過他，希望人們怎麼記得他。他選的字是「老師」，和他稱呼爸爸的字一樣。每年春天，好幾萬人到奧馬哈，有人帶孩子來，有人存了很久的錢，只為買一股。他把學到的東西，寫進股東信，也在股東會上花很多小時回答問題。",
+   "en": "Someone once asked him how he wished to be remembered. He chose the word “teacher,” the same word he used for his father. Every spring, tens of thousands of people came to Omaha. Some brought their children, and some had saved for a long time just to buy one share. He put what he had learned into his shareholder letters and spent many hours answering questions at the meetings.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "teacher-word",
+    "annual-meeting"
+   ]
+  },
+  {
+   "id": "buffett.munger-death.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2023 年 11 月 28 日，蒙格過世。巴菲特說：「如果沒有查理的啟發、智慧和參與，波克夏不可能有今天的樣子。」Abel 寫，巴菲特稱蒙格是今天波克夏的「建築師」，自己只是「總承包商」；蒙格則把功勞還給巴菲特。",
+   "en": "Charlie Munger died on November 28, 2023. Warren said: “Berkshire Hathaway could not have been built to its present status without Charlie’s inspiration, wisdom and participation.” Abel wrote that Warren called Charlie the “architect” of today’s Berkshire and himself only the “general contractor,” while Charlie gave the credit back to Warren.",
+   "src": [
+    2,
+    13
+   ],
+   "facts": [
+    "munger-death"
+   ]
+  },
+  {
+   "id": "buffett.giving-2006.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2006 年，巴菲特決定慢慢把他所有的波克夏股票捐給慈善基金會。2010 年，他在 Giving Pledge（捐贈誓言）寫：超過 99% 的財富，會在他生前或過世後捐出去，而且不會留著當「本金」，要花在眼前的需要上。他把股票叫做「兌換券」，可以換成很多幫助別人的資源。",
+   "en": "In 2006, Warren decided to gradually give all of his Berkshire stock to charitable foundations. In 2010, in his Giving Pledge letter, he wrote that more than 99% of his wealth would go to philanthropy during his life or at his death, and that nothing would go to endowments (money kept as a permanent fund); he wanted it spent on current needs. He called his stock certificates “claim checks” that could be turned into resources that help others.",
+   "src": [
+    12
+   ],
+   "facts": [
+    "giving-2006",
+    "giving-2010",
+    "claim-checks"
+   ]
+  },
+  {
+   "id": "buffett.lucky-wealth.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他還寫：「我的財富，來自活在美國、一些幸運的基因，和複利。」他說，自己抽到了很長的「籤」。接著，他說他和家人的反應不是愧疚，而是感恩。",
+   "en": "He also wrote: “My wealth has come from a combination of living in America, some lucky genes, and compound interest.” He wrote that he had drawn a “long straw.” And he wrote that his family’s reaction was not guilt but gratitude.",
+   "src": [
+    12
+   ],
+   "facts": [
+    "lucky-wealth"
+   ]
+  },
+  {
+   "id": "buffett.donation-2025-26.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2025 年 11 月 10 日，他把 1,800 股 A 股換成 2,700,000 股 B 股，捐給四個家人基金會。2026 年 11 月 16 日，他又把 6,150 股 A 股換成 9,225,000 股 B 股，捐給同樣四個基金會。兩次加起來，一共 11,925,000 股 B 股（程式算的）。他還寫，孩子們多年來練習管理捐贈，金額從很小一筆，慢慢增加到每年超過 5 億美元。",
+   "en": "On November 10, 2025, he converted 1,800 Class A shares into 2,700,000 Class B shares and gave them to four family foundations. On November 16, 2026, he converted 6,150 Class A shares into 9,225,000 Class B shares and gave them to the same four foundations. Together, that is 11,925,000 Class B shares (worked out by computer). He also wrote that his children had practiced for years, starting with very small sums that had grown to more than 500 million dollars a year.",
+   "src": [
+    6,
+    7
+   ],
+   "facts": [
+    "donation-2025-26"
+   ]
+  },
+  {
+   "id": "buffett.going-quiet.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2025 年 11 月，他寫信說，以後不再寫波克夏的年報，也不在股東會上說個不停，他說自己要「安靜下來」。Greg Abel 會在年底接任老闆。他還說，自己很感激、也很意外，能活到 95 歲。",
+   "en": "In November 2025, Warren wrote that he would no longer write Berkshire’s annual report or talk endlessly at the annual meeting. He said he was “going quiet.” Greg Abel would become the boss at year-end. He also wrote that he was grateful, and surprised, to be alive at 95.",
+   "src": [
+    6
+   ],
+   "facts": [
+    "going-quiet"
+   ]
+  },
+  {
+   "id": "buffett.emeritus.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2026 年 9 月 18 日，他成為「名譽主席」，仍是董事；兒子 Howard G. Buffett 接任主席。他寫：「我仍然有世界上最棒的工作。」他又寫：「時間先生（Father Time）總是會贏。不過，他對我一直很慷慨。」",
+   "en": "On September 18, 2026, he became Chairman Emeritus and remained a director, and his son Howard G. Buffett became Chairman. He wrote: “I still have the best job in the world.” He also wrote: “Father Time always wins. He has, however, been generous with me.”",
+   "src": [
+    14
+   ],
+   "facts": [
+    "emeritus"
+   ]
+  },
+  {
+   "id": "buffett.passing.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "2026 年 12 月 1 日，巴菲特過世了，他活了 96 歲。波克夏公司的新聞稿說，他是平靜地離開的。這是美國奧馬哈當地的日期。",
+   "en": "On December 1, 2026, Warren Buffett died. He was 96 years old. Berkshire Hathaway’s news release said he passed away peacefully. This is the date in Omaha, in the United States.",
+   "src": [
+    2
+   ],
+   "facts": [
+    "passing"
+   ]
+  },
+  {
+   "id": "buffett.kindness-message.adv",
+   "type": "p",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "他最後一篇感恩節訊息，只有一個重點：善意。他在 2025 年寫過：善意不花錢，卻是無價的。2026 年他又加上：善意會<w k=\"compound\">複利</w>，增加的速度，比他和查理買過的任何東西都快。他說自己的好運，有很多來自對他好、又不求回報的人。他請大家：這個感恩節，謝謝一位這樣的人，更好的是，自己去幫助別人。",
+   "en": "His last Thanksgiving message was about just one thing: kindness. In 2025 he had written that kindness is costless but priceless. In 2026 he added that it compounds, at a better rate than anything he and Charlie ever bought. He said much of his good fortune came from people who were kind to him and expected nothing in return. He asked everyone: this Thanksgiving, thank one of those people, and even better, be that kind of helper for someone else.",
+   "src": [
+    7,
+    6
+   ],
+   "facts": [
+    "kindness-message",
+    "kindness-thanks"
+   ]
+  },
+  {
+   "id": "buffett.compound-link.adv",
+   "type": "frame",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "你還記得錢篇裡的「複利」嗎？利息留著，利息也會再生利息。善意也像這樣：你幫了一個人，他也許會去幫另一個人。想一想，這個星期，誰幫過你？你可以謝謝他。",
+   "en": "Do you remember “compound interest” from our money story? If you leave the interest in, the interest earns interest too. Kindness works that way too: you help one person, and that person may help another. Think about it: who helped you this week? You can say thank you.",
+   "src": []
+  },
+  {
+   "id": "buffett.not-advice-3.adv",
+   "type": "note",
+   "layers": [
+    "adv"
+   ],
+   "since": 1,
+   "rev": 1,
+   "zh": "這篇故事只是在說巴菲特的一生，不是在告訴任何人買或賣什麼。",
+   "en": "This story is only about Warren Buffett’s life. It is not telling anyone what to buy or sell.",
+   "src": []
+  },
+  {
+   "id": "buffett.q.coke-profit.beg",
+   "type": "quiz",
+   "kind": "choice",
+   "layers": [
+    "beg"
+   ],
+   "after": "buffett.coke.beg",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    1
+   ],
+   "facts": [
+    "coke"
+   ],
+   "stem": {
+    "zh": "每買六份，要付 25 分錢。六份都賣出去，每份 5 分錢。扣掉買的錢，他賺了幾分錢？",
+    "en": "Six Cokes cost 25 cents. He sold each one for 5 cents. After taking away what he paid, how many cents did he earn?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "3 分錢",
+     "en": "3 cents",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     },
+     "hint": {
+      "zh": "再算一次：六份各賣 5 分錢，全部賣完，一共收到幾分錢？",
+      "en": "Try again: six Cokes at 5 cents each. How many cents did he get altogether?"
+     }
+    },
+    {
+     "k": "B",
+     "zh": "5 分錢",
+     "en": "5 cents",
+     "correct": true
+    },
+    {
+     "k": "C",
+     "zh": "30 分錢",
+     "en": "30 cents",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     },
+     "hint": {
+      "zh": "30 分錢是他「收到」的錢。可是他一開始已經先付錢買了可樂，賺的是多出來的那一部分。",
+      "en": "Thirty cents is what he received. But he had already paid for the Cokes first. What he earned is only the extra part."
+     }
+    }
+   ],
+   "why": {
+    "zh": "6 乘 5 等於 30，收到 30 分錢。30 減 25 等於 5，每賣完六份，賺 5 分錢。",
+    "en": "Six times 5 is 30, so he got 30 cents. Thirty minus 25 is 5. Each time he sold six Cokes, he earned 5 cents."
+   },
+   "checks": [
+    {
+     "expr": "6*5",
+     "eq": 30
+    },
+    {
+     "expr": "6*5-25",
+     "eq": 5
+    }
+   ]
+  },
+  {
+   "id": "buffett.q.cities-sell.beg",
+   "type": "quiz",
+   "kind": "predict",
+   "layers": [
+    "beg"
+   ],
+   "after": "buffett.cities-buy.beg",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    3,
+    4
+   ],
+   "facts": [
+    "cities-result"
+   ],
+   "stem": {
+    "zh": "買了以後，價錢先掉到 27 美元。後來價錢來到大約 40 美元。猜猜看：這時候，他怎麼做？",
+    "en": "After he bought them, the price fell to 27 dollars. Later it reached about 40 dollars. Take a guess: what did he do then?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "把三股都賣掉",
+     "en": "Sold all three shares",
+     "actual": true
+    },
+    {
+     "k": "B",
+     "zh": "繼續留著，再等等",
+     "en": "Kept them and waited",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實；出處 3、4 說他在大約 40 美元時賣掉。",
+      "en": "A decoy choice, not a fact. Sources 3 and 4 say he sold at about 40 dollars."
+     }
+    }
+   ],
+   "gate": [
+    "buffett.cities-result.beg",
+    "buffett.cities-abel.beg"
+   ],
+   "hint": {
+    "zh": "他那年 11 歲，這是他存了好幾年的錢，全部拿來買的。",
+    "en": "He was 11, and this was all the money he had saved for years."
+   },
+   "result": {
+    "zh": "他實際上是把三股都賣掉了。你猜的和他做的一樣或不一樣，都沒關係，很多人會有不同的想法。往下讀，看看後來發生什麼事。",
+    "en": "What he actually did was sell all three shares. It is fine if your guess was the same or different. Lots of people would think differently. Keep reading to see what happened next."
+   },
+   "same": {
+    "zh": "你猜的和他做的一樣。",
+    "en": "Your guess was the same as what he did."
+   },
+   "diff": {
+    "zh": "你猜的和他做的不一樣。",
+    "en": "Your guess was different from what he did."
+   }
+  },
+  {
+   "id": "buffett.q.speculation-ming-hua.beg",
+   "type": "quiz",
+   "kind": "choice",
+   "layers": [
+    "beg"
+   ],
+   "after": "buffett.god-of-stocks.beg",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    27
+   ],
+   "facts": [
+    "speculation"
+   ],
+   "stem": {
+    "zh": "（本刊出的題目）小明說：「我喜歡這家冰店，想擁有它的一小份，不管今天的價錢怎麼跳。」小華說：「聽說明天價錢會漲，所以先買，漲了就賣掉。」哪一個比較像「投機」？",
+    "en": "(A question from us.) Ming says: “I like this ice cream shop. I want to own a small share of it, no matter how the price jumps today.” Hua says: “I heard the price will go up tomorrow, so I will buy first and sell when it goes up.” Which one sounds more like “speculation”?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "小明",
+     "en": "Ming",
+     "distractor": true,
+     "note": {
+      "zh": "本刊假設的人物與情境，不是史實。",
+      "en": "Made-up people and a made-up situation, not facts."
+     },
+     "hint": {
+      "zh": "小明是在看這家店本身，想擁有它的一小份。再想一想：誰是在猜「這幾天價錢會漲還是會跌」？",
+      "en": "Ming is looking at the shop itself and wants to own a small share. Think again: who is guessing whether the price will go up or down in the next few days?"
+     }
+    },
+    {
+     "k": "B",
+     "zh": "小華",
+     "en": "Hua",
+     "correct": true,
+     "note": {
+      "zh": "本刊假設的人物與情境，不是史實。",
+      "en": "Made-up people and a made-up situation, not facts."
+     }
+    }
+   ],
+   "scenario": true,
+   "why": {
+    "zh": "小華在猜短時間的價錢，比較像投機。小明在看這家店本身，比較像巴菲特說的「擁有一家公司的一小份」。",
+    "en": "Hua is guessing about the short-run price, which is more like speculation. Ming is looking at the shop itself, which is closer to what Warren meant by “owning a small piece of a company.”"
+   }
+  },
+  {
+   "id": "buffett.q.berkshire-offer.beg",
+   "type": "quiz",
+   "kind": "predict",
+   "layers": [
+    "beg"
+   ],
+   "after": "buffett.berkshire-offer.beg",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    9
+   ],
+   "facts": [
+    "berkshire-offer",
+    "berkshire-control"
+   ],
+   "stem": {
+    "zh": "波克夏的負責人說要用某個價錢買巴菲特的股票，卻比原本說好的少給「八分之一美元」（大約 12 又 2 分之 1 美分）。猜猜看：巴菲特怎麼做？",
+    "en": "The man who ran Berkshire offered to buy Warren’s stock, but at one-eighth of a dollar less than they had talked about (about 12 and a half cents). Take a guess: what did Warren do?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "照他給的價錢，把股票賣掉",
+     "en": "Sold the stock at the lower price",
+     "distractor": true,
+     "note": {
+      "zh": "不是他的做法（出處 9）；干擾選項，不是史實。",
+      "en": "Not what he did (source 9). A decoy choice, not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "不賣，反而買得更多",
+     "en": "Did not sell, and bought even more",
+     "actual": true
+    }
+   ],
+   "gate": [
+    "buffett.berkshire-control.beg",
+    "buffett.textile-stupid.beg",
+    "buffett.dog.beg"
+   ],
+   "hint": {
+    "zh": "那是一間一直在虧錢的紡織廠，他從 1962 年開始買它的股票。",
+    "en": "It was a textile mill that kept losing money, and he had started buying its stock in 1962."
+   },
+   "result": {
+    "zh": "他實際上是不賣，反而買得更多，1965 年拿到了這間公司的控制權。你猜的和他做的一樣或不一樣，都沒關係。往下讀，看看他後來怎麼說這個決定。",
+    "en": "What he actually did was not sell and buy even more, and in 1965 he took control of the company. It is fine if your guess was the same or different. Keep reading to see what he later said about this decision."
+   },
+   "same": {
+    "zh": "你猜的和他做的一樣。",
+    "en": "Your guess was the same as what he did."
+   },
+   "diff": {
+    "zh": "你猜的和他做的不一樣。",
+    "en": "Your guess was different from what he did."
+   }
+  },
+  {
+   "id": "buffett.q.kindness-message.beg",
+   "type": "quiz",
+   "kind": "predict",
+   "layers": [
+    "beg"
+   ],
+   "after": "buffett.passing.beg",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    7
+   ],
+   "facts": [
+    "kindness-message"
+   ],
+   "stem": {
+    "zh": "他寫的最後一篇感恩節訊息，只有一個重點。猜猜看，是什麼？",
+    "en": "His last Thanksgiving message was about just one thing. Take a guess: what was it?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "善意",
+     "en": "Kindness",
+     "actual": true
+    },
+    {
+     "k": "B",
+     "zh": "怎麼挑一家好公司",
+     "en": "How to pick a good company",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     }
+    }
+   ],
+   "gate": [
+    "buffett.kindness-message.beg",
+    "buffett.kindness-thanks.beg",
+    "buffett.compound-link.beg"
+   ],
+   "hint": {
+    "zh": "前面讀過：他把股票叫做「兌換券」，可以換成讓別人過得更好的東西。",
+    "en": "You read earlier that he called his stock “claim checks,” which can be turned into things that help others."
+   },
+   "result": {
+    "zh": "他寫的重點是「善意」。他說善意不花錢，卻是無價的。你猜的和他寫的一樣或不一樣，都沒關係。往下讀，看他還說了什麼。",
+    "en": "The one thing he wrote about was kindness. He said kindness costs nothing but is priceless. It is fine if your guess was the same or different. Keep reading to see what else he said."
+   },
+   "same": {
+    "zh": "你猜的和他寫的一樣。",
+    "en": "Your guess was the same as what he wrote."
+   },
+   "diff": {
+    "zh": "你猜的和他寫的不一樣。",
+    "en": "Your guess was different from what he wrote."
+   }
+  },
+  {
+   "id": "buffett.q.cities-loss.adv",
+   "type": "quiz",
+   "kind": "choice",
+   "layers": [
+    "adv"
+   ],
+   "after": "buffett.cities-result.adv",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    3,
+    4
+   ],
+   "facts": [
+    "cities-buy",
+    "cities-result"
+   ],
+   "stem": {
+    "zh": "他買的價錢是每股 38.25 美元，後來掉到 27 美元。三股一共少了多少美元？",
+    "en": "He paid 38.25 dollars a share, and the price later fell to 27 dollars. How many dollars less were all three shares worth?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "11.25 美元",
+     "en": "11.25 dollars",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     },
+     "hint": {
+      "zh": "11.25 是「一股」少的錢。他有三股，再想一想。",
+      "en": "11.25 is how much less ONE share was worth. He had three shares. Think again."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "33.75 美元",
+     "en": "33.75 dollars",
+     "correct": true
+    },
+    {
+     "k": "C",
+     "zh": "5.25 美元",
+     "en": "5.25 dollars",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     },
+     "hint": {
+      "zh": "5.25 不是「掉到 27 美元」時算出來的數字。先算一股少了多少，再看他有幾股。",
+      "en": "5.25 is not the number you get when the price falls to 27 dollars. First work out how much less one share was worth, then count his shares."
+     }
+    }
+   ],
+   "why": {
+    "zh": "38.25 減 27 等於 11.25，每股少 11.25 美元，三股少 33.75 美元。後來他賣在大約 40 美元：每股賺 1.75 美元，三股賺 5.25 美元，和他說的「大約 5 美元」一樣。",
+    "en": "38.25 minus 27 is 11.25, so each share was worth 11.25 dollars less, and all three were worth 33.75 dollars less. Later he sold at about 40 dollars: he made 1.75 dollars on each share, or 5.25 dollars on all three, which matches the “about 5 dollars” he said."
+   },
+   "checks": [
+    {
+     "expr": "38.25-27",
+     "eq": 11.25
+    },
+    {
+     "expr": "(38.25-27)*3",
+     "eq": 33.75
+    },
+    {
+     "expr": "40-38.25",
+     "eq": 1.75
+    },
+    {
+     "expr": "(40-38.25)*3",
+     "eq": 5.25
+    }
+   ]
+  },
+  {
+   "id": "buffett.q.speculation-definition.adv",
+   "type": "quiz",
+   "kind": "choice",
+   "layers": [
+    "adv"
+   ],
+   "after": "buffett.god-of-stocks.adv",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    27
+   ],
+   "facts": [
+    "speculation"
+   ],
+   "stem": {
+    "zh": "（本刊出的題目）哪一個，最符合巴菲特 1992 年寫的「投機」定義？甲：研究這家店的生意、人和價錢，打算長期擁有。乙：聽說這個月價錢會漲，先買，漲了就賣。丙：明知道價錢比它的價值高，還是買，希望很快賣給出價更高的人。",
+    "en": "(A question from us.) Which one fits best the definition of “speculation” that Warren wrote in 1992? A: Studying a shop’s business, people, and price, planning to own it for a long time. B: Hearing the price will go up this month, buying first, and selling when it goes up. C: Knowing the price is higher than the value, but buying anyway, hoping to sell soon to someone who will pay more."
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "甲",
+     "en": "A",
+     "distractor": true,
+     "note": {
+      "zh": "本刊假設的情境，不是史實。",
+      "en": "A made-up situation, not a fact."
+     },
+     "hint": {
+      "zh": "甲是在研究生意、打算長期擁有，比較像他說的「投資」那一邊。再看一次第 5 頁的定義。",
+      "en": "A is about studying the business and planning to hold for a long time, which sounds more like what he called investing. Look at the definition on this page again."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "乙",
+     "en": "B",
+     "distractor": true,
+     "note": {
+      "zh": "本刊假設的情境，不是史實。",
+      "en": "A made-up situation, not a fact."
+     },
+     "hint": {
+      "zh": "乙也是在猜短時間的價錢。不過他 1992 年寫的定義有一個很具體的條件：「明知道付的錢比算出來的價值還多」。看看哪一個有這個條件？",
+      "en": "B is also guessing short-term prices. But the definition he wrote in 1992 has one very specific condition: knowingly paying more than the calculated value. Which choice has that condition?"
+     }
+    },
+    {
+     "k": "C",
+     "zh": "丙",
+     "en": "C",
+     "correct": true,
+     "note": {
+      "zh": "本刊假設的情境，不是史實。",
+      "en": "A made-up situation, not a fact."
+     }
+    }
+   ],
+   "scenario": true,
+   "why": {
+    "zh": "丙就是巴菲特 1992 年寫的投機定義：明知道付的錢比算出來的價值還多，只是希望很快用更高的價錢賣出去。乙是只在猜短時間的價錢，也比較像投機；甲比較像投資。",
+    "en": "C is exactly the definition of speculation Warren wrote in 1992: knowingly paying more than the calculated value, hoping to sell soon at a higher price. B is only guessing short-term prices, which also sounds more like speculation; A sounds more like investing."
+   }
+  },
+  {
+   "id": "buffett.q.berkshire-offer.adv",
+   "type": "quiz",
+   "kind": "predict",
+   "layers": [
+    "adv"
+   ],
+   "after": "buffett.berkshire-offer.adv",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    9,
+    14
+   ],
+   "facts": [
+    "berkshire-offer",
+    "berkshire-control",
+    "textile-stupid"
+   ],
+   "stem": {
+    "zh": "1964 年，波克夏的負責人說要用某個價錢買巴菲特的股票，卻比原本說好的少給八分之一美元，約 12.5 美分。猜猜看：巴菲特怎麼做？",
+    "en": "In 1964, the head of Berkshire offered to buy back Warren’s stock, but at an eighth of a dollar, about 12.5 cents, lower than they had talked about. Take a guess: what did Warren do?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "照他給的價錢，把股票賣掉",
+     "en": "Sold the stock at the lower price",
+     "distractor": true,
+     "note": {
+      "zh": "不是他的做法（出處 9）；干擾選項，不是史實。",
+      "en": "Not what he did (source 9). A decoy choice, not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "不賣，反而買得更多",
+     "en": "Did not sell, and bought even more",
+     "actual": true
+    },
+    {
+     "k": "C",
+     "zh": "改去買別家紡織廠的股票",
+     "en": "Bought stock in a different textile mill",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實，也不表示他沒做過。",
+      "en": "A decoy choice. It is not a fact, and it does not mean he never did it."
+     }
+    }
+   ],
+   "gate": [
+    "buffett.berkshire-control.adv",
+    "buffett.dog.adv",
+    "buffett.textile-closed.adv"
+   ],
+   "hint": {
+    "zh": "那是一間一直在虧錢的紡織廠，他從 1962 年開始買它的股票。",
+    "en": "It was a textile mill that kept losing money, and he had started buying its stock in late 1962."
+   },
+   "result": {
+    "zh": "他實際上是不賣，反而買得更多，1965 年拿到控制權。你猜的和他做的一樣或不一樣，都沒關係。往下讀，看看他後來怎麼評價這個決定。",
+    "en": "What he actually did was not sell and buy even more, and in 1965 he took control. It is fine if your guess was the same or different. Keep reading to see how he later judged this decision."
+   },
+   "same": {
+    "zh": "你猜的和他做的一樣。",
+    "en": "Your guess was the same as what he did."
+   },
+   "diff": {
+    "zh": "你猜的和他做的不一樣。",
+    "en": "Your guess was different from what he did."
+   }
+  },
+  {
+   "id": "buffett.q.donation-ratio.adv",
+   "type": "quiz",
+   "kind": "choice",
+   "layers": [
+    "adv"
+   ],
+   "after": "buffett.donation-2025-26.adv",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    6,
+    7
+   ],
+   "facts": [
+    "donation-2025-26"
+   ],
+   "stem": {
+    "zh": "2025 年，他把 1,800 股 A 股換成 2,700,000 股 B 股捐出去。1 股 A 股換成多少股 B 股？",
+    "en": "In 2025, he converted 1,800 Class A shares into 2,700,000 Class B shares and gave them away. How many Class B shares did one Class A share turn into?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "1,000 股",
+     "en": "1,000 shares",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     },
+     "hint": {
+      "zh": "試試看：1,800 股各換 1,000 股，一共是多少？和 2,700,000 一樣嗎？",
+      "en": "Try it: if each of 1,800 shares turned into 1,000, how many is that in all? Is it the same as 2,700,000?"
+     }
+    },
+    {
+     "k": "B",
+     "zh": "1,500 股",
+     "en": "1,500 shares",
+     "correct": true
+    },
+    {
+     "k": "C",
+     "zh": "15,000 股",
+     "en": "15,000 shares",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     },
+     "hint": {
+      "zh": "1,800 乘 15,000 是多少？比 2,700,000 大很多，再想一想。",
+      "en": "What is 1,800 times 15,000? It is far more than 2,700,000. Think again."
+     }
+    }
+   ],
+   "why": {
+    "zh": "2,700,000 除以 1,800 等於 1,500，所以 1 股 A 股換 1,500 股 B 股。用同一個比例，2026 年的 6,150 股 A 股乘 1,500，等於 9,225,000 股 B 股，和新聞稿寫的一樣。",
+    "en": "2,700,000 divided by 1,800 is 1,500, so one Class A share turned into 1,500 Class B shares. With the same ratio, 6,150 Class A shares in 2026 times 1,500 is 9,225,000 Class B shares, the same as the news release says."
+   },
+   "checks": [
+    {
+     "expr": "2700000/1800",
+     "eq": 1500
+    },
+    {
+     "expr": "6150*1500",
+     "eq": 9225000
+    },
+    {
+     "expr": "1800*1000",
+     "eq": 1800000
+    }
+   ]
+  },
+  {
+   "id": "buffett.q.kindness-message.adv",
+   "type": "quiz",
+   "kind": "predict",
+   "layers": [
+    "adv"
+   ],
+   "after": "buffett.passing.adv",
+   "since": 1,
+   "rev": 1,
+   "src": [
+    7,
+    6
+   ],
+   "facts": [
+    "kindness-message"
+   ],
+   "stem": {
+    "zh": "他最後一篇感恩節訊息，只有一個重點。猜猜看，是什麼？",
+    "en": "His last Thanksgiving message was about just one thing. Take a guess: what was it?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "善意",
+     "en": "Kindness",
+     "actual": true
+    },
+    {
+     "k": "B",
+     "zh": "怎麼挑一家好公司",
+     "en": "How to pick a good company",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "怎麼賺更多的錢",
+     "en": "How to earn more money",
+     "distractor": true,
+     "note": {
+      "zh": "干擾選項，不是史實。",
+      "en": "A decoy choice. It is not a historical fact."
+     }
+    }
+   ],
+   "gate": [
+    "buffett.kindness-message.adv",
+    "buffett.compound-link.adv"
+   ],
+   "hint": {
+    "zh": "他在 Giving Pledge 寫過：財富來自「活在美國、一些幸運的基因，和複利」。",
+    "en": "In his Giving Pledge letter he wrote that his wealth came from “living in America, some lucky genes, and compound interest.”"
+   },
+   "result": {
+    "zh": "他寫的重點是「善意」。你猜的和他寫的一樣或不一樣，都沒關係。往下讀，看他怎麼說善意和複利。",
+    "en": "The one thing he wrote about was kindness. It is fine if your guess was the same or different. Keep reading to see how he linked kindness and compounding."
+   },
+   "same": {
+    "zh": "你猜的和他寫的一樣。",
+    "en": "Your guess was the same as what he wrote."
+   },
+   "diff": {
+    "zh": "你猜的和他寫的不一樣。",
+    "en": "Your guess was different from what he wrote."
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "rev": 1,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [
+    "buffett.god-of-stocks.adv"
+   ],
+   "src": [
+    18,
+    19,
+    20,
+    21,
+    27
+   ],
+   "note": "從草稿轉成資料時，mag-check 發現進階版第 5 頁總結段沒有出處；補上同頁前面各段已引用的出處，文字不變。"
+  },
+  {
+   "rev": 2,
+   "date": "2026-12-06",
+   "kind": "fix-text",
+   "nodes": [
+    "buffett.page.4"
+   ],
+   "note": "進階版第 4 頁標題「家」改「家鄉」，英文「a Home」改「a Hometown」，中英一致；內文沒動。",
+   "approvedBy": "Paul（2026-12-06 決定卡）"
+  }
+ ]
+}
