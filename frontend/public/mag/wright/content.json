@@ -1,0 +1,1615 @@
+{
+ "$schema": "mag-article/1",
+ "slug": "wright",
+ "articleRev": 2,
+ "articleStyle": "picture-book-gouache",
+ "updated": "2026-12-06",
+ "meta": {
+  "no": 1,
+  "title": {
+   "zh": "萊特兄弟：飛上天的 12 秒",
+   "en": "The Wright Brothers: Twelve Seconds in the Air"
+  },
+  "pdfTitle": "萊特兄弟：飛上天的 12 秒",
+  "deck": {
+   "zh": "一對腳踏車店的兄弟、一次次試了又試，和人類第一次有動力的飛行。",
+   "en": "Two brothers from a bicycle shop, trying again and again, and the first powered flight in human history."
+  },
+  "status": "published",
+  "hero": {
+   "slot": "hero",
+   "aspect": "16/9",
+   "scene": "A calm early-morning scene on a sandy shore beside the sea in soft sunrise light: a short wooden launching rail on the sand, and on it an early two-layer-wing airplane made of wood and cloth, seen from the side. Wind-ruffled grass on the dunes, the sea to one side. Far down the beach, two tiny human figures stand looking at the water; their faces are not visible. No brand marks, no readable text.",
+   "alt": {
+    "zh": "清晨的海邊沙地，一架木頭和布做的雙層翼飛機停在短短的木軌上；遠處沙灘有兩個小小的人影，看不清臉。示意圖，不是當時的照片。",
+    "en": "On a sandy shore at sunrise, a wood-and-cloth two-layer-wing airplane sits on a short wooden rail; far down the beach are two tiny figures whose faces cannot be seen. A diagram, not a photo from that time."
+   },
+   "caption": {
+    "zh": "示意圖：清晨的海邊，一架木頭和布做的雙層翼飛機停在短短的木軌上。遠處有兩個小小的人影，看不清臉。飛機的樣子是畫出來的，不是當時的照片。",
+    "en": "A diagram: at sunrise on the shore, a wood-and-cloth two-layer-wing airplane sits on a short wooden rail. Far away are two tiny figures whose faces cannot be seen. The airplane is drawn, not a photo from that time."
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" role=\"img\" aria-label=\"示意圖：海邊的沙地上有一道短短的軌道，軌道上有一架用木頭和布做的雙層翼飛機\" font-family=\"inherit\" font-weight=\"700\"><defs><linearGradient id=\"wsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#cfe6f5\"/><stop offset=\".7\" stop-color=\"#fff0d2\"/></linearGradient></defs><rect width=\"480\" height=\"270\" rx=\"14\" fill=\"url(#wsky)\"/><circle cx=\"402\" cy=\"86\" r=\"32\" fill=\"#ffd36b\" fill-opacity=\".9\"/><path d=\"M0 150 C 60 140, 120 148, 190 142 S 330 136, 480 146 V190 H0z\" fill=\"#9cc3dc\"/><path d=\"M0 148 q 20 -8 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0\" stroke=\"#ffffff\" stroke-opacity=\".8\" stroke-width=\"3\" fill=\"none\"/><path d=\"M0 205 C 80 170, 160 178, 250 196 S 400 200, 480 178 V270 H0z\" fill=\"#f0d49a\"/><path d=\"M0 236 C 100 210, 210 232, 310 238 S 430 240, 480 226 V270 H0z\" fill=\"#e6c07e\"/><line x1=\"70\" y1=\"214\" x2=\"340\" y2=\"226\" stroke=\"#4a2f1a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"222\" x2=\"340\" y2=\"234\" stroke=\"#4a2f1a\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linecap=\"round\"/><g transform=\"translate(130 150) scale(1.3)\" stroke=\"#4a2f1a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-34 24 L-10 21 L-6 28 L-30 31 Z\" fill=\"#fff8e6\"/><path d=\"M14 6 L132 -2 L152 6 L34 14 Z\" fill=\"#fff8e6\"/><path d=\"M14 44 L132 36 L152 44 L34 52 Z\" fill=\"#fff8e6\"/><path d=\"M44 12 V49\" fill=\"none\"/><path d=\"M92 8 V45\" fill=\"none\"/><path d=\"M140 4 V41\" fill=\"none\"/><path d=\"M-8 26 L40 30 M152 22 L176 22\" fill=\"none\"/><path d=\"M172 4 H182 V44 H172 Z\" fill=\"#fff8e6\"/><ellipse cx=\"64\" cy=\"40\" rx=\"20\" ry=\"6.5\" fill=\"#c99a5b\"/><ellipse cx=\"156\" cy=\"25\" rx=\"4\" ry=\"21\" fill=\"#326891\" fill-opacity=\".55\"/></g><path d=\"M370 100 q 14 -10 30 0 M390 118 q 12 -9 26 0\" stroke=\"#7a8c9e\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M30 70 q 40 -14 80 0 M60 96 q 30 -10 60 0\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" fill=\"none\" stroke-opacity=\".85\"/></svg>",
+   "src": "/mag/wright/images/hero.webp"
+  }
+ },
+ "levels": {
+  "beg": {
+   "label": {
+    "zh": "入門版",
+    "en": "Beginner"
+   },
+   "pages": [
+    {
+     "id": "wright.pg1",
+     "h": {
+      "zh": "12 秒的早晨",
+      "en": "Twelve Seconds One Morning"
+     },
+     "nodes": [
+      "wright.morning",
+      "wright.lay",
+      "wright.q1",
+      "wright.twelve",
+      "wright.first"
+     ]
+    },
+    {
+     "id": "wright.pg2",
+     "h": {
+      "zh": "兩個愛問「為什麼」的兄弟",
+      "en": "Two Brothers Who Asked “Why?”"
+     },
+     "nodes": [
+      "wright.brothers",
+      "wright.q2",
+      "wright.sister"
+     ]
+    },
+    {
+     "id": "wright.pg3",
+     "h": {
+      "zh": "飛上天，要和四種力過招",
+      "en": "Four Forces in the Air"
+     },
+     "nodes": [
+      "wright.forces",
+      "wright.parts",
+      "wright.fig-forces"
+     ]
+    },
+    {
+     "id": "wright.pg4",
+     "h": {
+      "zh": "最難的是：保持平衡",
+      "en": "The Hardest Part: Balance"
+     },
+     "nodes": [
+      "wright.hard",
+      "wright.tube",
+      "wright.q3",
+      "wright.warp",
+      "wright.fig-axes"
+     ]
+    },
+    {
+     "id": "wright.pg5",
+     "h": {
+      "zh": "1901 年：不成功的夏天，和自己量一量",
+      "en": "1901: A Summer That Didn’t Work, and Measuring It Ourselves"
+     },
+     "nodes": [
+      "wright.glider",
+      "wright.quit",
+      "wright.q4",
+      "wright.tunnel",
+      "wright.number",
+      "wright.fig-loop"
+     ]
+    },
+    {
+     "id": "wright.pg6",
+     "h": {
+      "zh": "再試一次：1902 到 1903",
+      "en": "Try Again: 1902 to 1903"
+     },
+     "nodes": [
+      "wright.y1902",
+      "wright.dec14",
+      "wright.q5"
+     ]
+    },
+    {
+     "id": "wright.pg7",
+     "h": {
+      "zh": "到底誰是第一個？",
+      "en": "Who Was First?"
+     },
+     "nodes": [
+      "wright.dec17",
+      "wright.who",
+      "wright.views",
+      "wright.evidence",
+      "wright.museum",
+      "wright.close"
+     ]
+    }
+   ]
+  }
+ },
+ "lexicon": {
+  "airplane": {
+   "zh": "飛機",
+   "en": "airplane",
+   "ipa": "/ˈɛrpleɪn/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "有機翼和引擎、能在空中飛的機器。也可以簡稱 plane。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "balance": {
+   "zh": "平衡",
+   "en": "balance",
+   "ipa": "/ˈbæləns/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "不偏不倒、保持穩定。也可以當動詞：to balance。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "bicycle": {
+   "zh": "腳踏車",
+   "en": "bicycle",
+   "ipa": "/ˈbaɪsɪkəl/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "口語常說 bike。萊特兄弟靠修理和製造腳踏車賺錢。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "brothers": {
+   "zh": "兄弟",
+   "en": "brothers",
+   "ipa": "/ˈbrʌðərz/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "brother 的複數。哥哥和弟弟合稱兄弟。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "drag": {
+   "zh": "阻力",
+   "en": "drag",
+   "ipa": "/dræɡ/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "空氣擋住飛機、把它往後拉的力。drag 也有「拖」的意思。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "engine": {
+   "zh": "引擎",
+   "en": "engine",
+   "ipa": "/ˈɛndʒɪn/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "燒燃料、讓機器動起來的裝置。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "evidence": {
+   "zh": "證據",
+   "en": "evidence",
+   "ipa": "/ˈɛvɪdəns/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "能證明一件事是真的東西，例如照片、紀錄、數據。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "glider": {
+   "zh": "滑翔機",
+   "en": "glider",
+   "ipa": "/ˈɡlaɪdər/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "沒有引擎、靠風和高度在空中滑行的飛行器。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "lift": {
+   "zh": "升力",
+   "en": "lift",
+   "ipa": "/lɪft/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "空氣流過機翼時，把飛機往上推的力。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "measure": {
+   "zh": "測量",
+   "en": "measure",
+   "ipa": "/ˈmɛʒər/",
+   "pos": "動詞 verb",
+   "note": {
+    "beg": "用工具量出大小、長短或力量。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "propeller": {
+   "zh": "螺旋槳",
+   "en": "propeller",
+   "ipa": "/prəˈpɛlər/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "會旋轉的槳葉，把空氣往後推，讓飛機往前走。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "rudder": {
+   "zh": "方向舵",
+   "en": "rudder",
+   "ipa": "/ˈrʌdər/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "裝在飛機尾巴、可以左右轉的板子，控制機頭往左或往右。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "seconds": {
+   "zh": "秒",
+   "en": "seconds",
+   "ipa": "/ˈsɛkəndz/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "second 的複數。12 seconds 就是 12 秒。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "sister": {
+   "zh": "姊妹（這裡是妹妹）",
+   "en": "sister",
+   "ipa": "/ˈsɪstər/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "姊姊或妹妹。younger sister 就是妹妹。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "thrust": {
+   "zh": "推力",
+   "en": "thrust",
+   "ipa": "/θrʌst/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "把飛機往前推的力，來自螺旋槳或噴射引擎。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "tunnel": {
+   "zh": "風洞",
+   "en": "wind tunnel",
+   "ipa": "/ˈwɪnd ˌtʌnəl/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "讓風穩定吹過模型、方便測量的箱子或通道。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "warp": {
+   "zh": "扭曲",
+   "en": "warping",
+   "ipa": "/ˈwɔrpɪŋ/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "wing warping 是「翼端扭曲」：把機翼兩端往相反方向扭，讓飛機傾斜。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "weight": {
+   "zh": "重力（重量）",
+   "en": "weight",
+   "ipa": "/weɪt/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "地球把東西往下拉的力。飛機越重，需要的升力越大。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  },
+  "wing": {
+   "zh": "機翼",
+   "en": "wing",
+   "ipa": "/wɪŋ/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "飛機或鳥的翅膀。複數是 wings。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 main 入門版）"
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "t": "Smithsonian National Air and Space Museum（NASM），1903 Wright Flyer 館藏頁",
+   "u": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+   "grade": "A（美國國家機構的館藏頁）",
+   "primary": true
+  },
+  {
+   "n": 2,
+   "t": "Orville Wright, “How We Made the First Flight,” Flying, 1913 年 12 月（FAA 教育資源重印本）",
+   "u": "https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/K-12_How_We_Made_the_First_Flight_Orville_Wright.pdf",
+   "grade": "A（奧維爾本人的文章；讀的是 FAA 教育資源的重印本）",
+   "primary": true
+  },
+  {
+   "n": 3,
+   "t": "Wilbur Wright, “Some Aeronautical Experiments,” 1901 年 9 月 18 日西部工程師學會演講（全文）",
+   "u": "https://invention.psychology.msstate.edu/i/Wrights/library/Aeronautical.html",
+   "grade": "A（威爾伯本人的演講全文；本篇入門版只用它支持「最難的是平衡與操縱」一項）",
+   "primary": true
+  },
+  {
+   "n": 4,
+   "t": "Wilbur Wright 致史密森尼學會信，1899 年 5 月 30 日（史密森尼學會檔案館原件之逐字轉錄）",
+   "u": "https://en.wikisource.org/wiki/Wilbur_Wright_letter_(May_30,_1899)",
+   "grade": "B（史密森尼學會檔案館原件的逐字轉錄；沒有讀到掃描圖本身）",
+   "primary": false
+  },
+  {
+   "n": 5,
+   "t": "NASA Glenn Research Center, Beginner’s Guide to Aeronautics：Four Forces on an Airplane",
+   "u": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+   "grade": "A（NASA 教育頁）",
+   "primary": true
+  },
+  {
+   "n": 6,
+   "t": "NASA Glenn Research Center：Wright Brothers Aircraft",
+   "u": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wright-brothers-aircraft/",
+   "grade": "A（NASA 教育頁）",
+   "primary": true
+  },
+  {
+   "n": 7,
+   "t": "NASA Glenn Research Center：1901 Wind Tunnel Tests",
+   "u": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/1901-wind-tunnel-tests/",
+   "grade": "A（NASA 教育頁）",
+   "primary": true
+  },
+  {
+   "n": 8,
+   "t": "NASM，Researching the Wright Way",
+   "u": "https://airandspace.si.edu/explore/stories/researching-wright-way",
+   "grade": "A（NASM 官方專題）",
+   "primary": true
+  },
+  {
+   "n": 9,
+   "t": "Smithsonian Education，Wing Warping（萊特兄弟教學資源）",
+   "u": "https://www.smithsonianeducation.org/educators/lesson_plans/wright/wing_warping.html",
+   "grade": "A（史密森尼教育頁）",
+   "primary": true
+  },
+  {
+   "n": 10,
+   "t": "美國國家公園管理局（NPS），The Road to the First Flight",
+   "u": "https://www.nps.gov/articles/roadtofirstflight.htm",
+   "grade": "A（美國國家公園管理局）",
+   "primary": true
+  },
+  {
+   "n": 11,
+   "t": "NASM，Katharine Wright: The Wright Sister",
+   "u": "https://airandspace.si.edu/stories/editorial/katharine-wright-wright-sister",
+   "grade": "A（NASM 官方專題）",
+   "primary": true
+  },
+  {
+   "n": 12,
+   "t": "NASM，Langley Aerodrome A 館藏頁",
+   "u": "https://airandspace.si.edu/collection-objects/langley-aerodrome/nasm_A19180001000",
+   "grade": "A（NASM 館藏頁）",
+   "primary": true
+  },
+  {
+   "n": 13,
+   "t": "NASM 影像說明：Alberto Santos-Dumont 與 14-bis",
+   "u": "https://airandspace.si.edu/multimedia-gallery/image/4492hjpg",
+   "grade": "A（NASM 影像說明）",
+   "primary": true
+  },
+  {
+   "n": 14,
+   "t": "美國國會圖書館（Library of Congress），Wilbur and Orville Wright Papers（萊特兄弟手稿典藏）",
+   "u": "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/",
+   "grade": "A（美國國會圖書館手稿典藏）",
+   "primary": true
+  }
+ ],
+ "facts": {
+  "morning": {
+   "id": "morning",
+   "label": {
+    "zh": "1903 年 12 月 17 日早上，北卡羅來納海邊，風大、冷；飛機用木頭和布做成",
+    "en": "1903-12-17 morning, windy and cold by the North Carolina shore; wood-and-cloth airplane"
+   },
+   "src": [
+    1,
+    2,
+    6
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "twelve": {
+   "id": "twelve",
+   "label": {
+    "zh": "第一次飛 12 秒、約 36 公尺",
+    "en": "The first flight: 12 seconds, about 36 meters"
+   },
+   "src": [
+    1,
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "first": {
+   "id": "first",
+   "label": {
+    "zh": "第一次有人駕駛裝引擎的飛機靠自己的力量飛上天，而且能控制",
+    "en": "First powered, controlled flight"
+   },
+   "src": [
+    1,
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "brothers": {
+   "id": "brothers",
+   "label": {
+    "zh": "威爾伯是哥哥、奧維爾是弟弟，在代頓開腳踏車店",
+    "en": "Wilbur (older) and Orville (younger) ran a bicycle shop in Dayton"
+   },
+   "src": [
+    1,
+    11
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "letter": {
+   "id": "letter",
+   "label": {
+    "zh": "1899 年威爾伯寫信給史密森尼學會，請他們寄飛行的文章；信中那句話",
+    "en": "Wilbur’s 1899 letter to the Smithsonian and the quoted sentence"
+   },
+   "src": [
+    4
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "sister": {
+   "id": "sister",
+   "label": {
+    "zh": "妹妹凱瑟琳是老師，哥哥們忙的時候家裡大多是她在打理",
+    "en": "Katharine, a teacher, ran the home while her brothers worked"
+   },
+   "src": [
+    11
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "forces": {
+   "id": "forces",
+   "label": {
+    "zh": "飛機同時受四種力：升力、重力、推力、阻力",
+    "en": "Four forces: lift, weight, thrust, drag"
+   },
+   "src": [
+    5
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "parts": {
+   "id": "parts",
+   "label": {
+    "zh": "升力來自上下兩層機翼；推力來自兩支螺旋槳",
+    "en": "Lift from two layers of wings; thrust from two propellers"
+   },
+   "src": [
+    1,
+    6
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "balance": {
+   "id": "balance",
+   "label": {
+    "zh": "威爾伯認為最難的是飛起來以後怎麼保持平衡、控制方向",
+    "en": "Wilbur: the hardest part was balance and steering"
+   },
+   "src": [
+    3
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "tube": {
+   "id": "tube",
+   "label": {
+    "zh": "他看鳥飛；手上的內胎紙盒一扭，兩端往相反方向轉",
+    "en": "He watched birds; twisting an inner-tube box turned its ends opposite ways"
+   },
+   "src": [
+    9
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "warp": {
+   "id": "warp",
+   "label": {
+    "zh": "翼端扭曲：兩端往相反方向扭，兩邊升力不同，飛機傾斜轉彎",
+    "en": "Wing warping: opposite twists give different lift, and the airplane leans and turns"
+   },
+   "src": [
+    6,
+    9
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "glider1901": {
+   "id": "glider1901",
+   "label": {
+    "zh": "1901 年新滑翔機的升力只有算出來的約三分之一，常栽進沙裡",
+    "en": "The 1901 glider made about a third of the expected lift and often crashed"
+   },
+   "src": [
+    6,
+    10
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "quit": {
+   "id": "quit",
+   "label": {
+    "zh": "他們很洩氣，甚至想過放棄",
+    "en": "They were discouraged and thought about giving up"
+   },
+   "src": [
+    10
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "tunnel": {
+   "id": "tunnel",
+   "label": {
+    "zh": "自己做風洞，多達約 200 種小機翼模型粗測升力",
+    "en": "A wind tunnel; preliminary tests on as many as about 200 model wing shapes"
+   },
+   "src": [
+    7,
+    8
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "number": {
+   "id": "number",
+   "label": {
+    "zh": "前人用了一百多年的一個數字太大；他們用新數字重新設計",
+    "en": "A long-used number was too big; they redesigned with their own numbers"
+   },
+   "src": [
+    8
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "glider1902": {
+   "id": "glider1902",
+   "label": {
+    "zh": "1902 年的滑翔機飛得好多了，加了會轉動的方向舵",
+    "en": "The 1902 glider flew much better, with a movable rudder"
+   },
+   "src": [
+    1,
+    6,
+    10
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "engine": {
+   "id": "engine",
+   "label": {
+    "zh": "和技師查理・泰勒一起做了輕巧的引擎，也自己設計螺旋槳",
+    "en": "A light engine built with mechanic Charlie Taylor; own propellers"
+   },
+   "src": [
+    1,
+    6
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "dec14": {
+   "id": "dec14",
+   "label": {
+    "zh": "12 月 14 日丟硬幣、威爾伯贏；飛約 3 秒多落地、摔壞一點；奧維爾「很滿意」，證明起飛方法安全",
+    "en": "Dec 14: coin toss, Wilbur won; about 3 seconds; some parts broke; Orville was “much pleased”"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "dec17": {
+   "id": "dec17",
+   "label": {
+    "zh": "12 月 17 日共飛四次，第一次奧維爾 12 秒，最久的是威爾伯 59 秒",
+    "en": "Dec 17: four flights, the first by Orville (12 s), the longest by Wilbur (59 s)"
+   },
+   "src": [
+    1,
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "whofirst": {
+   "id": "whofirst",
+   "label": {
+    "zh": "「誰是第一個」，不同的人、國家有不同說法",
+    "en": "Different people and countries answer “who was first” differently"
+   },
+   "src": [
+    1,
+    2,
+    12,
+    13
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "santos": {
+   "id": "santos",
+   "label": {
+    "zh": "1906 年桑托斯-杜蒙在巴黎公開飛行",
+    "en": "Santos-Dumont’s public flight in Paris, 1906"
+   },
+   "src": [
+    13
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "witness": {
+   "id": "witness",
+   "label": {
+    "zh": "1903 年只有五位當地人在場；兄弟留下照片、筆記和證據",
+    "en": "Only five local people were present in 1903; photos, notes and evidence were kept"
+   },
+   "src": [
+    2,
+    14
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "museum": {
+   "id": "museum",
+   "label": {
+    "zh": "那架飛機現在放在華盛頓的國家航空太空博物館",
+    "en": "The airplane is in the National Air and Space Museum"
+   },
+   "src": [
+    1
+   ],
+   "layers": [
+    "beg"
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.morning",
+   "type": "p",
+   "src": [
+    2
+   ],
+   "facts": [
+    "morning"
+   ],
+   "zh": "1903 年 12 月 17 日早上，美國北卡羅來納州的海邊，風很大、很冷。",
+   "en": "On the morning of December 17, 1903, it was cold and very windy by the sea in North Carolina, USA."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.lay",
+   "type": "p",
+   "src": [
+    1,
+    6
+   ],
+   "facts": [
+    "morning"
+   ],
+   "zh": "奧維爾趴在一架用木頭和布做成的<w k=\"airplane\">飛機</w>上。飛機往前衝，然後——",
+   "en": "Orville lay on an <w k=\"airplane\">airplane</w> made of wood and cloth. It moved forward, and then—"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.q1",
+   "type": "quiz",
+   "kind": "predict",
+   "after": "wright.lay",
+   "src": [
+    1,
+    2
+   ],
+   "facts": [
+    "twelve"
+   ],
+   "stem": {
+    "zh": "你猜，這架飛機在空中飛了大約多遠？",
+    "en": "How far do you guess the airplane flew in the air?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "大約 3 公尺",
+     "en": "About 3 meters",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "大約 36 公尺",
+     "en": "About 36 meters",
+     "actual": true
+    },
+    {
+     "k": "C",
+     "zh": "大約 360 公尺",
+     "en": "About 360 meters",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "wright.twelve",
+    "wright.first"
+   ],
+   "hint": {
+    "zh": "想一想：這是第一次，你覺得會飛很遠，還是很短？",
+    "en": "Think: this was the very first time. Do you think it flew far, or just a short way?"
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看，奧維爾自己是怎麼寫的。",
+    "en": "Let’s see what Orville wrote himself."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.twelve",
+   "type": "p",
+   "src": [
+    1,
+    2
+   ],
+   "facts": [
+    "twelve"
+   ],
+   "zh": "它飛起來了！在空中飛了 12 <w k=\"seconds\">秒</w>，大約飛了 36 公尺。",
+   "en": "It flew! It stayed in the air for 12 <w k=\"seconds\">seconds</w> and went about 36 meters."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.first",
+   "type": "p",
+   "src": [
+    1,
+    2
+   ],
+   "facts": [
+    "first"
+   ],
+   "zh": "這是第一次有人駕駛裝了<w k=\"engine\">引擎</w>的飛機，靠飛機自己的力量飛上天，而且能控制它。",
+   "en": "It was the first time a person flew an airplane with an <w k=\"engine\">engine</w> that lifted itself into the air by its own power, and could be controlled."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.brothers",
+   "type": "p",
+   "src": [
+    1,
+    11
+   ],
+   "facts": [
+    "brothers"
+   ],
+   "zh": "哥哥威爾伯和弟弟奧維爾是一對<w k=\"brothers\">兄弟</w>，在俄亥俄州代頓市開了一間<w k=\"bicycle\">腳踏車</w>店。",
+   "en": "Wilbur, the older brother, and Orville, the younger one, were <w k=\"brothers\">brothers</w>. They ran a <w k=\"bicycle\">bicycle</w> shop in Dayton, Ohio."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.q2",
+   "type": "quiz",
+   "kind": "think",
+   "after": "wright.brothers",
+   "src": [
+    4
+   ],
+   "facts": [
+    "letter"
+   ],
+   "stem": {
+    "zh": "他們很想學會飛，可是飛行是很難的事。如果是你，你會先做什麼？",
+    "en": "They really wanted to learn to fly, but flying is very hard. If you were them, what would you do first?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "先找書和文章來讀，看看別人已經知道什麼",
+     "en": "Read books and papers to see what others already know",
+     "note": {
+      "zh": "這是個好辦法。先知道別人做到哪裡，就不用從頭開始。",
+      "en": "That is a good way. If you know how far others got, you do not have to start from zero."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "先自己動手做做看",
+     "en": "Start building and trying it myself",
+     "note": {
+      "zh": "這也是個好辦法。動手試，會發現書上沒有寫的事。",
+      "en": "That is a good way too. Trying things shows you what books do not say."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "先去問懂的人",
+     "en": "Ask someone who knows",
+     "note": {
+      "zh": "這也是個好辦法。問人，常常能少走一些路。",
+      "en": "That is a good way too. Asking people can save you some steps."
+     }
+    }
+   ],
+   "result": {
+    "zh": "威爾伯先寫信給華盛頓的史密森尼學會，請他們寄來和飛行有關的文章。他在信裡寫道（中文是本刊翻譯）：「我希望先學會所有已經知道的知識，然後，如果可以的話，再貢獻我的一點點力量，幫助將來終究會成功的人。」簡單說：先把別人知道的學會，再加上自己的一點點。",
+    "en": "Wilbur first wrote to the Smithsonian Institution in Washington and asked for papers about flying. He wrote: “I wish to avail myself of all that is already known and then if possible add my mite to help on the future workers who will attain final success.” In simple words: first learn what others know, then add a little of your own."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.sister",
+   "type": "note",
+   "src": [
+    11
+   ],
+   "facts": [
+    "sister"
+   ],
+   "zh": "他們的<w k=\"sister\">妹妹</w>凱瑟琳是老師。哥哥們開店、做飛行實驗的那些年，家裡大多是她在打理。",
+   "en": "Their younger <w k=\"sister\">sister</w>, Katharine, was a teacher. In the years when her brothers ran the shop and did flying experiments, she took care of the home."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.forces",
+   "type": "note",
+   "src": [
+    5
+   ],
+   "facts": [
+    "forces"
+   ],
+   "zh": "飛機在空中，同時受到四種力：<w k=\"lift\">升力</w>往上推，<w k=\"weight\">重力</w>往下拉，<w k=\"thrust\">推力</w>往前推，<w k=\"drag\">阻力</w>往後拉。",
+   "en": "An airplane in the air feels four forces at once. <w k=\"lift\">Lift</w> pushes up. <w k=\"weight\">Weight</w> pulls down. <w k=\"thrust\">Thrust</w> pushes forward. <w k=\"drag\">Drag</w> pulls back."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.parts",
+   "type": "note",
+   "src": [
+    1,
+    6
+   ],
+   "facts": [
+    "parts"
+   ],
+   "zh": "萊特兄弟的飛機，升力來自上下兩層<w k=\"wing\">機翼</w>，推力來自機翼後面的兩支<w k=\"propeller\">螺旋槳</w>。",
+   "en": "On the Wright brothers’ airplane, lift came from two layers of <w k=\"wing\">wings</w>. Thrust came from two <w k=\"propeller\">propellers</w> behind the wings."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.fig-forces",
+   "type": "fig",
+   "figId": "illus",
+   "title": {
+    "zh": "飛機身上的四種力",
+    "en": "Four forces on an airplane"
+   },
+   "src": [
+    5,
+    6
+   ],
+   "data": {
+    "slot": "forces",
+    "aspect": "4/3",
+    "scene": "A single clear picture first: a simplified wooden two-layer-wing airplane in a pale sky, seen from a three-quarter view, with a propeller at the nose and wheels. It is a generic, simplified airplane, not the 1903 Wright Flyer. Around it, four plain colored arrows: up, down, left and right, with no labels and no numbers in the artwork. No people, no faces, no brand marks.",
+    "alt": {
+     "zh": "一架簡化的雙層翼飛機在空中，四周有上、下、左、右四個彩色箭頭。示意圖，不是飛行者號本身。",
+     "en": "A simplified two-layer-wing airplane in the air, with four colored arrows: up, down, left and right. A diagram, not the Flyer itself."
+    },
+    "caption": {
+     "zh": "示意圖：一架簡化的飛機，不是飛行者號本身。四個箭頭只表示方向，不代表力的大小。",
+     "en": "A diagram: a simplified airplane, not the Flyer itself. The four arrows only show direction, not how big each force is."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：一架雙層翼飛機，四個箭頭分別是升力往上、重力往下、推力往前、阻力往後\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"354\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"232\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">飛機身上的四種力</text><g transform=\"translate(135 160) scale(1.15)\" stroke=\"#4a2f1a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-34 24 L-10 21 L-6 28 L-30 31 Z\" fill=\"#fff8e6\"/><path d=\"M14 6 L132 -2 L152 6 L34 14 Z\" fill=\"#fff8e6\"/><path d=\"M14 44 L132 36 L152 44 L34 52 Z\" fill=\"#fff8e6\"/><path d=\"M44 12 V49\" fill=\"none\"/><path d=\"M92 8 V45\" fill=\"none\"/><path d=\"M140 4 V41\" fill=\"none\"/><path d=\"M-8 26 L40 30 M152 22 L176 22\" fill=\"none\"/><path d=\"M172 4 H182 V44 H172 Z\" fill=\"#fff8e6\"/><ellipse cx=\"64\" cy=\"40\" rx=\"20\" ry=\"6.5\" fill=\"#c99a5b\"/><ellipse cx=\"156\" cy=\"25\" rx=\"4\" ry=\"21\" fill=\"#326891\" fill-opacity=\".55\"/></g><line x1=\"240\" y1=\"150\" x2=\"240.0\" y2=\"90.0\" stroke=\"#326891\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M240 82 L247.2 95.2 L232.8 95.2 Z\" fill=\"#326891\"/><line x1=\"240\" y1=\"232\" x2=\"240.0\" y2=\"284.0\" stroke=\"#e5533d\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M240 292 L232.8 278.8 L247.2 278.8 Z\" fill=\"#e5533d\"/><line x1=\"112\" y1=\"205\" x2=\"50.0\" y2=\"205.0\" stroke=\"#3aa876\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M42 205 L55.2 197.8 L55.2 212.2 Z\" fill=\"#3aa876\"/><line x1=\"352\" y1=\"205\" x2=\"420.0\" y2=\"205.0\" stroke=\"#f08a3c\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M428 205 L414.8 212.2 L414.8 197.8 Z\" fill=\"#f08a3c\"/><rect x=\"262\" y=\"82\" width=\"112\" height=\"36\" rx=\"18\" fill=\"#dcecf7\" stroke=\"#326891\" stroke-width=\"2.5\"/><text x=\"318.0\" y=\"107.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">升力</text><rect x=\"262\" y=\"262\" width=\"112\" height=\"36\" rx=\"18\" fill=\"#fde0dc\" stroke=\"#e5533d\" stroke-width=\"2.5\"/><text x=\"318.0\" y=\"287.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">重力</text><rect x=\"26\" y=\"156\" width=\"100\" height=\"36\" rx=\"18\" fill=\"#d9f2e4\" stroke=\"#3aa876\" stroke-width=\"2.5\"/><text x=\"76.0\" y=\"181.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">推力</text><rect x=\"354\" y=\"156\" width=\"100\" height=\"36\" rx=\"18\" fill=\"#fde8cf\" stroke=\"#f08a3c\" stroke-width=\"2.5\"/><text x=\"404.0\" y=\"181.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">阻力</text><text x=\"240\" y=\"338\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">箭頭只表示方向，不代表力的大小</text></svg>",
+    "src": "/mag/wright/images/forces.webp"
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.hard",
+   "type": "p",
+   "src": [
+    3
+   ],
+   "facts": [
+    "balance"
+   ],
+   "zh": "那時候，威爾伯認為，最難的問題是飛起來以後，怎麼保持<w k=\"balance\">平衡</w>、控制方向。",
+   "en": "Back then, Wilbur thought the hardest problem was how to keep <w k=\"balance\">balance</w> and steer after you were in the air."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.tube",
+   "type": "p",
+   "src": [
+    9
+   ],
+   "facts": [
+    "tube"
+   ],
+   "zh": "他仔細看鳥飛。有一天在店裡，他手上拿著一個裝腳踏車內胎的長紙盒，輕輕一扭，紙盒兩端就往相反的方向轉。他想到一個點子——",
+   "en": "He watched birds closely. One day at the shop, he was holding a long box for a bicycle inner tube. When he twisted it, the two ends turned opposite ways. He had an idea—"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.q3",
+   "type": "quiz",
+   "kind": "predict",
+   "after": "wright.tube",
+   "src": [
+    9
+   ],
+   "facts": [
+    "tube"
+   ],
+   "stem": {
+    "zh": "你猜，威爾伯想到了什麼點子？",
+    "en": "What do you guess Wilbur’s idea was?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "機翼也可以這樣扭",
+     "en": "Wings could twist like this, too",
+     "actual": true
+    },
+    {
+     "k": "B",
+     "zh": "腳踏車可以做得更輕",
+     "en": "Bicycles could be made lighter",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "紙盒可以當成小飛機",
+     "en": "The box could be a little airplane",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "wright.warp",
+    "wright.fig-axes"
+   ],
+   "hint": {
+    "zh": "想一想：他剛剛一直在看鳥怎麼飛，也在想飛機怎麼才不會翻倒。",
+    "en": "Think: he had been watching how birds fly, and thinking about how to keep an airplane from tipping over."
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看，他怎麼用這個點子。",
+    "en": "Let’s see how he used the idea."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.warp",
+   "type": "p",
+   "src": [
+    6,
+    9
+   ],
+   "facts": [
+    "warp"
+   ],
+   "zh": "這個方法叫做「翼端<w k=\"warp\">扭曲</w>」。機翼兩端往相反方向扭，兩邊的升力不一樣，飛機就會傾斜轉彎，像鳥一樣。",
+   "en": "This idea is called wing <w k=\"warp\">warping</w>. The two ends of the wing twist opposite ways, so the two sides get different lift. The airplane leans and turns, like a bird."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.fig-axes",
+   "type": "fig",
+   "figId": "illus",
+   "title": {
+    "zh": "扭一扭，飛機就會轉彎",
+    "en": "Twist it, and the airplane turns"
+   },
+   "src": [
+    6,
+    9
+   ],
+   "data": {
+    "slot": "axes",
+    "aspect": "4/3",
+    "scene": "A simple two-part picture side by side. Left: two hands (no faces) holding a long cardboard box and flattening it, with curved arrows showing the two ends twisting opposite ways. Right: an early two-layer-wing airplane seen from the front on a short wooden rail on a sandy shore at sunrise; the two wing tips are one up and one down, with curved arrows. No faces, no brand marks, no numbers or letters in the artwork.",
+    "alt": {
+     "zh": "左邊一雙手把長紙盒扁一扁，兩端往相反方向扭；右邊一架雙層翼飛機的正面，機翼兩端一上一下。示意圖。",
+     "en": "On the left, two hands flatten a long box, twisting the ends opposite ways. On the right, a two-layer-wing airplane from the front, with one wing tip up and the other down. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：左邊把長紙盒扁一扁，右邊機翼兩端一上一下。畫的是想法，不是當時的照片。",
+     "en": "A diagram: on the left the long box is flattened; on the right the wing tips are one up and one down. It shows the idea, not a photo from that time."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：長紙盒兩端往相反方向扭，機翼兩端也往相反方向扭，兩邊的升力不一樣，飛機就傾斜轉彎\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"354\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"262\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">扭一扭，飛機就會轉彎</text><rect x=\"20\" y=\"66\" width=\"120\" height=\"36\" rx=\"18\" fill=\"#fdf0b8\" stroke=\"#e0b84a\" stroke-width=\"2.5\"/><text x=\"80.0\" y=\"91.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">長紙盒</text><rect x=\"250\" y=\"66\" width=\"120\" height=\"36\" rx=\"18\" fill=\"#dcecf7\" stroke=\"#326891\" stroke-width=\"2.5\"/><text x=\"310.0\" y=\"91.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">機翼</text><line x1=\"34.0\" y1=\"104.0\" x2=\"154.0\" y2=\"104.0\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><line x1=\"34.0\" y1=\"148.0\" x2=\"154.0\" y2=\"148.0\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><g transform=\"translate(34 126) rotate(0)\"><rect x=\"-6\" y=\"-22\" width=\"12\" height=\"44\" rx=\"3\" fill=\"#f6dfb4\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><g transform=\"translate(154 126) rotate(0)\"><rect x=\"-6\" y=\"-22\" width=\"12\" height=\"44\" rx=\"3\" fill=\"#f6dfb4\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><line x1=\"25.8\" y1=\"179.6\" x2=\"162.2\" y2=\"179.6\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><line x1=\"42.2\" y1=\"220.4\" x2=\"145.8\" y2=\"220.4\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><g transform=\"translate(34 200) rotate(-22)\"><rect x=\"-6\" y=\"-22\" width=\"12\" height=\"44\" rx=\"3\" fill=\"#f6dfb4\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><g transform=\"translate(154 200) rotate(22)\"><rect x=\"-6\" y=\"-22\" width=\"12\" height=\"44\" rx=\"3\" fill=\"#f6dfb4\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><rect x=\"296\" y=\"119\" width=\"112\" height=\"14\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><g transform=\"translate(296 126) rotate(0)\"><rect x=\"-34\" y=\"-7\" width=\"34\" height=\"14\" rx=\"6\" fill=\"#c99a5b\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><g transform=\"translate(408 126) rotate(0)\"><rect x=\"0\" y=\"-7\" width=\"34\" height=\"14\" rx=\"6\" fill=\"#c99a5b\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><circle cx=\"352\" cy=\"126\" r=\"9\" fill=\"#326891\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><rect x=\"296\" y=\"193\" width=\"112\" height=\"14\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><g transform=\"translate(296 200) rotate(24)\"><rect x=\"-34\" y=\"-7\" width=\"34\" height=\"14\" rx=\"6\" fill=\"#c99a5b\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><g transform=\"translate(408 200) rotate(24)\"><rect x=\"0\" y=\"-7\" width=\"34\" height=\"14\" rx=\"6\" fill=\"#c99a5b\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/></g><circle cx=\"352\" cy=\"200\" r=\"9\" fill=\"#326891\" stroke=\"#4a2f1a\" stroke-width=\"2.6\"/><line x1=\"190\" y1=\"160\" x2=\"190.0\" y2=\"170.0\" stroke=\"#4a2f1a\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M190 178 L182.8 164.8 L197.2 164.8 Z\" fill=\"#4a2f1a\"/><line x1=\"440\" y1=\"160\" x2=\"440.0\" y2=\"170.0\" stroke=\"#4a2f1a\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M440 178 L432.8 164.8 L447.2 164.8 Z\" fill=\"#4a2f1a\"/><rect x=\"40\" y=\"252\" width=\"400\" height=\"40\" rx=\"20\" fill=\"#d9f2e4\" stroke=\"#3aa876\" stroke-width=\"2.5\"/><text x=\"240.0\" y=\"279.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">兩邊的升力不一樣，飛機就傾斜轉彎</text><text x=\"240\" y=\"324\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">上面是平的，下面是扭過的</text></svg>",
+    "src": "/mag/wright/images/axes.webp"
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.glider",
+   "type": "p",
+   "src": [
+    6,
+    10
+   ],
+   "facts": [
+    "glider1901"
+   ],
+   "zh": "1901 年夏天，他們帶著新的<w k=\"glider\">滑翔機</w>回到沙丘。可是它的升力只有他們算出來的大約三分之一，還常常一頭栽進沙裡。",
+   "en": "In the summer of 1901, they took a new <w k=\"glider\">glider</w> back to the sand hills. But it made only about one third of the lift they had worked out, and it often crashed into the sand."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.quit",
+   "type": "p",
+   "src": [
+    10
+   ],
+   "facts": [
+    "quit"
+   ],
+   "zh": "他們非常洩氣，甚至想過要放棄。",
+   "en": "They felt very discouraged and even thought about giving up."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.q4",
+   "type": "quiz",
+   "kind": "choice",
+   "after": "wright.quit",
+   "src": [
+    7,
+    8
+   ],
+   "facts": [
+    "tunnel"
+   ],
+   "stem": {
+    "zh": "他們開始懷疑：前人留下來的數字，真的對嗎？你覺得，要查清楚，哪個辦法最好？",
+    "en": "They began to wonder: are the numbers from earlier inventors really right? Which way do you think is best to find out?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "自己做實驗，把數字量一量",
+     "en": "Do their own experiments and measure the numbers",
+     "correct": true
+    },
+    {
+     "k": "B",
+     "zh": "不管數字了，繼續照原來的做",
+     "en": "Ignore the numbers and keep doing it the same way",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：如果不查清楚，下一次還是會遇到同樣的問題。",
+      "en": "Think again: if they do not find out, the same problem will come back next time."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "閉上眼睛，隨便猜一個新數字",
+     "en": "Close their eyes and guess a new number",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     },
+     "hint": {
+      "zh": "再想一想：用猜的，能知道數字準不準嗎？",
+      "en": "Think again: can guessing tell you whether a number is accurate?"
+     }
+    }
+   ],
+   "why": {
+    "zh": "自己量出來的數字，才靠得住。萊特兄弟就是這樣做的：他們動手做了一座風洞，自己量。",
+    "en": "Numbers you measure yourself are the ones you can trust. That is what the Wright brothers did: they built a wind tunnel and measured it themselves."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.tunnel",
+   "type": "p",
+   "src": [
+    7,
+    8
+   ],
+   "facts": [
+    "tunnel"
+   ],
+   "zh": "他們用木箱和風扇做了一座<w k=\"tunnel\">風洞</w>，把多達約 200 種小小的機翼模型放進去吹風，<w k=\"measure\">測量</w>每一種的升力有多大。",
+   "en": "They built a <w k=\"tunnel\">wind tunnel</w> with a wooden box and a fan. They tested as many as about 200 tiny model wings in the wind and <w k=\"measure\">measured</w> the lift of each one."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.number",
+   "type": "p",
+   "src": [
+    8
+   ],
+   "facts": [
+    "number"
+   ],
+   "zh": "結果發現，大家用了一百多年的一個數字太大了。他們用自己量出來的新數字，重新設計滑翔機。",
+   "en": "They found that a number people had used for more than a hundred years was too big. With their own new numbers, they designed a new glider."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.fig-loop",
+   "type": "fig",
+   "figId": "illus",
+   "title": {
+    "zh": "自己量，再改設計",
+    "en": "Measure it yourself, then redesign"
+   },
+   "src": [
+    7,
+    8
+   ],
+   "data": {
+    "slot": "loop",
+    "aspect": "4/3",
+    "scene": "A workshop table in warm window light: a small wooden box used as a wind tunnel, with a round fan at one end and a row of tiny model wings on stands inside the box; an open notebook with simple wing sketches and a pencil beside it. In the background, a window and a plant; a bicycle wheel hangs on the wall. No people, no faces, no brand marks.",
+    "alt": {
+     "zh": "木桌上有一個小木箱風洞，裡面有風扇和一排小機翼模型；旁邊有一本打開的筆記本和一支鉛筆。示意圖。",
+     "en": "On a wooden table, a small wooden wind tunnel with a fan and a row of tiny model wings inside; an open notebook and a pencil beside it. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：小木箱風洞、一排小機翼模型，還有一本筆記本。畫的是做法的樣子，不是當時的照片。",
+     "en": "A diagram: a small wooden wind tunnel, a row of tiny model wings, and a notebook. It shows how the work looked, not a photo from that time."
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：四步繞成一圈：先懷疑數字，再做風洞，接著量升力，最後重新設計，然後再走一圈\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"354\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"214\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">自己量，再改設計</text><rect x=\"40\" y=\"76\" width=\"190\" height=\"44\" rx=\"22\" fill=\"#fdf0b8\" stroke=\"#e0b84a\" stroke-width=\"2.5\"/><text x=\"135.0\" y=\"105.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">1 懷疑數字</text><rect x=\"250\" y=\"76\" width=\"190\" height=\"44\" rx=\"22\" fill=\"#dcecf7\" stroke=\"#326891\" stroke-width=\"2.5\"/><text x=\"345.0\" y=\"105.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">2 做風洞</text><rect x=\"250\" y=\"262\" width=\"190\" height=\"44\" rx=\"22\" fill=\"#d9f2e4\" stroke=\"#3aa876\" stroke-width=\"2.5\"/><text x=\"345.0\" y=\"291.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">3 量升力</text><rect x=\"40\" y=\"262\" width=\"190\" height=\"44\" rx=\"22\" fill=\"#fde8cf\" stroke=\"#f08a3c\" stroke-width=\"2.5\"/><text x=\"135.0\" y=\"291.92\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">4 重新設計</text><line x1=\"232\" y1=\"98\" x2=\"240.0\" y2=\"98.0\" stroke=\"#4a2f1a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M248 98 L234.8 105.2 L234.8 90.8 Z\" fill=\"#4a2f1a\"/><line x1=\"345\" y1=\"126\" x2=\"345.0\" y2=\"250.0\" stroke=\"#4a2f1a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M345 258 L337.8 244.8 L352.2 244.8 Z\" fill=\"#4a2f1a\"/><line x1=\"248\" y1=\"284\" x2=\"240.0\" y2=\"284.0\" stroke=\"#4a2f1a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M232 284 L245.2 276.8 L245.2 291.2 Z\" fill=\"#4a2f1a\"/><line x1=\"135\" y1=\"258\" x2=\"135.0\" y2=\"134.0\" stroke=\"#4a2f1a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M135 126 L142.2 139.2 L127.8 139.2 Z\" fill=\"#4a2f1a\"/><circle cx=\"240\" cy=\"205\" r=\"46\" fill=\"#fff\" stroke=\"#f2c88f\" stroke-width=\"3\"/><text x=\"240\" y=\"203\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">再走</text><text x=\"240\" y=\"229\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">一圈</text></svg>",
+    "src": "/mag/wright/images/loop.webp"
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.y1902",
+   "type": "note",
+   "src": [
+    1,
+    6,
+    10
+   ],
+   "facts": [
+    "glider1902",
+    "engine"
+   ],
+   "zh": "1902 年的新滑翔機飛得好多了，還加上會轉動的<w k=\"rudder\">方向舵</w>。後來，他們和店裡的技師查理・泰勒一起做了輕巧的引擎。",
+   "en": "The new glider of 1902 flew much better, and they added a <w k=\"rudder\">rudder</w> that could turn. Later, they built a light engine with Charlie Taylor, a mechanic at their shop."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.dec14",
+   "type": "p",
+   "src": [
+    2
+   ],
+   "facts": [
+    "dec14"
+   ],
+   "zh": "12 月 14 日，兄弟倆丟硬幣決定誰先飛，威爾伯贏了。可是飛機只飛了 3 秒多就落地，還摔壞了一點。",
+   "en": "On December 14, the brothers tossed a coin to see who would fly first. Wilbur won. But the airplane came down after about 3 seconds, and a few parts broke."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.q5",
+   "type": "quiz",
+   "kind": "think",
+   "after": "wright.dec14",
+   "src": [
+    2
+   ],
+   "facts": [
+    "dec14"
+   ],
+   "stem": {
+    "zh": "第一次試飛，只飛了 3 秒多，飛機還摔壞了一點。如果是你，你會怎麼辦？",
+    "en": "The first test flew only about 3 seconds, and the airplane broke a little. If you were them, what would you do?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "先把壞掉的地方修好，再試一次",
+     "en": "Fix the broken parts, then try again",
+     "note": {
+      "zh": "這是個好辦法。修好，就能再試一次。",
+      "en": "That is a good way. Once it is fixed, you can try again."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "先休息一下，想想哪裡可以改",
+     "en": "Rest first, and think about what to change",
+     "note": {
+      "zh": "這也是個好辦法。休息過後，常常會想得更清楚。",
+      "en": "That is a good way too. After a rest, you often think more clearly."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "先問問身邊的人有什麼想法",
+     "en": "Ask the people around me what they think",
+     "note": {
+      "zh": "這也是個好辦法。多一個人，就多一個想法。",
+      "en": "That is a good way too. One more person gives one more idea."
+     }
+    }
+   ],
+   "result": {
+    "zh": "奧維爾後來寫道，整體來說他們「很滿意」，因為這次證明了起飛的方法是安全的。他們把飛機修好，再試一次。",
+    "en": "Orville later wrote that, on the whole, they were “much pleased,” because the test showed that their way of taking off was safe. They fixed the airplane and tried again."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.dec17",
+   "type": "p",
+   "src": [
+    1,
+    2
+   ],
+   "facts": [
+    "dec17"
+   ],
+   "zh": "12 月 17 日輪到奧維爾，就是開頭的那 12 秒。那天他們共飛四次，最久的一次由威爾伯駕駛，飛了 59 秒。",
+   "en": "On December 17 it was Orville’s turn. That was the 12 seconds at the start of our story. They flew four times that day. The longest flight, with Wilbur as pilot, lasted 59 seconds."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.who",
+   "type": "p",
+   "src": [
+    13
+   ],
+   "facts": [
+    "santos"
+   ],
+   "zh": "有人問：真的是萊特兄弟最先飛上天嗎？1906 年，巴西人桑托斯-杜蒙在法國巴黎公開飛行，很多人親眼看見。",
+   "en": "Some people ask: were the Wright brothers really the first to fly? In 1906, Alberto Santos-Dumont from Brazil made a public flight in Paris, France, and many people saw it."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.views",
+   "type": "frame",
+   "src": [
+    1,
+    2,
+    12,
+    13
+   ],
+   "zh": "不同的人、不同的國家，有不同的說法。我們把查得到的事實放在這裡。",
+   "en": "Different people and countries give different answers. Here we put the facts we could check.",
+   "facts": [
+    "whofirst"
+   ]
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.evidence",
+   "type": "p",
+   "src": [
+    2,
+    14
+   ],
+   "facts": [
+    "witness"
+   ],
+   "zh": "萊特兄弟 1903 年飛的時候，旁邊只有五位當地人，但他們留下了照片、筆記和<w k=\"evidence\">證據</w>。",
+   "en": "When the Wright brothers flew in 1903, only five local people were there. But the brothers kept a photo, notes, and other <w k=\"evidence\">evidence</w>."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.museum",
+   "type": "note",
+   "src": [
+    1
+   ],
+   "facts": [
+    "museum"
+   ],
+   "zh": "今天，那架真正的飛機就放在美國華盛頓的國家航空太空博物館。",
+   "en": "Today the real airplane is in the National Air and Space Museum in Washington, D.C."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "wright.close",
+   "type": "frame",
+   "src": [],
+   "zh": "你覺得，要說「誰是第一個」，該看什麼？可以和家人聊一聊。",
+   "en": "What do you think we should look at to say who was first? You can talk about it with your family."
+  }
+ ],
+ "changelog": [
+  {
+   "rev": 1,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "改版小樣品（第 1 篇）：以 main（458e3f0）的入門版為底，改成短段落＋5 題互動＋繪本水粉插圖插槽；事實與出處全部沿用 main，沒有新增事實。進階版與兩段引文（1901 年芝加哥演講）、一句「我們猜」先不放進這個版本。"
+  },
+  {
+   "rev": 2,
+   "date": "2026-12-06",
+   "kind": "other",
+   "nodes": [],
+   "note": "四張繪本圖入頁（依實際比例自適應）；圖說對齊畫面並標示意圖；usedPrompt 記入 image-prompts.json。這一輪只上入門版。"
+  }
+ ]
+}

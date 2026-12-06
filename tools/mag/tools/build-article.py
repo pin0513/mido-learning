@@ -140,8 +140,9 @@ def main():
             else:
                 shutil.copyfile(cpath, out / 'content.json')
             def rel_image(src):
-                if isinstance(src, str) and src.startswith('images/'): return src
-                m = re.fullmatch(r'/mag/[a-z0-9-]+/(images/.+)', src or '')
+                if not isinstance(src, str): return None
+                if src.startswith('images/'): return src
+                m = re.fullmatch(r'/mag/[a-z0-9-]+/(images/.+)', src)
                 return m.group(1) if m else None
             used = []
             def walk(o):
