@@ -5,6 +5,33 @@
   const IDS = {visitor:{name:'Visitor',zh:'訪客',ch:'V'}, ian:{name:'Ian',zh:'Ian',ch:'I'}, justin:{name:'Justin',zh:'Justin',ch:'J'}};
   window.MAG = {state};
 
+  /* 參數檢查與記住讀法：有效網址參數 > localStorage > 預設；localStorage 不可用時略過 */
+  const slug = document.body.dataset.slug || '';
+  const prefKey = (k) => 'mag:' + slug + ':' + k;
+  function readStore(k){ try { return localStorage.getItem(prefKey(k)); } catch(e){ return null; } }
+  function writeStore(k, v){
+    try { if(v == null || v === '') localStorage.removeItem(prefKey(k)); else localStorage.setItem(prefKey(k), String(v)); }
+    catch(e){}
+  }
+  const parseLevel = (v) => v === 'beg' || v === 'adv' ? v : null;
+  const parseRound = (v) => { const n = +v; return n === 1 || n === 2 || n === 3 ? n : null; };
+  const parseAs = (v) => v && Object.prototype.hasOwnProperty.call(IDS, v) ? v : null;
+  let prefsReady = false;
+  function syncPrefs(){
+    if(!prefsReady) return;
+    writeStore('level', state.level);
+    writeStore('round', state.round);
+    writeStore('as', state.id);
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('level', state.level);
+      url.searchParams.set('round', String(state.round));
+      if(state.id) url.searchParams.set('as', state.id); else url.searchParams.delete('as');
+      const next = url.pathname + url.search + url.hash;
+      if(next !== location.pathname + location.search + location.hash) history.replaceState(null, '', next);
+    } catch(e){}
+  }
+
   const ZE = (zh,en,tag='p',cls='') => `<${tag} class="zh${cls}" lang="zh-Hant">${zh}</${tag}><${tag} class="en${cls}" lang="en">${en}</${tag}>`;
   function block(b){
     if(b.t==='p') return `<div class="pair">${ZE(b.zh,b.en)}</div>`;
@@ -28,12 +55,14 @@
     box.innerHTML = C.level[state.level].keys.map(k => `<button type="button" class="wchip" data-k="${k}" aria-pressed="${state.picked.has(k)}"><span class="wc-en" lang="en">${LEX[k].en}</span><span class="wc-zh" lang="zh-Hant">${LEX[k].zh.split('（')[0]}</span></button>`).join('');
   }
   function setRound(n, scroll){
+    n = parseRound(n) || 1;
     for(let i=1;i<n;i++) state.doneRounds.add(i);
     state.round = n; document.body.dataset.round = n;
     $$('[data-round-btn]').forEach(b => { const r = +b.dataset.roundBtn; b.setAttribute('aria-pressed', r===n); b.classList.toggle('done', state.doneRounds.has(r) && r!==n); });
     const nx = $('#mag-next'); if(nx){ nx.querySelector('span').textContent = C.next[n].zh; }
     updateRT();
     closePop();
+    syncPrefs();
     if(scroll){ const b = $('#mag-body'), c = $('[data-ctrl]'); const off = c && getComputedStyle(c).position === 'sticky' && getComputedStyle(c).top === '0px' ? c.offsetHeight : 0; const t = b.getBoundingClientRect().top + scrollY - off - 32; window.scrollTo({top: Math.max(0, t), behavior:'instant'}); }
   }
   /* ===== 閱讀時間 + PDF 連結 + 轉述來源說明（改版 1；新文章整段照抄，放在 setLevel 之前） ===== */
@@ -76,9 +105,11 @@
   addEventListener('afterprint', () => $$('details').forEach(d => { d.open = d.dataset.wasOpen === 'true'; }));
 
   function setLevel(l){
+    l = parseLevel(l) || 'beg';
     state.level = l; document.body.dataset.level = l;
     $$('[data-level-btn]').forEach(b => b.setAttribute('aria-pressed', b.dataset.levelBtn===l));
     renderBody(); updateRT();
+    syncPrefs();
   }
   /* 點字查義 */
   let curW = null;
@@ -110,10 +141,12 @@
   function closePop(){ const pop = $('#pop'); if(!pop) return; pop.hidden = true; $$('w.on').forEach(x => x.classList.remove('on')); document.body.classList.remove('pop-open'); curW = null; }
   /* 身分 */
   function setId(key){
+    key = parseAs(key);
     state.id = key; const i = IDS[key];
     $$('[data-id-name]').forEach(e => e.textContent = i ? i.name : '選擇身分');
     $$('[data-id-avatar]').forEach(e => { e.textContent = i ? i.ch : '?'; e.dataset.who = key || ''; });
     $$('[data-id-choose]').forEach(b => b.setAttribute('aria-pressed', b.dataset.idChoose === key));
+    syncPrefs();
   }
   function openSheet(){ closePop(); $('#idsheet').hidden = false; document.body.classList.add('sheet-open'); const f = $('[data-id-choose]'); f && f.focus({preventScroll:true}); }
   function closeSheet(){ $('#idsheet').hidden = true; document.body.classList.remove('sheet-open'); }
@@ -152,6 +185,11 @@
   }, {passive:true});
 
   const q = new URLSearchParams(location.search);
+  const pick = (param, parse, fallback) => {
+    if(q.has(param)){ const p = parse(q.get(param)); return p != null ? p : fallback; }
+    const s = parse(readStore(param));
+    return s != null ? s : fallback;
+  };
   measure(); renderSecondary();
-  setLevel(q.get('level') || 'beg'); setRound(+(q.get('round')||1), false); setId(q.get('as')); updateFb();
+  setLevel(pick('level', parseLevel, 'beg')); setRound(pick('round', parseRound, 1), false); setId(pick('as', parseAs, null)); prefsReady = true; syncPrefs(); updateFb();
 })();
