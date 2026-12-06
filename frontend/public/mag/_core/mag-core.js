@@ -152,7 +152,7 @@
   }
   function chrome() {
     const m = C.meta;
-    document.title = m.title.zh + '｜100x學習天地・第 ' + m.no + ' 篇（預覽）';
+    document.title = m.title.zh + '｜100x學習天地・第 ' + m.no + ' 篇';
     $('[data-no]').textContent = '第 ' + m.no + ' 篇';
     $('#mag-title').innerHTML = `${ZH(m.title.zh)}${EN(m.title.en)}`;
     $('#mag-deck').innerHTML = `${ZH(m.deck.zh)}${EN(m.deck.en)}`;
