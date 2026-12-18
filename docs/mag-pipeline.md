@@ -1,12 +1,12 @@
 # 100x學習天地文章管線
 
-刊物頁在 `frontend/public/mag`。萊特兄弟、巴菲特、寶可夢、忍者用同一份共用引擎。Apple、Musk 仍用各自的 `mag.js`。萊特的舊版（含進階與 PDF）留在 `/mag/wright/classic`。
+刊物頁在 `frontend/public/mag`。萊特兄弟、金錢、巴菲特、寶可夢、忍者用同一份共用引擎。Apple、Musk 仍用各自的 `mag.js`。萊特的舊版（含進階與 PDF）留在 `/mag/wright/classic`。
 
 ## 資料夾
 
 | 路徑 | 用途 |
 |---|---|
-| `frontend/public/mag/index.html` | 目錄。篇號順序見下表。第 4 篇（金錢）還沒做，目錄不放空卡。 |
+| `frontend/public/mag/index.html` | 目錄。篇號順序見下表。 |
 | `frontend/public/mag/_core/` | 共用引擎：`mag-core.js`、`quiz.js`、`themes/blog/theme.css`、`themes/classic/theme.css`。 |
 | `frontend/public/mag/<slug>/` | 一篇：`index.html`、`content.json`、用到的 `images/*.webp`、blog 主題的 `font.woff2`。 |
 | `frontend/public/mag/<slug>/mag-check.json` | 這篇要不要加 `--kids`、`--forbid`。 |
@@ -14,7 +14,7 @@
 | `tools/mag/publish/*.config.json` | 上線用的主題設定（`draft: false`、問答開啟、標題含篇號）。 |
 | `tools/mag-check/` | CI 跑的檢查程式。`stage-for-repo.py` 會用 `tools/mag` 裡的版本覆寫這裡。 |
 
-`next.config.ts` 用一條 rewrite：`/mag/:slug([a-z][a-z0-9-]*)` → `/mag/:slug/index.html`。`_core` 有底線，不會被這條吃掉。萊特舊版要另外一條，而且寫在通用規則上面：`/mag/wright/classic` → `/mag/wright/classic/index.html`。`frontend/app/sitemap.ts` 只列 `/mag/wright`，不列 `/mag/wright/classic`。Next 會把結尾斜線 308 到沒有斜線的網址，所以圖、字型、引擎都用絕對路徑：`/mag/_core/…`、`/mag/<slug>/images/….webp`。
+`next.config.ts` 用一條 rewrite：`/mag/:slug([a-z][a-z0-9-]*)` → `/mag/:slug/index.html`。`_core` 有底線，不會被這條吃掉。萊特舊版要另外一條，而且寫在通用規則上面：`/mag/wright/classic` → `/mag/wright/classic/index.html`。`frontend/app/sitemap.ts` 列 `/mag`、`/mag/wright`、`/mag/apple`、`/mag/musk`、`/mag/money`，不列 `/mag/wright/classic`。Next 會把結尾斜線 308 到沒有斜線的網址，所以圖、字型、引擎都用絕對路徑：`/mag/_core/…`、`/mag/<slug>/images/….webp`。
 
 ## 篇號
 
@@ -25,7 +25,7 @@
 | 1 | wright | 共用引擎，blog 主題（只有入門）。舊版在 `/mag/wright/classic` |
 | 2 | apple | 自己的 `mag.js` |
 | 3 | musk | 自己的 `mag.js` |
-| 4 | （金錢，尚未撰寫） | 不建目錄卡、不發明內容 |
+| 4 | money | 共用引擎，blog 主題 |
 | 5 | buffett | 共用引擎，classic 主題 |
 | 6 | pokemon | 共用引擎，blog 主題 |
 | 7 | ninja | 共用引擎，blog 主題 |
@@ -38,7 +38,7 @@ blog 殼的標籤列有 `<span class="tg issue" data-no>第 {{NO}} 篇</span>`�
 
 - `slug`：小寫英文、數字、連字號，以字母開頭，和資料夾同名。
 - `meta.no`、`meta.title`（zh／en）、`meta.deck`（zh／en）。
-- `articleStyle`：必須是 `tools/mag-check/styles/illustration-styles.json` 裡的 preset id。寶可夢和忍者是 `picture-book-gouache`。
+- `articleStyle`：必須是 `tools/mag-check/styles/illustration-styles.json` 裡的 preset id。金錢、寶可夢和忍者是 `picture-book-gouache`。
 - 每個 fact、段落、圖、問答都有 `src`。問答回饋不能出現「錯、失敗、wrong、incorrect、fail」。
 - 低年級（`--kids`）：每段中文最多 60 字；每 2 到 3 段正文有一題；圖說中文要有「示意圖」。
 - 圖檔只留頁面用到的 `.webp`（或 `.png`）。不要提交 `*-source.jpg`，不要把圖做成 base64。
@@ -55,6 +55,7 @@ blog 殼的標籤列有 `<span class="tg issue" data-no>第 {{NO}} 篇</span>`�
 python3 tools/mag/tools/stage-for-repo.py --out /tmp/mag-out \
   --pyftsubset "$(command -v pyftsubset)" \
   --article buffett=frontend/public/mag/buffett/content.json,tools/mag/publish/buffett.config.json \
+  --article money=frontend/public/mag/money/content.json,tools/mag/publish/money.config.json \
   --article pokemon=frontend/public/mag/pokemon/content.json,tools/mag/publish/pokemon.config.json \
   --article ninja=frontend/public/mag/ninja/content.json,tools/mag/publish/ninja.config.json
 ```
@@ -69,7 +70,7 @@ python3 tools/mag/tools/stage-for-repo.py --out /tmp/mag-out \
 bash tools/mag-check/check-all.sh
 ```
 
-這支腳本會先確認 `test/broken.json` 失敗（6 個錯誤、3 個警告），再檢查每一篇 `content.json`。萊特、寶可夢、忍者的 `mag-check.json` 打開 `--kids`；忍者另外掃禁用詞。
+這支腳本會先確認 `test/broken.json` 失敗（6 個錯誤、3 個警告），再檢查每一篇 `content.json`。萊特、金錢、寶可夢、忍者的 `mag-check.json` 打開 `--kids`；忍者另外掃禁用詞。
 
 `.github/workflows/deploy-frontend.yml` 在 docker build 之前跑這支腳本。沒過就不會做出 image，也不會部署。`.github/workflows/frontend-image-smoke.yml` 在 PR 與 push 時也會跑，所以壞掉的文章在合併前就會被擋。
 
