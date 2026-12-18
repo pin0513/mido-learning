@@ -1,0 +1,2848 @@
+{
+ "$schema": "mag-article/1",
+ "slug": "money",
+ "articleRev": 1,
+ "articleStyle": "picture-book-gouache",
+ "updated": "2026-12-18",
+ "imageForbidden": {
+  "zh": [
+   "真的鈔票、硬幣圖樣或人像",
+   "貨幣符號與價錢數字",
+   "任何投資建議的暗示"
+  ],
+  "en": [
+   "No real banknote or coin designs, and no portraits on money",
+   "No currency symbols or price numbers",
+   "No hint of investment advice"
+  ]
+ },
+ "meta": {
+  "no": 4,
+  "title": {
+   "zh": "錢是什麼？一次搞懂錢的過去和未來",
+   "en": "What Is Money? Its Past and Future, All in One Go"
+  },
+  "pdfTitle": "錢是什麼？一次搞懂錢的過去和未來",
+  "deck": {
+   "zh": "一張紙為什麼能買到冰淇淋？從貝殼、石頭、交子，一路看到卡片裡的數字，再練出對錢的嗅覺。",
+   "en": "Why can a piece of paper buy ice cream? From shells, stones, and jiaozi to numbers on a card, and then grow a nose for money."
+  },
+  "status": "published",
+  "hero": {
+   "slot": "hero",
+   "aspect": "16/9",
+   "scene": "A warm, simple shop counter in soft daylight. On the left of the counter stands an ice cream cone with two scoops. On the right lies one blank paper banknote with no writing, no numbers, and no portrait, with two plain round coins with no writing beside it, and a small seashell at the far right. A few small dots float between the ice cream and the paper, as if asking a question. No people, no hands, no faces, no brand marks.",
+   "alt": {
+    "zh": "商店的櫃檯上，左邊是一支冰淇淋，右邊是一張沒有字的紙鈔和兩枚硬幣，最右邊有一個小貝殼。示意圖。",
+    "en": "On a shop counter, an ice cream cone on the left, a paper banknote with no writing and two coins on the right, and a small shell at the far right. A diagram."
+   },
+   "caption": {
+    "zh": "示意圖：一張紙為什麼可以換到一支冰淇淋？紙鈔、硬幣和貝殼都是畫出來的，不是真的鈔票。",
+    "en": "A diagram: why can a piece of paper get you an ice cream? The banknote, coins, and shell are drawn, not real money."
+   },
+   "src": "/mag/money/images/hero.webp"
+  }
+ },
+ "levels": {
+  "beg": {
+   "label": {
+    "zh": "入門版",
+    "en": "Beginner"
+   },
+   "pages": [
+    {
+     "id": "money.pg1",
+     "h": {
+      "zh": "為什麼一張紙可以買到冰淇淋？",
+      "en": "Why Can a Piece of Paper Buy Ice Cream?"
+     },
+     "nodes": [
+      "money.wonder",
+      "money.define",
+      "money.life",
+      "money.q1",
+      "money.fsc",
+      "money.ready"
+     ]
+    },
+    {
+     "id": "money.pg2",
+     "h": {
+      "zh": "錢是怎麼來的？",
+      "en": "Where Did Money Come From?"
+     },
+     "nodes": [
+      "money.barter",
+      "money.q2",
+      "money.trouble",
+      "money.bei",
+      "money.coins",
+      "money.paper",
+      "money.q3",
+      "money.cards",
+      "money.cards2",
+      "money.fig-timeline"
+     ]
+    },
+    {
+     "id": "money.pg3",
+     "h": {
+      "zh": "錢的大事件與奇聞（一）：紙做的錢，石頭做的錢",
+      "en": "Big Events and Odd Stories (1): Money Made of Paper, Money Made of Stone"
+     },
+     "nodes": [
+      "money.jiaozi",
+      "money.jiaozi2",
+      "money.yap",
+      "money.q4",
+      "money.palau",
+      "money.sea",
+      "money.sea2",
+      "money.fig-stories"
+     ]
+    },
+    {
+     "id": "money.pg4",
+     "h": {
+      "zh": "錢的大事件與奇聞（二）：錢變「薄」了",
+      "en": "Big Events and Odd Stories (2): When Money Gets “Thin”"
+     },
+     "nodes": [
+      "money.thin",
+      "money.de",
+      "money.mark",
+      "money.q5",
+      "money.basket",
+      "money.renten",
+      "money.zim",
+      "money.q5b",
+      "money.zim2",
+      "money.tw1949",
+      "money.change"
+     ]
+    },
+    {
+     "id": "money.pg5",
+     "h": {
+      "zh": "錢為什麼有價值？",
+      "en": "Why Is Money Worth Something?"
+     },
+     "nodes": [
+      "money.trust",
+      "money.trust2",
+      "money.cb",
+      "money.cb2",
+      "money.q6",
+      "money.infl",
+      "money.infl2",
+      "money.q7"
+     ]
+    },
+    {
+     "id": "money.pg6",
+     "h": {
+      "zh": "怎麼珍惜錢？先分清需要和想要",
+      "en": "How Do We Take Care of Money? Tell Needs from Wants"
+     },
+     "nodes": [
+      "money.nw",
+      "money.need",
+      "money.need2",
+      "money.want",
+      "money.q8",
+      "money.lunch",
+      "money.umbrella",
+      "money.wantok",
+      "money.save"
+     ]
+    },
+    {
+     "id": "money.pg7",
+     "h": {
+      "zh": "怎麼讓錢變多？",
+      "en": "How Can Money Grow?"
+     },
+     "nodes": [
+      "money.ways",
+      "money.piggy",
+      "money.bank",
+      "money.q9",
+      "money.compound",
+      "money.post",
+      "money.exp",
+      "money.two",
+      "money.quarter",
+      "money.q10",
+      "money.years",
+      "money.years2",
+      "money.fig-grow",
+      "money.earn",
+      "money.earn2"
+     ]
+    },
+    {
+     "id": "money.pg8",
+     "h": {
+      "zh": "練出對錢的嗅覺",
+      "en": "Grow a Nose for Money"
+     },
+     "nodes": [
+      "money.nose",
+      "money.nose2",
+      "money.practice",
+      "money.diary",
+      "money.q11"
+     ]
+    },
+    {
+     "id": "money.pg9",
+     "h": {
+      "zh": "錢的未來，和下一個故事",
+      "en": "The Future of Money, and the Next Story"
+     },
+     "nodes": [
+      "money.future",
+      "money.futureguess",
+      "money.q12",
+      "money.summary",
+      "money.summary2",
+      "money.stock",
+      "money.stock2",
+      "money.next"
+     ]
+    }
+   ]
+  }
+ },
+ "lexicon": {
+  "bank": {
+   "zh": "銀行",
+   "en": "bank",
+   "ipa": "/bæŋk/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "可以存錢、借錢的地方。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "banknote": {
+   "zh": "紙鈔",
+   "en": "banknote",
+   "ipa": "/ˈbæŋknoʊt/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "紙做的錢。美國口語也常說 bill。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "barter": {
+   "zh": "以物易物",
+   "en": "barter",
+   "ipa": "/ˈbɑːrtər/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "不用錢，直接拿東西換東西。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "coin": {
+   "zh": "硬幣",
+   "en": "coin",
+   "ipa": "/kɔɪn/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "金屬做的圓圓的錢。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "interest": {
+   "zh": "利息",
+   "en": "interest",
+   "ipa": "/ˈɪntrəst/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "存錢在銀行時，銀行另外多給你的錢。interest 也有「興趣」的意思。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "money": {
+   "zh": "錢",
+   "en": "money",
+   "ipa": "/ˈmʌni/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "大家願意收下、可以拿來買東西的東西。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "need": {
+   "zh": "需要",
+   "en": "need",
+   "ipa": "/niːd/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "少了會過不下去的東西，像食物、衣服、住的地方。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "price": {
+   "zh": "價錢",
+   "en": "price",
+   "ipa": "/praɪs/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "買一樣東西要付多少錢。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "shell": {
+   "zh": "貝殼",
+   "en": "shell",
+   "ipa": "/ʃɛl/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "貝類外面硬硬的殼。很久以前曾被拿來當錢。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "stock": {
+   "zh": "股票",
+   "en": "stock",
+   "ipa": "/stɑːk/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "一家公司的一小份。價錢會漲，也會跌。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "trust": {
+   "zh": "信任",
+   "en": "trust",
+   "ipa": "/trʌst/",
+   "pos": "動詞 verb",
+   "note": {
+    "beg": "相信一個人或一樣東西靠得住。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  },
+  "want": {
+   "zh": "想要",
+   "en": "want",
+   "ipa": "/wɑːnt/",
+   "pos": "名詞 noun",
+   "note": {
+    "beg": "有了會開心，沒有也能過的東西。"
+   },
+   "noteSrc": {
+    "beg": "本刊字詞說明（沿用 draft-beginner.md 詞表）"
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "t": "中央銀行兒童網〈什麼是貨幣？〉",
+   "u": "https://knowledge.cbc.gov.tw/child/money01.html",
+   "grade": "A（中央銀行兒童網）",
+   "primary": true
+  },
+  {
+   "n": 2,
+   "t": "中央銀行券幣數位博物館兒童版",
+   "u": "https://gallery.cbc.gov.tw/child/",
+   "grade": "A（中央銀行）",
+   "primary": true
+  },
+  {
+   "n": 3,
+   "t": "中央銀行兒童網〈小朋友與銀行有什麼關係？〉",
+   "u": "https://knowledge.cbc.gov.tw/child/maintain01.html",
+   "grade": "A（中央銀行兒童網）",
+   "primary": true
+  },
+  {
+   "n": 4,
+   "t": "中央銀行兒童網〈什麼是中央銀行？〉",
+   "u": "https://knowledge.cbc.gov.tw/child/intro01.html",
+   "grade": "A（中央銀行兒童網）",
+   "primary": true
+  },
+  {
+   "n": 5,
+   "t": "中央銀行兒童網〈什麼是物價？〉",
+   "u": "https://knowledge.cbc.gov.tw/child/price01.html",
+   "grade": "A（中央銀行兒童網）",
+   "primary": true
+  },
+  {
+   "n": 6,
+   "t": "中央銀行〈五、通貨膨脹的經驗〉",
+   "u": "https://www.cbc.gov.tw/tw/cp-731-24678-8C2D6-1.html",
+   "grade": "A（中央銀行）",
+   "primary": true
+  },
+  {
+   "n": 8,
+   "t": "《中央銀行法》第 13 條",
+   "u": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=G0410001",
+   "grade": "A（全國法規資料庫）",
+   "primary": true
+  },
+  {
+   "n": 10,
+   "t": "財政部財政史料陳列室〈臺灣銀行發行新臺幣樣張〉",
+   "u": "https://museum.mof.gov.tw/singlehtml/cb87c7475a364683826c28cf785bad72?cntId=d8365053159d4a888b25178fbd906df2",
+   "grade": "A（財政部）",
+   "primary": true
+  },
+  {
+   "n": 11,
+   "t": "財政部財政史料陳列室〈臺灣銀行沿革暨重要紀事〉",
+   "u": "https://museum.mof.gov.tw/singlehtml/cb87c7475a364683826c28cf785bad72?cntId=732c515f510d4a98a20d718b14abe8bf",
+   "grade": "A（財政部）",
+   "primary": true
+  },
+  {
+   "n": 12,
+   "t": "行政院兒童網・金融監督管理委員會介紹",
+   "u": "https://kids.ey.gov.tw/Page/BA391FD170EE1C6F",
+   "grade": "A（行政院兒童網）",
+   "primary": true
+  },
+  {
+   "n": 13,
+   "t": "金管會金融智慧網・基本金融指南",
+   "u": "https://moneywise.fsc.gov.tw/tabf/G1/G1_index.html",
+   "grade": "A（金管會）",
+   "primary": true
+  },
+  {
+   "n": 14,
+   "t": "中華郵政兒童網〈小小郵人向錢衝〉",
+   "u": "https://www.post.gov.tw/post/internet/Child/svm_d_a_3.jsp",
+   "grade": "A（中華郵政）",
+   "primary": true
+  },
+  {
+   "n": 15,
+   "t": "德國中央銀行總裁 Jens Weidmann 演講〈On the future of money and payments〉，2020-09-11",
+   "u": "https://www.bundesbank.de/en/press/speeches/on-the-future-of-money-and-payments-843720",
+   "grade": "A（德國中央銀行）",
+   "primary": true
+  },
+  {
+   "n": 16,
+   "t": "德國中央銀行線上展覽〈Von Inflation und Stabilität〉",
+   "u": "https://www.von-inflation-und-stabilitaet.de/von-inflation-und-stabilitaet",
+   "grade": "A（德國中央銀行）",
+   "primary": true
+  },
+  {
+   "n": 17,
+   "t": "IMF Country Report No. 09/139《Zimbabwe: 2009 Article IV Consultation》（2009 年 5 月）",
+   "u": "https://www.imf.org/external/pubs/ft/scr/2009/cr09139.pdf",
+   "grade": "A（國際貨幣基金）",
+   "primary": true
+  },
+  {
+   "n": 18,
+   "t": "英格蘭銀行博物館《The Future of Money》大字版導覽（PDF）",
+   "u": "https://www.bankofengland.co.uk/-/media/boe/files/museum/the-future-of-money-large-print-guide.pdf",
+   "grade": "A（英格蘭銀行）",
+   "primary": true
+  },
+  {
+   "n": 20,
+   "t": "美國消費者金融保護局（CFPB）〈Exploring needs and wants〉教師手冊（2022）",
+   "u": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/exploring-needs-wants/",
+   "grade": "A（美國政府機關）",
+   "primary": true
+  },
+  {
+   "n": 21,
+   "t": "美國證券交易委員會 Investor.gov〈Stocks〉",
+   "u": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+   "grade": "A（美國政府機關）",
+   "primary": true
+  },
+  {
+   "n": 22,
+   "t": "中央社〈巴菲特Warren Buffett辭世享壽96歲　波克夏海瑟威證實〉，2026-12-02",
+   "u": "https://www.cna.com.tw/news/aopl/202612025002.aspx",
+   "grade": "B（新聞機構報導）",
+   "primary": false
+  }
+ ],
+ "facts": {
+  "paper": {
+   "id": "paper",
+   "label": {
+    "zh": "一張紙為什麼可以換到一支冰淇淋",
+    "en": "Why a piece of paper can get you an ice cream"
+   },
+   "src": [
+    1
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "define": {
+   "id": "define",
+   "label": {
+    "zh": "錢是大家都願意收下的東西，可以買東西，也可以先存著以後用",
+    "en": "Money is something people everywhere will take; buy things or keep it for later"
+   },
+   "src": [
+    1
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "life": {
+   "id": "life",
+   "label": {
+    "zh": "食衣住行都要花錢；錢可以讓生活變好，但要先學會怎麼用、怎麼存",
+    "en": "Daily life costs money; money can make life better, but learn to use and save it"
+   },
+   "src": [
+    12
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "barter": {
+   "id": "barter",
+   "label": {
+    "zh": "還沒有錢以前，人們以物易物",
+    "en": "Before money, people used barter"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "trouble": {
+   "id": "trouble",
+   "label": {
+    "zh": "以物易物的麻煩：不能切割、容易腐壞；後來用貝殼、金屬當錢",
+    "en": "Troubles of barter; later shells and metal as money"
+   },
+   "src": [
+    1,
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "bei": {
+   "id": "bei",
+   "label": {
+    "zh": "古人用「貝」造出財、買、賣等字",
+    "en": "Ancient Chinese used 貝 to build money words"
+   },
+   "src": [
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "coins": {
+   "id": "coins",
+   "label": {
+    "zh": "金屬硬幣又重又可能被偷搶，後來有了紙鈔",
+    "en": "Coins were heavy and could be stolen; later banknotes"
+   },
+   "src": [
+    1
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "cards": {
+   "id": "cards",
+   "label": {
+    "zh": "悠遊卡、一卡通：錢變成卡片裡的數字",
+    "en": "EasyCard and iPASS: money as numbers on a card"
+   },
+   "src": [
+    1,
+    15
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "jiaozi": {
+   "id": "jiaozi",
+   "label": {
+    "zh": "北宋四川商人的紙券「交子」，是人類最早的紙幣紀錄",
+    "en": "Jiaozi of Northern Song Sichuan merchants; earliest record of paper money"
+   },
+   "src": [
+    1,
+    2
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "yap": {
+   "id": "yap",
+   "label": {
+    "zh": "雅浦石幣：大石盤、帛琉刻好運來、常不必搬動、沉海仍當錢（當地人說法）",
+    "en": "Yap stone money"
+   },
+   "src": [
+    15
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "thin": {
+   "id": "thin",
+   "label": {
+    "zh": "錢變「薄」：同樣的錢能買到的東西變少；通貨膨脹",
+    "en": "Thin money; inflation"
+   },
+   "src": [
+    5,
+    16
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "germany": {
+   "id": "germany",
+   "label": {
+    "zh": "德國 1923：報紙二千億馬克、洗衣籃裝鈔票、11 月改用地租馬克",
+    "en": "Germany 1923"
+   },
+   "src": [
+    6,
+    16
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "zimbabwe": {
+   "id": "zimbabwe",
+   "label": {
+    "zh": "辛巴威 2008：漲價非常快，後來幾乎沒人用自己的錢，改用美元等外國錢",
+    "en": "Zimbabwe 2008"
+   },
+   "src": [
+    17
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "tw1949": {
+   "id": "tw1949",
+   "label": {
+    "zh": "1949 年 6 月 15 日，舊臺幣四萬元換新臺幣一元",
+    "en": "1949-06-15: 40,000 old Taiwan dollars for 1 New Taiwan dollar"
+   },
+   "src": [
+    10,
+    11
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "trust": {
+   "id": "trust",
+   "label": {
+    "zh": "大家都信任它，紙鈔才能用",
+    "en": "Banknotes work because everyone trusts them"
+   },
+   "src": [
+    18
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "cb": {
+   "id": "cb",
+   "label": {
+    "zh": "新臺幣由中央銀行發行；中央銀行是銀行的銀行，讓價錢不要亂跳",
+    "en": "The Central Bank issues the NT dollar"
+   },
+   "src": [
+    4,
+    8
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "pens": {
+   "id": "pens",
+   "label": {
+    "zh": "30 元：筆 5 元可買 6 枝，10 元只能買 3 枝",
+    "en": "30 dollars: 6 pens at 5, 3 pens at 10"
+   },
+   "src": [
+    5
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "needs": {
+   "id": "needs",
+   "label": {
+    "zh": "需要與想要",
+    "en": "Needs and wants"
+   },
+   "src": [
+    12,
+    20
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "interest": {
+   "id": "interest",
+   "label": {
+    "zh": "撲滿只拿回原數；銀行付利息",
+    "en": "Piggy bank vs bank interest"
+   },
+   "src": [
+    3
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "compound": {
+   "id": "compound",
+   "label": {
+    "zh": "複利：利息也會再生利息",
+    "en": "Compound interest"
+   },
+   "src": [
+    14
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "calc": {
+   "id": "calc",
+   "label": {
+    "zh": "假設 100 元、5%：本刊程式計算",
+    "en": "Made-up 100 dollars at 5%, computed by our program"
+   },
+   "src": [
+    14
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "diary": {
+   "id": "diary",
+   "label": {
+    "zh": "猜價錢、比價、記帳",
+    "en": "Guess prices, compare, keep a diary"
+   },
+   "src": [
+    13
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "pencil": {
+   "id": "pencil",
+   "label": {
+    "zh": "鉛筆比價：價錢是本刊假設的",
+    "en": "Pencil price comparison: made-up prices"
+   },
+   "src": [
+    13
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "stock": {
+   "id": "stock",
+   "label": {
+    "zh": "股票是一家公司的一小份，價錢會漲也會跌",
+    "en": "A stock is a small piece of a company"
+   },
+   "src": [
+    12,
+    21
+   ],
+   "layers": [
+    "beg"
+   ]
+  },
+  "buffett": {
+   "id": "buffett",
+   "label": {
+    "zh": "巴菲特是美國人，中文常叫他「股神」",
+    "en": "Buffett is American, often called the “God of Stocks” in Chinese"
+   },
+   "src": [
+    22
+   ],
+   "layers": [
+    "beg"
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.wonder",
+   "type": "p",
+   "src": [
+    1
+   ],
+   "facts": [
+    "paper"
+   ],
+   "zh": "你有沒有想過：一張紙，為什麼可以換到一支冰淇淋？紙不能吃，也不好玩，可是店員很樂意收下它。",
+   "en": "Have you ever wondered why a piece of paper can get you an ice cream? You can’t eat paper, and it isn’t much fun to play with. But the person at the shop is happy to take it."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.define",
+   "type": "p",
+   "src": [
+    1
+   ],
+   "facts": [
+    "define"
+   ],
+   "zh": "因為那張紙是<w k=\"money\">錢</w>。中央銀行給小朋友的網站說，錢是大家都願意收下的東西，可以拿來買東西，也可以先存著，以後再用。",
+   "en": "Because that paper is <w k=\"money\">money</w>. Taiwan’s central bank says on its website for children that money is something people everywhere will take. We can use it to buy things, and we can also keep it to use later."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.life",
+   "type": "p",
+   "src": [
+    12
+   ],
+   "facts": [
+    "life"
+   ],
+   "zh": "我們吃的飯、穿的衣服、住的房子、搭車上學，都要花錢。",
+   "en": "The food we eat, the clothes we wear, the home we live in, and the ride to school all cost money."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q1",
+   "type": "quiz",
+   "kind": "think",
+   "after": "money.life",
+   "src": [
+    1
+   ],
+   "facts": [
+    "define"
+   ],
+   "stem": {
+    "zh": "先猜猜看：店員為什麼肯收下那張不能吃、也不好玩的紙？",
+    "en": "Take a guess: why is the person at the shop happy to take that paper, which you can’t eat or play with?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "因為他相信，別的店也會收下這張紙",
+     "en": "Because they believe other shops will take this paper too",
+     "note": {
+      "zh": "這是很棒的想法！等等我們就會看到答案。",
+      "en": "That is a great idea! We will see the answer a little later."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "因為大家都習慣用錢買東西",
+     "en": "Because everyone is used to buying things with money",
+     "note": {
+      "zh": "這也是一個想法。再想想：大家為什麼會習慣收下它？",
+      "en": "That is an idea too. Think again: why is everyone used to taking it?"
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我還不確定，想先往下讀",
+     "en": "I’m not sure yet. I want to keep reading",
+     "note": {
+      "zh": "沒關係，帶著這個問題往下讀，答案會慢慢出現。",
+      "en": "That’s okay. Keep this question in mind as you read on, and the answer will slowly appear."
+     }
+    }
+   ],
+   "result": {
+    "zh": "先把你的想法記在心裡。讀到「錢為什麼有價值？」那一頁，我們再一起看看。",
+    "en": "Keep your idea in mind. When we reach the page “Why Is Money Worth Something?”, we will look at it together."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.fsc",
+   "type": "p",
+   "src": [
+    12
+   ],
+   "facts": [
+    "life"
+   ],
+   "zh": "金管會是管銀行的政府機關。它給小朋友的介紹說，錢可以讓生活變好，但要先學會怎麼用、怎麼存。",
+   "en": "Taiwan’s Financial Supervisory Commission is a government office that watches over banks. It tells children that money can make life better, but first we need to learn how to use it and how to save it."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.ready",
+   "type": "note",
+   "src": [
+    1
+   ],
+   "facts": [
+    "define"
+   ],
+   "zh": "這一篇，我們從很久很久以前講起，一路講到錢的未來。準備好了嗎？",
+   "en": "In this story, we will start long, long ago and travel all the way to the future of money. Ready?"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.barter",
+   "type": "p",
+   "src": [
+    2
+   ],
+   "facts": [
+    "barter"
+   ],
+   "zh": "很久以前還沒有錢，人們用東西換東西。我種了穀子，你打到了獵物，我們就換一換。這叫做<w k=\"barter\">以物易物</w>。",
+   "en": "Long ago, before there was money, people traded things for other things. If I grew grain and you hunted an animal, we could swap. This is called <w k=\"barter\">barter</w>."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q2",
+   "type": "quiz",
+   "kind": "predict",
+   "after": "money.barter",
+   "src": [
+    1
+   ],
+   "facts": [
+    "trouble"
+   ],
+   "stem": {
+    "zh": "用東西換東西，你猜會遇到什麼麻煩？",
+    "en": "When people trade things for other things, what trouble do you guess they might have?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "牛、羊不能切成一半拿去換",
+     "en": "A cow or a sheep can’t be cut in half to trade",
+     "actual": true
+    },
+    {
+     "k": "B",
+     "zh": "東西換來換去，會變得愈來愈重",
+     "en": "Things get heavier and heavier as they are traded",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "換來的東西都會變成金子",
+     "en": "Everything you trade for turns into gold",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "money.trouble"
+   ],
+   "hint": {
+    "zh": "想一想：如果你只有一頭牛，卻只想換一點點東西呢？",
+    "en": "Think: what if you have only one cow, but you want to trade for just a little something?"
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看，中央銀行的兒童網怎麼說。",
+    "en": "Let’s see what the central bank’s website for children says."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.trouble",
+   "type": "p",
+   "src": [
+    1,
+    2
+   ],
+   "facts": [
+    "trouble"
+   ],
+   "zh": "可是換東西很麻煩。牛不能切一半拿去換，茶葉放久了會壞掉。於是人們拿<w k=\"shell\">貝殼</w>、金屬這些東西來當錢。",
+   "en": "But trading was not easy. You can’t cut a cow in half to trade it, and tea goes bad if you keep it too long. So people began to use things like <w k=\"shell\">shells</w> and metal as money."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.bei",
+   "type": "note",
+   "src": [
+    2
+   ],
+   "facts": [
+    "bei"
+   ],
+   "zh": "古時候的中國人，還用「貝」這個字造出很多跟錢有關的字，像「財」「買」「賣」。你找得到裡面的「貝」嗎？",
+   "en": "In ancient China, people even used the character 貝 (shell) to build many money words, like 財 (wealth), 買 (buy), and 賣 (sell). Can you find the 貝 inside each one?"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.coins",
+   "type": "p",
+   "src": [
+    1
+   ],
+   "facts": [
+    "coins"
+   ],
+   "zh": "後來有了金屬做的<w k=\"coin\">硬幣</w>。可是買大東西要帶好多硬幣，又重，還可能被偷、被搶。",
+   "en": "Later came <w k=\"coin\">coins</w> made of metal. But to buy something big, you had to carry lots of coins. They were heavy, and someone might steal them."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.paper",
+   "type": "p",
+   "src": [
+    1
+   ],
+   "facts": [
+    "coins"
+   ],
+   "zh": "所以人們又發明了紙做的錢，就是<w k=\"banknote\">紙鈔</w>。",
+   "en": "So people invented money made of paper: <w k=\"banknote\">banknotes</w>."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q3",
+   "type": "quiz",
+   "kind": "think",
+   "after": "money.paper",
+   "src": [
+    1
+   ],
+   "facts": [
+    "cards"
+   ],
+   "stem": {
+    "zh": "今天搭公車、捷運，很多人不用拿出現金。你覺得，錢跑到哪裡去了？",
+    "en": "Today, many people ride the bus or the MRT without taking out cash. Where do you think the money went?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "錢在卡片裡，變成了數字",
+     "en": "The money is on a card, turned into numbers",
+     "note": {
+      "zh": "這是很好的猜想！我們來看下一段。",
+      "en": "That is a good guess! Let’s look at the next part."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "錢還在口袋裡，只是沒拿出來",
+     "en": "The money is still in the pocket, just not taken out",
+     "note": {
+      "zh": "有時候是這樣。不過很多人用的是一張卡片。",
+      "en": "Sometimes that is true. But many people use a card."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我搭車時有看過，我想說說看",
+     "en": "I have seen it when I ride. I want to tell you",
+     "note": {
+      "zh": "很好，回想一下你看到的樣子，再往下讀。",
+      "en": "Good. Remember what you saw, and then read on."
+     }
+    }
+   ],
+   "result": {
+    "zh": "中央銀行的兒童網說，小朋友可以先在悠遊卡或一卡通裡存好錢。",
+    "en": "The central bank’s website for children says kids can put money on an EasyCard or an iPASS first."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.cards",
+   "type": "p",
+   "src": [
+    1
+   ],
+   "facts": [
+    "cards"
+   ],
+   "zh": "到了今天，很多錢連看都看不到。小朋友可以先在悠遊卡或一卡通裡存好錢，搭公車、捷運就不用帶錢。",
+   "en": "Today, a lot of money can’t even be seen. Kids can put money on an EasyCard or an iPASS first, and then ride the bus or the MRT without carrying cash."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.cards2",
+   "type": "note",
+   "src": [
+    1
+   ],
+   "facts": [
+    "cards"
+   ],
+   "zh": "錢還在，只是變成卡片裡的數字。",
+   "en": "The money is still there. It has just turned into numbers on a card."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.fig-timeline",
+   "type": "fig",
+   "figId": "illus",
+   "title": {
+    "zh": "圖解・認識錢的全貌",
+    "en": "Diagram: The Big Picture of Money"
+   },
+   "src": [
+    1,
+    2
+   ],
+   "data": {
+    "slot": "timeline",
+    "aspect": "4/3",
+    "scene": "Whole picture first: a calm left-to-right path across a cream background, like stepping stones along a road through time. Main: along the path, five simple objects in order: a small sack of grain beside a little pile of vegetables, a seashell, a round metal coin with a plain hole and no writing, a blank paper note with no writing, and a plain plastic card with no writing. Secondary: below the path, two small baskets side by side, one holding bread and a shirt, the other holding a toy and an ice cream. Supporting: a small piggy bank and a short row of coins that grows a little. A soft warm glow links the objects along the path. No people, no faces, no readable text, no numbers, no real banknote designs.",
+    "alt": {
+     "zh": "一條由左到右的路，依序放著穀物和菜、貝殼、硬幣、沒有字的紙鈔、沒有字的卡片；下方有兩個小籃子、一個撲滿和一排硬幣。示意圖。",
+     "en": "A path from left to right holding grain and vegetables, a shell, a coin, a paper note with no writing, and a card with no writing; below are two small baskets, a piggy bank, and a row of coins. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：錢的樣子一路改變，從以物易物、貝殼、硬幣、紙鈔，到卡片裡的數字。圖裡的東西是畫出來的，不是真的古物或鈔票。",
+     "en": "A diagram: money keeps changing shape, from barter, shells, coins, and banknotes to numbers on a card. The objects are drawn, not real old objects or banknotes."
+    },
+    "src": "/mag/money/images/timeline.webp",
+    "helper": {
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：錢的全貌。時間線由左到右是以物易物、貝殼、硬幣、紙鈔、卡片裡的數字，上方寫大家信任它；下方小卡片是交子、雅浦石幣、德國 1923、辛巴威 2008、臺灣 1949；再下面是需要、想要和錢滾錢\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"354\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"162\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">認識錢的全貌</text><rect x=\"18\" y=\"62\" width=\"200\" height=\"30\" rx=\"15\" fill=\"#f7d9a8\" stroke=\"#f08a3c\" stroke-width=\"2\"/><text x=\"118\" y=\"84\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">大家信任它</text><line x1=\"30\" y1=\"150\" x2=\"440\" y2=\"150\" stroke=\"#4a2f1a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"430\" y1=\"150\" x2=\"446.0\" y2=\"150.0\" stroke=\"#4a2f1a\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M452 150 L441.5 155.8 L441.5 144.2 Z\" fill=\"#4a2f1a\"/><circle cx=\"62\" cy=\"150\" r=\"30\" fill=\"#ffffff\" fill-opacity=\".0\"/><g stroke=\"#4a2f1a\" stroke-width=\"2.2\"><path d=\"M40 144 h20 v-16 h-20 Z\" fill=\"#f3e0c4\"/><path d=\"M64 144 q 14 -18 24 0 Z\" fill=\"#d7ead0\"/></g><text x=\"62\" y=\"202\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">以物易物</text><circle cx=\"148\" cy=\"150\" r=\"30\" fill=\"#ffffff\" fill-opacity=\".0\"/><g transform=\"translate(148 146) scale(1.0)\" stroke=\"#4a2f1a\" stroke-width=\"2.2\" fill=\"#f6d7c3\" stroke-linejoin=\"round\"><path d=\"M0 14 C -20 12 -24 -8 -14 -18 L -8 -8 L -3 -20 L 3 -20 L 8 -8 L 14 -18 C 24 -8 20 12 0 14 Z\"/><path d=\"M0 12 V-14 M-7 10 L-9 -10 M7 10 L9 -10\" fill=\"none\" stroke-width=\"1.5\"/></g><text x=\"148\" y=\"202\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">貝殼</text><circle cx=\"234\" cy=\"150\" r=\"30\" fill=\"#ffffff\" fill-opacity=\".0\"/><circle cx=\"234\" cy=\"146\" r=\"18\" fill=\"#e8b84a\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"234\" cy=\"146\" r=\"6.3\" fill=\"#fff3e0\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><text x=\"234\" y=\"202\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">硬幣</text><circle cx=\"320\" cy=\"150\" r=\"30\" fill=\"#ffffff\" fill-opacity=\".0\"/><g transform=\"translate(320 146) rotate(0)\"><rect x=\"-25.0\" y=\"-15.0\" width=\"50\" height=\"30\" rx=\"3\" fill=\"#d7ead0\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"0\" cy=\"0\" r=\"8.4\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/></g><text x=\"306\" y=\"202\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">紙鈔</text><circle cx=\"406\" cy=\"150\" r=\"30\" fill=\"#ffffff\" fill-opacity=\".0\"/><g transform=\"translate(406 146)\"><rect x=\"-26.0\" y=\"-16.0\" width=\"52\" height=\"32\" rx=\"5\" fill=\"#cde4ef\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><rect x=\"-19.0\" y=\"-4\" width=\"12\" height=\"10\" rx=\"2\" fill=\"#e8b84a\" stroke=\"#4a2f1a\" stroke-width=\"1.4\"/><path d=\"M6.0 -6 q 6 6 0 12 M12.0 -10 q 10 10 0 20\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/></g><text x=\"408\" y=\"202\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">卡片裡的數字</text><text x=\"240\" y=\"240\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">交子 ・ 雅浦石幣 ・ 德國 1923</text><text x=\"240\" y=\"266\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">辛巴威 2008 ・ 臺灣 1949</text><rect x=\"16\" y=\"276\" width=\"100\" height=\"62\" rx=\"10\" fill=\"#d7ead0\" stroke=\"#3aa876\" stroke-width=\"2.2\"/><text x=\"66\" y=\"314\" font-size=\"24\" fill=\"#4a2f1a\" text-anchor=\"middle\">需要</text><rect x=\"126\" y=\"276\" width=\"100\" height=\"62\" rx=\"10\" fill=\"#fde6cf\" stroke=\"#f08a3c\" stroke-width=\"2.2\"/><text x=\"176\" y=\"314\" font-size=\"24\" fill=\"#4a2f1a\" text-anchor=\"middle\">想要</text><g transform=\"translate(280 310) scale(0.85)\" stroke=\"#4a2f1a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#f4b6c2\"/><ellipse cx=\"30\" cy=\"3\" rx=\"9\" ry=\"7\" fill=\"#f4b6c2\"/><path d=\"M-14 -18 L-8 -28 L-2 -19 Z\" fill=\"#f4b6c2\"/><rect x=\"-8\" y=\"-23\" width=\"16\" height=\"3\" rx=\"1.5\" fill=\"#4a2f1a\"/><circle cx=\"16\" cy=\"-6\" r=\"2.2\" fill=\"#4a2f1a\"/><path d=\"M-30 -2 q -8 -6 -4 -12\" fill=\"none\"/><rect x=\"-20\" y=\"17\" width=\"7\" height=\"9\" fill=\"#f4b6c2\"/><rect x=\"12\" y=\"17\" width=\"7\" height=\"9\" fill=\"#f4b6c2\"/></g><circle cx=\"330\" cy=\"318\" r=\"8\" fill=\"#e8b84a\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"330\" cy=\"318\" r=\"2.8\" fill=\"#fff3e0\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><circle cx=\"364\" cy=\"316\" r=\"11\" fill=\"#e8b84a\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"364\" cy=\"316\" r=\"3.8\" fill=\"#fff3e0\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><circle cx=\"398\" cy=\"314\" r=\"14\" fill=\"#e8b84a\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"398\" cy=\"314\" r=\"4.9\" fill=\"#fff3e0\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><text x=\"378\" y=\"292\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">錢滾錢</text></svg>",
+     "caption": {
+      "zh": "輔助圖：先看中間的時間線（主要），再看上方「大家信任它」；下方小字是錢的大事件（輔助），最下面是需要、想要和錢滾錢（次要）。",
+      "en": "Helper diagram: look at the timeline in the middle (main), then “Everyone trusts it” above; the small words below are big money events (supporting), and at the bottom are needs, wants, and money making money (secondary)."
+     }
+    }
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.jiaozi",
+   "type": "p",
+   "src": [
+    1,
+    2
+   ],
+   "facts": [
+    "jiaozi"
+   ],
+   "zh": "一千多年前，中國北宋的時候，四川的商人一起做出一種紙券，叫做「交子」。",
+   "en": "More than a thousand years ago, during China’s Northern Song dynasty, merchants in Sichuan worked together to make a paper note called jiaozi."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.jiaozi2",
+   "type": "note",
+   "src": [
+    1
+   ],
+   "facts": [
+    "jiaozi"
+   ],
+   "zh": "中央銀行的兒童網說，這是人類最早的紙幣紀錄。帶一張紙，比帶一大袋硬幣輕鬆多了。",
+   "en": "Taiwan’s central bank says on its children’s website that this is the earliest record of paper money in human history. Carrying one piece of paper is much easier than carrying a big bag of coins."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.yap",
+   "type": "p",
+   "src": [
+    15
+   ],
+   "facts": [
+    "yap"
+   ],
+   "zh": "在太平洋的雅浦島，從前有一種很特別的錢：又大又重的石頭圓盤，中間常有一個洞，像甜甜圈。",
+   "en": "On the Pacific island of Yap, people once used a very unusual kind of money: big, heavy stone discs. Many had a hole in the middle, like a doughnut."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q4",
+   "type": "quiz",
+   "kind": "predict",
+   "after": "money.yap",
+   "src": [
+    15
+   ],
+   "facts": [
+    "yap"
+   ],
+   "stem": {
+    "zh": "這麼重的石頭，買賣的時候，你猜大家會怎麼做？",
+    "en": "These stones were so heavy. When people bought or sold something, what do you guess they did?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "常常不必真的搬動石頭",
+     "en": "They often did not really move the stone",
+     "actual": true
+    },
+    {
+     "k": "B",
+     "zh": "把石頭切成小塊，一人拿一塊",
+     "en": "They cut the stone into small pieces, one for each person",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "每次都請大象幫忙搬",
+     "en": "They asked elephants to carry it every time",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "money.palau"
+   ],
+   "hint": {
+    "zh": "想一想：如果石頭重到搬不動，還能不能不搬它，也算完成買賣？",
+    "en": "Think: if a stone is too heavy to carry, could a trade still happen without moving it?"
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看德國中央銀行總裁的演講怎麼說。",
+    "en": "Let’s see what a speech by the head of Germany’s central bank says."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.palau",
+   "type": "p",
+   "src": [
+    15
+   ],
+   "facts": [
+    "yap"
+   ],
+   "zh": "這些石頭是在大約四百公里外的帛琉刻好，再運到雅浦的。石頭太重了，買賣時常常不必真的搬動它。",
+   "en": "The stones were carved in Palau, about 400 kilometers away, and then shipped to Yap. They were so heavy that people often did not move them when they bought or sold something."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.sea",
+   "type": "note",
+   "src": [
+    15
+   ],
+   "facts": [
+    "yap"
+   ],
+   "zh": "德國央行總裁的演講還提到，依當地人的說法，有一塊大石從船上掉進海裡，大家仍然把它當作錢。",
+   "en": "In a speech, the head of Germany’s central bank also told this story, as locals have reported it: one large stone fell off a boat and sank in the ocean, but people still treated it as money."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.sea2",
+   "type": "note",
+   "src": [
+    15
+   ],
+   "facts": [
+    "yap"
+   ],
+   "zh": "一塊在海底的石頭，為什麼還能當錢？因為錢不一定要拿在手上。只要大家都承認它，它就能當錢用。",
+   "en": "Why could a stone at the bottom of the sea still be used as money? Because money does not always have to be in your hand. If everyone agrees it counts, it can still work as money."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.fig-stories",
+   "type": "fig",
+   "figId": "illus",
+   "title": {
+    "zh": "圖解・紙做的錢，石頭做的錢",
+    "en": "Diagram: Money Made of Paper, Money Made of Stone"
+   },
+   "src": [
+    1,
+    15,
+    16
+   ],
+   "data": {
+    "slot": "stories",
+    "aspect": "4/3",
+    "scene": "Whole picture first: a quiet museum-like table on a cream background. Main: on the left, one old-looking blank paper note with no writing, lying flat; on the right, one big round grey stone disc with a round hole in the middle, standing upright. Secondary: in front, a woven laundry basket with many blank paper notes with no writing piled inside and spilling over the rim. Supporting: a small calm blue sea shape in a corner, with a tiny stone disc shape resting under gentle waves. No people, no faces, no readable text, no numbers, no real banknote or coin designs.",
+    "alt": {
+     "zh": "桌上左邊是一張沒有字的舊紙券，右邊是一個中間有洞的大石頭圓盤；前面有一個裝滿沒有字紙鈔的洗衣籃，角落有一小片海和海底的小石幣。示意圖。",
+     "en": "On a table, an old paper note with no writing on the left and a big stone disc with a hole on the right; in front, a laundry basket full of paper notes with no writing; in a corner, a small bit of sea with a tiny stone disc under the waves. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：紙券代表交子，石頭圓盤代表雅浦石幣，洗衣籃代表德國 1923 年多到要用洗衣籃裝的鈔票。樣子是畫出來的，不是真的古物或鈔票。",
+     "en": "A diagram: the paper note stands for jiaozi, the stone disc stands for Yap stone money, and the laundry basket stands for the banknotes in Germany in 1923, which were so many that people carried them in laundry baskets. The objects are drawn, not real old objects or banknotes."
+    },
+    "src": "/mag/money/images/stories.webp",
+    "helper": {
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" role=\"img\" aria-label=\"示意圖：一張沒有字的紙券代表交子，一個中間有洞的石頭圓盤代表雅浦石幣；下方一個洗衣籃裝著紙鈔，旁邊三張小卡寫德國 1923、辛巴威 2008、臺灣 1949\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"354\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"236\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">紙做的錢，石頭做的錢</text><g transform=\"translate(120 150) rotate(-4)\"><rect x=\"-75.0\" y=\"-42.0\" width=\"150\" height=\"84\" rx=\"3\" fill=\"#d7ead0\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"0\" cy=\"0\" r=\"23.5\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/></g><text x=\"120\" y=\"222\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">交子：紙做的錢</text><circle cx=\"350\" cy=\"146\" r=\"56\" fill=\"#b9b1a4\" stroke=\"#4a2f1a\" stroke-width=\"2.4\"/><circle cx=\"350\" cy=\"146\" r=\"16.8\" fill=\"#fff3e0\" stroke=\"#4a2f1a\" stroke-width=\"2\"/><text x=\"350\" y=\"222\" font-size=\"22\" fill=\"#4a2f1a\" text-anchor=\"middle\">雅浦石幣</text><line x1=\"20\" y1=\"244\" x2=\"460\" y2=\"244\" stroke=\"#f2c88f\" stroke-width=\"2\"/><path d=\"M54 266 L146 266 L138 322 L62 322 Z\" fill=\"#f3e0c4\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><line x1=\"57\" y1=\"280\" x2=\"143\" y2=\"280\" stroke=\"#4a2f1a\" stroke-width=\"1.4\" stroke-opacity=\".5\"/><line x1=\"59\" y1=\"294\" x2=\"141\" y2=\"294\" stroke=\"#4a2f1a\" stroke-width=\"1.4\" stroke-opacity=\".5\"/><line x1=\"61\" y1=\"308\" x2=\"139\" y2=\"308\" stroke=\"#4a2f1a\" stroke-width=\"1.4\" stroke-opacity=\".5\"/><g transform=\"translate(80 258) rotate(-12)\"><rect x=\"-21.0\" y=\"-11.0\" width=\"42\" height=\"22\" rx=\"3\" fill=\"#d7ead0\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"0\" cy=\"0\" r=\"6.2\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/></g><g transform=\"translate(100 252) rotate(4)\"><rect x=\"-21.0\" y=\"-11.0\" width=\"42\" height=\"22\" rx=\"3\" fill=\"#d7ead0\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"0\" cy=\"0\" r=\"6.2\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/></g><g transform=\"translate(120 258) rotate(14)\"><rect x=\"-21.0\" y=\"-11.0\" width=\"42\" height=\"22\" rx=\"3\" fill=\"#d7ead0\" stroke=\"#4a2f1a\" stroke-width=\"2.2\"/><circle cx=\"0\" cy=\"0\" r=\"6.2\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/></g><text x=\"100\" y=\"346\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">洗衣籃裝鈔票</text><text x=\"320\" y=\"300\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">德國 1923 ・ 辛巴威 2008</text><text x=\"320\" y=\"330\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">臺灣 1949</text></svg>",
+     "caption": {
+      "zh": "輔助圖：上面（主要）是交子和雅浦石幣；下面（次要）是洗衣籃，旁邊（輔助）列出德國 1923、辛巴威 2008、臺灣 1949。",
+      "en": "Helper diagram: at the top (main) are jiaozi and Yap stone money; below (secondary) is the laundry basket, and beside it (supporting) are Germany 1923, Zimbabwe 2008, and Taiwan 1949."
+     }
+    }
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.thin",
+   "type": "p",
+   "src": [
+    5
+   ],
+   "facts": [
+    "thin"
+   ],
+   "zh": "有時候，錢會變「薄」。不是紙變薄了，是同樣的錢，能買到的東西變少了。",
+   "en": "Sometimes money gets “thin.” The paper doesn’t get any thinner. The same money just buys less."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.de",
+   "type": "p",
+   "src": [
+    6
+   ],
+   "facts": [
+    "germany"
+   ],
+   "zh": "一百多年前，1923 年的德國，東西漲價漲得又快又兇。中央銀行的文章說，那時一份報紙要賣二千億馬克。",
+   "en": "More than a hundred years ago, in Germany in 1923, prices went up terribly fast. Taiwan’s central bank wrote that one newspaper cost 200 billion marks back then."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.mark",
+   "type": "note",
+   "src": [
+    6
+   ],
+   "facts": [
+    "germany"
+   ],
+   "zh": "馬克，是德國當時用的錢。",
+   "en": "The mark was the money Germany used at the time."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q5",
+   "type": "quiz",
+   "kind": "predict",
+   "after": "money.mark",
+   "src": [
+    16
+   ],
+   "facts": [
+    "germany"
+   ],
+   "stem": {
+    "zh": "那時候鈔票愈印愈多。你猜，鈔票多到要用什麼來裝？",
+    "en": "Back then, more and more banknotes were printed. What do you guess people used to carry them all?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "洗衣籃",
+     "en": "A laundry basket",
+     "actual": true
+    },
+    {
+     "k": "B",
+     "zh": "一個小小的信封",
+     "en": "A small envelope",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "一個鉛筆盒",
+     "en": "A pencil case",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們編的，不是史實。",
+      "en": "We made up this choice. It is not a fact."
+     }
+    }
+   ],
+   "gate": [
+    "money.basket"
+   ],
+   "hint": {
+    "zh": "想一想：如果買一份報紙就要好多張鈔票，裝鈔票的東西會變大還是變小？",
+    "en": "Think: if one newspaper costs lots of banknotes, would the container for the notes get bigger or smaller?"
+   },
+   "same": {
+    "zh": "你猜中了！",
+    "en": "You guessed it!"
+   },
+   "diff": {
+    "zh": "跟事實不一樣也沒關係，猜一猜本來就很好玩。",
+    "en": "It is okay if it was different from the real answer. Guessing is fun."
+   },
+   "result": {
+    "zh": "我們來看看德國中央銀行的展覽怎麼說。",
+    "en": "Let’s see what an exhibition by Germany’s central bank says."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.basket",
+   "type": "p",
+   "src": [
+    16
+   ],
+   "facts": [
+    "germany"
+   ],
+   "zh": "德國的中央銀行說，鈔票上的零愈印愈多，鈔票多到要用洗衣籃裝著運送。",
+   "en": "Germany’s central bank says that banknotes were printed with more and more zeros, and there were so many notes that people carried them in laundry baskets."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.renten",
+   "type": "p",
+   "src": [
+    16
+   ],
+   "facts": [
+    "germany"
+   ],
+   "zh": "那年 11 月，德國改用一種新的錢，叫地租馬克。1 個地租馬克，等於一兆個舊馬克。瘋狂的漲價，這才停了下來。",
+   "en": "That November, Germany switched to a new money called the Rentenmark. One Rentenmark was worth one trillion old marks. Only then did the wild price rises stop."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.zim",
+   "type": "p",
+   "src": [
+    17
+   ],
+   "facts": [
+    "zimbabwe"
+   ],
+   "zh": "很多年以後，2008 年，非洲的辛巴威也碰上東西漲價漲得非常快。",
+   "en": "Many years later, in 2008, the African country of Zimbabwe also saw prices go up extremely fast."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q5b",
+   "type": "quiz",
+   "kind": "think",
+   "after": "money.zim",
+   "src": [
+    17
+   ],
+   "facts": [
+    "zimbabwe"
+   ],
+   "stem": {
+    "zh": "如果錢一直變「薄」，同樣的錢能買的東西愈來愈少，你猜，大家會怎麼辦？",
+    "en": "If money keeps getting “thin” and buys less and less, what do you guess people did?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "改用別的錢來買東西",
+     "en": "Use a different kind of money to buy things",
+     "note": {
+      "zh": "這是很好的猜想！往下讀，看看後來發生什麼事。",
+      "en": "That is a good guess! Read on and see what happened later."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "把錢存起來，等它變回原來的樣子",
+     "en": "Save the money and wait for it to go back to how it was",
+     "note": {
+      "zh": "這是一個想法。你覺得，存起來的錢，能買到的東西會不會也變少？",
+      "en": "That is one idea. Do you think saved money would also buy less?"
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我想到別的辦法，想說說看",
+     "en": "I thought of another way. I want to tell you",
+     "note": {
+      "zh": "很好，說說你的理由，再看看下一段。",
+      "en": "Good. Tell us your reason, then look at the next part."
+     }
+    }
+   ],
+   "result": {
+    "zh": "德國在 1923 年 11 月改用新的錢。很多年以後，辛巴威的人改用美元這些外國的錢來買東西。",
+    "en": "In November 1923, Germany switched to a new money. Many years later, people in Zimbabwe used foreign money, such as U.S. dollars, to buy things instead."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.zim2",
+   "type": "note",
+   "src": [
+    17
+   ],
+   "facts": [
+    "zimbabwe"
+   ],
+   "zh": "國際貨幣基金的報告說，後來辛巴威自己的錢幾乎沒有人在用了，大家改用美元這些外國的錢來買東西。",
+   "en": "A report by the International Monetary Fund says that people almost stopped using Zimbabwe’s own money. They used foreign money, such as U.S. dollars, to buy things instead."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.tw1949",
+   "type": "note",
+   "src": [
+    10,
+    11
+   ],
+   "facts": [
+    "tw1949"
+   ],
+   "zh": "臺灣也有一個和錢有關的日子：1949 年 6 月 15 日，舊臺幣四萬元換新臺幣一元。",
+   "en": "Taiwan has a money date too: on June 15, 1949, 40,000 old Taiwan dollars were exchanged for 1 New Taiwan dollar."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.change",
+   "type": "note",
+   "src": [],
+   "facts": [],
+   "zh": "這些故事告訴我們：錢的樣子會變，錢的價值也會變。",
+   "en": "These stories show us that money can change how it looks, and it can change how much it is worth."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.trust",
+   "type": "p",
+   "src": [
+    18
+   ],
+   "facts": [
+    "trust"
+   ],
+   "zh": "回到開頭的問題：店員為什麼肯收下那張紙？因為他相信，等一下拿這張紙去別家店，別人也會收。",
+   "en": "Back to our first question: why does the shop take that piece of paper? Because the person there believes that when they take it to another shop, people there will take it too."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.trust2",
+   "type": "p",
+   "src": [
+    18
+   ],
+   "facts": [
+    "trust"
+   ],
+   "zh": "大家都<w k=\"trust\">信任</w>它，紙鈔才能用。英格蘭銀行是英國的中央銀行，它的博物館也說，最重要的是，我們都要信任自己的錢。",
+   "en": "Banknotes work because everyone <w k=\"trust\">trusts</w> them. The Bank of England is Britain’s central bank. Its museum says that, most importantly, we all need to trust our money."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.cb",
+   "type": "p",
+   "src": [
+    4,
+    8
+   ],
+   "facts": [
+    "cb"
+   ],
+   "zh": "在臺灣，我們用的錢叫新臺幣，是中央銀行發行的。中央銀行不是街上那種可以存錢的銀行，它是「銀行的銀行」。",
+   "en": "In Taiwan, our money is called the New Taiwan dollar, and it is issued by the Central Bank. The Central Bank is not a street bank where you save money. It is “the bank for banks.”"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.cb2",
+   "type": "note",
+   "src": [
+    4
+   ],
+   "facts": [
+    "cb"
+   ],
+   "zh": "它還有一個重要的工作：讓東西的價錢不要亂跳。",
+   "en": "It also has an important job: keeping prices from jumping around."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q6",
+   "type": "quiz",
+   "kind": "think",
+   "after": "money.cb2",
+   "src": [
+    5
+   ],
+   "facts": [
+    "thin"
+   ],
+   "stem": {
+    "zh": "如果很多東西一起變貴，你手上的錢會怎麼樣？",
+    "en": "If many things get more expensive together, what happens to the money in your hand?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "同樣的錢，能買到的東西變少了",
+     "en": "The same money buys fewer things",
+     "note": {
+      "zh": "這是很好的想法！我們來看下一段怎麼說。",
+      "en": "That is a good idea! Let’s see what the next part says."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "錢還是一樣多，但好像變「薄」了",
+     "en": "I still have the same amount of money, but it seems to get “thin”",
+     "note": {
+      "zh": "這個說法很棒，跟前面「錢變薄」的故事對得上。",
+      "en": "That is a great way to put it. It matches the “thin money” story from before."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我想到上次東西變貴的經驗，想說說看",
+     "en": "I remember a time when something got more expensive. I want to tell you",
+     "note": {
+      "zh": "很好，想想那一次，同樣的錢買到的東西有沒有變少。",
+      "en": "Good. Think about that time: did the same money buy less?"
+     }
+    }
+   ],
+   "result": {
+    "zh": "很多東西的價錢一起變貴，而且一直漲，這叫做「通貨膨脹」。",
+    "en": "When the prices of many things go up together and keep going up, this is called “inflation.”"
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.infl",
+   "type": "p",
+   "src": [
+    5,
+    16
+   ],
+   "facts": [
+    "thin"
+   ],
+   "zh": "如果很多東西的<w k=\"price\">價錢</w>一起變貴，而且一直漲，同樣的錢能買到的東西就變少了。這叫做「通貨膨脹」。",
+   "en": "If the <w k=\"price\">prices</w> of many things go up together and keep going up, the same money buys less. This is called “inflation.”"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.infl2",
+   "type": "note",
+   "src": [
+    6,
+    16
+   ],
+   "facts": [
+    "germany"
+   ],
+   "zh": "德國那一次，是很極端的例子。",
+   "en": "What happened in Germany was a very extreme case."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q7",
+   "type": "quiz",
+   "kind": "choice",
+   "after": "money.infl2",
+   "src": [
+    5
+   ],
+   "facts": [
+    "pens"
+   ],
+   "stem": {
+    "zh": "錢的嗅覺小問答：你有 30 元。一枝筆 5 元時，可以買幾枝？",
+    "en": "Money-nose quiz: You have 30 dollars. If a pen costs 5 dollars, how many pens can you buy?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "3 枝",
+     "en": "3 pens",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們放的練習選項，不是正確的算法。",
+      "en": "We put this choice here for practice. It is not the right calculation."
+     },
+     "hint": {
+      "zh": "再算算看：30 裡面有幾個 5？",
+      "en": "Try again: how many 5s are there in 30?"
+     }
+    },
+    {
+     "k": "B",
+     "zh": "6 枝",
+     "en": "6 pens",
+     "correct": true
+    },
+    {
+     "k": "C",
+     "zh": "30 枝",
+     "en": "30 pens",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們放的練習選項，不是正確的算法。",
+      "en": "We put this choice here for practice. It is not the right calculation."
+     },
+     "hint": {
+      "zh": "再想一想：一枝筆要 5 元，不是 1 元喔。",
+      "en": "Think again: one pen costs 5 dollars, not 1 dollar."
+     }
+    }
+   ],
+   "why": {
+    "zh": "5 元時可以買 6 枝。如果筆漲到 10 元，30 元只能買 3 枝。錢一樣多，買到的卻變少了，這就是錢變「薄」的感覺。這個例子出自中央銀行的兒童網。",
+    "en": "At 5 dollars, you can buy 6 pens. If the pen goes up to 10 dollars, 30 dollars can buy only 3. You have the same money, but it buys less. That is what “thin” money feels like. This example comes from the central bank’s website for children."
+   },
+   "checks": [
+    {
+     "expr": "30/5",
+     "eq": 6
+    },
+    {
+     "expr": "30/10",
+     "eq": 3
+    }
+   ],
+   "scenario": true
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.nw",
+   "type": "note",
+   "src": [
+    20
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "錢可以買我們「<w k=\"need\">需要</w>」的東西，也可以買我們只是「<w k=\"want\">想要</w>」的東西。",
+   "en": "Money can buy things we <w k=\"need\">need</w>. It can also buy things we just <w k=\"want\">want</w>."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.need",
+   "type": "p",
+   "src": [
+    20
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "「需要」是生活裡少了會過不下去的，像吃飯、穿衣服、有地方住。美國官方給小學生的理財教材就是這樣說的。",
+   "en": "A need is something we can hardly live without, like food, clothes, and a place to stay. That is how an official U.S. money lesson for young children explains it."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.need2",
+   "type": "note",
+   "src": [
+    12
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "金管會也把食、衣、住、行叫做生活必需品。",
+   "en": "Taiwan’s Financial Supervisory Commission also calls food, clothes, a home, and getting around “things we need for daily life.”"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.want",
+   "type": "p",
+   "src": [
+    20
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "「想要」是有了會開心，可是沒有也能過的，像新玩具、遊戲，或一支冰淇淋。",
+   "en": "A want is something that makes us happy, but we can still get by without it, like a new toy, a game, or an ice cream."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q8",
+   "type": "quiz",
+   "kind": "think",
+   "after": "money.want",
+   "src": [
+    20
+   ],
+   "facts": [
+    "needs"
+   ],
+   "stem": {
+    "zh": "錢的嗅覺小問答：鞋子、看醫生、電動遊戲、冰淇淋、腳踏車。你覺得哪些比較像需要？",
+    "en": "Money-nose quiz: shoes, a doctor visit, a video game, an ice cream, a bike. Which do you think are more like needs?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "鞋子和看醫生比較像需要",
+     "en": "Shoes and a doctor visit are more like needs",
+     "note": {
+      "zh": "說得好！鞋子保護腳，看醫生照顧身體，通常少了會過得不好。",
+      "en": "Well said! Shoes protect our feet, and a doctor visit cares for our body. We usually don’t do well without them."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "要看情況，例如腳踏車",
+     "en": "It depends, for example on the bike",
+     "note": {
+      "zh": "很棒的想法！每天騎去上學的腳踏車，和假日騎著玩的腳踏車，感覺不一樣。",
+      "en": "A great idea! A bike you ride to school every day feels different from a bike you ride for fun on weekends."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我想每一樣都說說看理由",
+     "en": "I want to give a reason for each one",
+     "note": {
+      "zh": "太好了，說得出理由最重要。",
+      "en": "Wonderful. Being able to explain why matters most."
+     }
+    }
+   ],
+   "result": {
+    "zh": "本刊的想法：鞋子和看醫生，通常比較像需要；電動遊戲和冰淇淋，多半是想要。腳踏車要看情況：每天要騎去上學，比較像需要；只是假日騎著玩，比較像想要。美國那份教材也說，這種題目不一定只有一個正確答案，說得出理由最重要。",
+    "en": "Here is what we think: shoes and a doctor visit are usually more like needs. A video game and an ice cream are mostly wants. A bike depends: if you ride it to school every day, it is more like a need; if you only ride it for fun on weekends, it is more like a want. The U.S. lesson says there may not be just one right answer to questions like this. What matters most is that you can explain why."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.lunch",
+   "type": "p",
+   "src": [
+    20
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "你肚子餓的時候，便當比較像需要；新出的卡片遊戲，多半是想要。",
+   "en": "When you are hungry, a lunch box is more like a need. A brand-new card game is usually a want."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.umbrella",
+   "type": "p",
+   "src": [
+    20
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "同一樣東西，有時候也不好分。下大雨要上學，雨傘比較像需要；晴天再買一把好看的傘，就比較像想要。",
+   "en": "Sometimes the same thing is hard to sort. Walking to school in heavy rain, an umbrella is more like a need. If the sun is out and you want a prettier one, it is more like a want."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.wantok",
+   "type": "note",
+   "src": [
+    20
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "美國那份教材也提醒：想要不一定不重要，只是和需要不一樣。",
+   "en": "The U.S. lesson also reminds us that a want is not always unimportant. It is just different from a need."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.save",
+   "type": "note",
+   "src": [
+    12
+   ],
+   "facts": [
+    "needs"
+   ],
+   "zh": "金管會建議：零用錢先存下一筆，剩下的再按計畫花。先照顧需要，再考慮想要。想要不是壞事，只是要先分清楚。",
+   "en": "Taiwan’s Financial Supervisory Commission suggests: save some of your pocket money first, then spend the rest with a plan. Take care of needs first, then think about wants. A want is not bad. Just tell the two apart."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.ways",
+   "type": "note",
+   "src": [
+    3
+   ],
+   "facts": [
+    "interest"
+   ],
+   "zh": "想讓錢變多，有好幾條路。我們來看三條：存起來、讓利息再生利息，還有用自己的本事去賺。",
+   "en": "There are several ways money can grow. Let’s look at three: saving it, letting interest earn more interest, and using your own skills to earn it."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.piggy",
+   "type": "note",
+   "src": [
+    3
+   ],
+   "facts": [
+    "interest"
+   ],
+   "zh": "把錢放在撲滿裡，過了很久拿出來，往往還是原來的數目。",
+   "en": "If you keep money in a piggy bank, after a long time you often get back only what you put in."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.bank",
+   "type": "p",
+   "src": [
+    3
+   ],
+   "facts": [
+    "interest"
+   ],
+   "zh": "中央銀行兒童網說，把零用錢存在<w k=\"bank\">銀行</w>，銀行會付「<w k=\"interest\">利息</w>」。利息就是銀行另外多給你的錢。",
+   "en": "The central bank’s website for children says that if you put pocket money in a <w k=\"bank\">bank</w>, the bank pays <w k=\"interest\">interest</w>. Interest is the extra money the bank gives you."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q9",
+   "type": "quiz",
+   "kind": "think",
+   "after": "money.bank",
+   "src": [
+    14
+   ],
+   "facts": [
+    "compound"
+   ],
+   "stem": {
+    "zh": "如果銀行給的利息也留在銀行裡，不拿出來，你猜明年會怎樣？",
+    "en": "If the interest from the bank stays in the bank and you don’t take it out, what do you guess happens next year?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "利息也會再賺到一點點利息",
+     "en": "The interest can earn a little interest too",
+     "note": {
+      "zh": "這是很好的猜想！我們來看下一段。",
+      "en": "That is a good guess! Let’s look at the next part."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "利息會一直放著，不會變",
+     "en": "The interest just sits there and does not change",
+     "note": {
+      "zh": "撲滿裡會這樣。銀行裡的利息，可能還有別的變化，往下讀看看。",
+      "en": "That is what happens in a piggy bank. In a bank, something else may happen to the interest. Read on and see."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我還不知道，想先看例子",
+     "en": "I don’t know yet. I want to see an example first",
+     "note": {
+      "zh": "好，下面就有一個用程式算的小實驗。",
+      "en": "OK. Below is a little experiment worked out by a computer program."
+     }
+    }
+   ],
+   "result": {
+    "zh": "如果利息也留著，明年連這筆利息也能再添一點。這叫做「複利」。",
+    "en": "If you leave the interest in, next year that extra money can earn a little more too. This is called “compound interest.”"
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.compound",
+   "type": "p",
+   "src": [
+    14
+   ],
+   "facts": [
+    "compound"
+   ],
+   "zh": "如果利息也留著，明年連這筆利息也能再添一點。這叫做「複利」，也可以說是「錢滾錢」。",
+   "en": "If you leave the interest in, next year that extra money can earn a little more too. This is called “compound interest.” You can also call it “money making money.”"
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.post",
+   "type": "note",
+   "src": [
+    14
+   ],
+   "facts": [
+    "compound"
+   ],
+   "zh": "中華郵政的兒童網寫過，有些存比較久的錢，會用複利來算利息。",
+   "en": "Taiwan’s postal service tells children that some longer-term savings are counted this way."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.exp",
+   "type": "note",
+   "src": [
+    14
+   ],
+   "facts": [
+    "calc"
+   ],
+   "zh": "來做一個小實驗。請注意：下面的百分之五，只是為了算給你看的假設，不是某家銀行現在的利率，也不能保證你一定拿到這些錢。",
+   "en": "Let’s try a little experiment. Please note: the five percent below is only a made-up number, to show how the math works. It is not a bank’s rate today, and it does not promise you will get this much."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.two",
+   "type": "p",
+   "src": [
+    14
+   ],
+   "facts": [
+    "calc"
+   ],
+   "zh": "假設你有一百元，每年百分之五。第二年，如果只算本金的利息，會變成一百一十元；利息也留著再滾，會變成一百一十點二五元。",
+   "en": "Suppose you have 100 dollars, and the rate is five percent a year. After two years, if only the original 100 earns interest, you have 110 dollars. If the interest stays in and grows too, you have 110.25 dollars."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.quarter",
+   "type": "note",
+   "src": [],
+   "facts": [
+    "calc"
+   ],
+   "zh": "多出來的零點二五元，就是去年那五元利息，又生出來的一點點利息。",
+   "en": "That extra 0.25 dollars is the tiny bit of interest earned by last year’s 5 dollars of interest."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q10",
+   "type": "quiz",
+   "kind": "choice",
+   "after": "money.quarter",
+   "src": [
+    14
+   ],
+   "facts": [
+    "calc"
+   ],
+   "stem": {
+    "zh": "一百元放二十年。你猜，「利息留著再滾」會比「只算本金的利息」多出多少？先猜，等一下看圖。",
+    "en": "Keep 100 dollars for twenty years. How much more do you guess “leaving the interest in” gives than “interest on the original money only”? Guess first, then look at the diagram."
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "差不多一樣，沒有差別",
+     "en": "About the same, with no difference",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們放的練習選項，不是正確的算法。",
+      "en": "We put this choice here for practice. It is not the right calculation."
+     },
+     "hint": {
+      "zh": "再想一想：每一年多出來的利息，也會再滾一點。",
+      "en": "Think again: the extra interest from each year can grow a little too."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "多出大約 65 元",
+     "en": "About 65 dollars more",
+     "correct": true
+    },
+    {
+     "k": "C",
+     "zh": "多出大約 1 元",
+     "en": "About 1 dollar more",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們放的練習選項，不是正確的算法。",
+      "en": "We put this choice here for practice. It is not the right calculation."
+     },
+     "hint": {
+      "zh": "再想一想：二十年很長，每一年都會多滾一點。",
+      "en": "Think again: twenty years is a long time, and each year adds a little more."
+     }
+    }
+   ],
+   "why": {
+    "zh": "程式算出來：二十年後，「只算本金的利息」是 200 元，「利息留著再滾」大約是 265 元，相差大約 65 元。時間愈長，差得愈多。這是用假設的 5% 算的，不是保證。",
+    "en": "A computer program worked it out: after twenty years, “interest on the original money only” gives 200 dollars, and “leaving the interest in” gives about 265 dollars. The difference is about 65 dollars. The longer you wait, the bigger the difference. This uses a made-up 5% and is not a promise."
+   },
+   "checks": [
+    {
+     "expr": "265.33-200",
+     "eq": 65.33
+    }
+   ],
+   "scenario": true
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.years",
+   "type": "p",
+   "src": [
+    14
+   ],
+   "facts": [
+    "calc"
+   ],
+   "zh": "十年後，兩種算法分別是一百五十元，和大約一百六十三元。二十年後，是二百元，和大約二百六十五元。",
+   "en": "After ten years, the two ways give 150 dollars and about 163 dollars. After twenty years, they give 200 dollars and about 265 dollars."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.years2",
+   "type": "note",
+   "src": [
+    14
+   ],
+   "facts": [
+    "calc"
+   ],
+   "zh": "時間愈長，差得愈多。這些數字都是用程式算的。",
+   "en": "The longer you wait, the bigger the difference. A computer program worked out these numbers."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.fig-grow",
+   "type": "fig",
+   "figId": "illus",
+   "title": {
+    "zh": "圖解・錢滾錢",
+    "en": "Diagram: Money Making Money"
+   },
+   "src": [
+    3,
+    14
+   ],
+   "data": {
+    "slot": "grow",
+    "aspect": "4/3",
+    "scene": "Whole picture first: three piggy banks in a row on a wooden shelf, seen from the front, on a cream background. Main: the piggy bank on the right is full and has the tallest stack of plain gold coins with no writing beside it. Secondary: the middle piggy bank has a medium stack of coins. Supporting: the piggy bank on the left has only a small, low stack of coins, the same small amount as at the start. A small calendar page with blank squares and no numbers sits at the end of the shelf, hinting that time passes. No people, no faces, no readable text, no numbers, no currency symbols.",
+    "alt": {
+     "zh": "架子上三個撲滿：左邊的撲滿旁只有一小疊硬幣，中間的有中等高度的一疊，右邊的裝滿了，旁邊的硬幣疊最高；一端有一本沒有數字的小月曆。示意圖。",
+     "en": "Three piggy banks on a shelf: the left one has only a small stack of coins beside it, the middle one a medium stack, and the right one is full with the tallest stack; a small calendar with no numbers sits at one end. A diagram."
+    },
+    "caption": {
+     "zh": "示意圖：三個撲滿代表三種存法，硬幣疊得愈高，表示錢愈多。硬幣的高度只是示意，真正的數字請看有數字的那張圖。",
+     "en": "A diagram: three piggy banks stand for three ways of saving. The taller the stack of coins, the more money. The heights are only a rough picture; the diagram with numbers shows the real amounts."
+    },
+    "src": "/mag/money/images/grow.webp",
+    "helper": {
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 470\" role=\"img\" aria-label=\"示意圖：三組長條比較撲滿、只算本金的利息、利息留著再滾，在 0、2、10、20 年的金額；下方表格列出數字；5% 是假設\" font-family=\"inherit\" font-weight=\"700\"><rect x=\"3\" y=\"3\" width=\"474\" height=\"464\" rx=\"18\" fill=\"#fff3e0\" stroke=\"#f2c88f\" stroke-width=\"3\"/><rect x=\"22\" y=\"42\" width=\"200\" height=\"12\" rx=\"6\" fill=\"#ffe27a\"/><text x=\"26\" y=\"46\" font-size=\"26\" fill=\"#4a2f1a\">錢滾錢：三種存法</text><line x1=\"40\" y1=\"236\" x2=\"466\" y2=\"236\" stroke=\"#4a2f1a\" stroke-width=\"2.5\"/><rect x=\"52\" y=\"184.0\" width=\"22\" height=\"52.0\" rx=\"3\" fill=\"#b9b1a4\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"78\" y=\"184.0\" width=\"22\" height=\"52.0\" rx=\"3\" fill=\"#326891\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"104\" y=\"184.0\" width=\"22\" height=\"52.0\" rx=\"3\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"156\" y=\"184.0\" width=\"22\" height=\"52.0\" rx=\"3\" fill=\"#b9b1a4\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"182\" y=\"178.8\" width=\"22\" height=\"57.2\" rx=\"3\" fill=\"#326891\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"208\" y=\"178.7\" width=\"22\" height=\"57.3\" rx=\"3\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"260\" y=\"184.0\" width=\"22\" height=\"52.0\" rx=\"3\" fill=\"#b9b1a4\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"286\" y=\"158.0\" width=\"22\" height=\"78.0\" rx=\"3\" fill=\"#326891\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"312\" y=\"151.3\" width=\"22\" height=\"84.7\" rx=\"3\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"364\" y=\"184.0\" width=\"22\" height=\"52.0\" rx=\"3\" fill=\"#b9b1a4\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"390\" y=\"132.0\" width=\"22\" height=\"104.0\" rx=\"3\" fill=\"#326891\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><rect x=\"416\" y=\"98.0\" width=\"22\" height=\"138.0\" rx=\"3\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"1.6\"/><text x=\"224\" y=\"268\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">0 年</text><text x=\"292\" y=\"268\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">2 年</text><text x=\"360\" y=\"268\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">10 年</text><text x=\"428\" y=\"268\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">20 年</text><rect x=\"20\" y=\"279\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#b9b1a4\" stroke=\"#4a2f1a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"294\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"start\">撲滿</text><text x=\"224\" y=\"294\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">100</text><text x=\"292\" y=\"294\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">100</text><text x=\"360\" y=\"294\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">100</text><text x=\"428\" y=\"294\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">100</text><rect x=\"20\" y=\"315\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#326891\" stroke=\"#4a2f1a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"330\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"start\">只算本金的利息</text><text x=\"224\" y=\"330\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">100</text><text x=\"292\" y=\"330\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">110</text><text x=\"360\" y=\"330\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">150</text><text x=\"428\" y=\"330\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">200</text><rect x=\"20\" y=\"351\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#f08a3c\" stroke=\"#4a2f1a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"366\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"start\">利息留著再滾</text><text x=\"224\" y=\"366\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">100</text><text x=\"292\" y=\"366\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">110.25</text><text x=\"360\" y=\"366\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">約 163</text><text x=\"428\" y=\"366\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">約 265</text><text x=\"240\" y=\"440\" font-size=\"20\" fill=\"#4a2f1a\" text-anchor=\"middle\">5% 是假設，不是真的利率，也不是保證</text></svg>",
+     "caption": {
+      "zh": "輔助圖：長條和表格比較三種存法在 0、2、10、20 年的金額。假設本金 100 元、年利率 5%，由程式計算；110.25 照原數，163 和 265 是四捨五入。5% 是假設，不是真的利率，也不是保證。",
+      "en": "Helper diagram: bars and a table compare the three ways after 0, 2, 10, and 20 years. Assumes 100 dollars at a made-up 5% a year, worked out by a computer program; 110.25 is exact, while 163 and 265 are rounded. 5% is made up. It is not a real rate and not a promise."
+     }
+    }
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.earn",
+   "type": "note",
+   "src": [
+    3
+   ],
+   "facts": [
+    "interest"
+   ],
+   "zh": "還有一條路，是用自己的本事和力氣去賺錢。例如幫忙做家事換零用錢，或是在家人同意下擺個小攤子。",
+   "en": "Another way is to use your own skills and effort to earn money. For example, you might help with chores for pocket money, or set up a little stall with your family’s permission."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.earn2",
+   "type": "note",
+   "src": [
+    3
+   ],
+   "facts": [
+    "interest"
+   ],
+   "zh": "這和把錢放著生利息不一樣：是你做了事，別人才願意付錢給你。每個家的做法都不一樣，可以和家人聊聊。",
+   "en": "This is different from leaving money to earn interest: someone pays you because you did something. Every family does this differently, so you can talk about it with yours."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.nose",
+   "type": "p",
+   "src": [
+    13
+   ],
+   "facts": [
+    "diary"
+   ],
+   "zh": "小狗用鼻子聞一聞，就知道哪裡有好吃的。「對錢有嗅覺」，就是對價錢和花費比較敏感。",
+   "en": "A puppy can sniff out where the tasty food is. Having “a nose for money” means you notice prices and spending."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.nose2",
+   "type": "note",
+   "src": [
+    13
+   ],
+   "facts": [
+    "diary"
+   ],
+   "zh": "一看就覺得「咦，好像怪怪的」，或是「這個比較划算」。",
+   "en": "You can tell when something seems a little off, or when something is a better deal."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.practice",
+   "type": "note",
+   "src": [
+    13
+   ],
+   "facts": [
+    "diary"
+   ],
+   "zh": "嗅覺是練出來的。看到東西，先猜它多少錢，再去看答案；同樣的東西，看兩家店比一比。",
+   "en": "A good nose comes from practice. When you see something, guess the price first, then check. Compare the same thing at two shops."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.diary",
+   "type": "p",
+   "src": [
+    13
+   ],
+   "facts": [
+    "diary"
+   ],
+   "zh": "零用錢進來多少、花掉多少，寫在小本子上。金管會的理財網站，就把「養成記帳習慣」列為管錢的基本方法。",
+   "en": "In a little notebook, write down how much pocket money comes in and how much goes out. The Financial Supervisory Commission’s money website lists “making a habit of keeping a money diary” as a basic way to manage money."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q11",
+   "type": "quiz",
+   "kind": "choice",
+   "after": "money.diary",
+   "src": [
+    13
+   ],
+   "facts": [
+    "pencil"
+   ],
+   "stem": {
+    "zh": "錢的嗅覺小問答：同樣的鉛筆，甲店一枝賣 10 元，乙店三枝一包賣 27 元（價錢是本刊假設的）。如果只比一枝的價錢，哪一家比較便宜？",
+    "en": "Money-nose quiz: The same pencil costs 10 dollars each at Shop A. At Shop B, a pack of three costs 27 dollars. (We made up these prices.) If we only compare the price of one pencil, which shop is cheaper?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "甲店",
+     "en": "Shop A",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們放的練習選項，不是正確的算法。",
+      "en": "We put this choice here for practice. It is not the right calculation."
+     },
+     "hint": {
+      "zh": "再算算看：乙店 27 元買三枝，一枝是幾元？",
+      "en": "Try again: at Shop B, 27 dollars buys three. How much is one?"
+     }
+    },
+    {
+     "k": "B",
+     "zh": "乙店",
+     "en": "Shop B",
+     "correct": true
+    },
+    {
+     "k": "C",
+     "zh": "兩家一樣",
+     "en": "They are the same",
+     "distractor": true,
+     "note": {
+      "zh": "這個選項是我們放的練習選項，不是正確的算法。",
+      "en": "We put this choice here for practice. It is not the right calculation."
+     },
+     "hint": {
+      "zh": "再算算看：27 除以 3，會等於 10 嗎？",
+      "en": "Try again: is 27 divided by 3 equal to 10?"
+     }
+    }
+   ],
+   "why": {
+    "zh": "乙店一枝算起來是 9 元，比甲店便宜 1 元。可是先等一下：你真的需要三枝嗎？如果只需要一枝，在甲店買一枝花 10 元，比買一包少花 17 元。比價錢之前，先想想需不需要。",
+    "en": "At Shop B, each pencil works out to 9 dollars, which is 1 dollar cheaper than Shop A. But wait: do you really need three? If you only need one, buying one at Shop A costs 10 dollars, which is 17 dollars less than buying the pack. Before you compare prices, think about what you need."
+   },
+   "checks": [
+    {
+     "expr": "27/3",
+     "eq": 9
+    },
+    {
+     "expr": "10-9",
+     "eq": 1
+    },
+    {
+     "expr": "27-10",
+     "eq": 17
+    }
+   ],
+   "scenario": true
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.future",
+   "type": "p",
+   "src": [
+    1,
+    15
+   ],
+   "facts": [
+    "cards"
+   ],
+   "zh": "從貝殼、石頭，到紙鈔，再到卡片裡看不見的數字，錢的樣子一直在變。",
+   "en": "From shells and stones to banknotes, and then to numbers we can’t see on a card, money keeps changing shape."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.futureguess",
+   "type": "guess",
+   "src": [],
+   "facts": [
+    "trust"
+   ],
+   "zh": "以後的錢會長什麼樣子？沒有人能確定。這是本刊的推測：看不見的錢可能會愈來愈多。可是不管長什麼樣子，要大家都信任它、肯收下它，它才能當錢。",
+   "en": "What will money look like in the future? No one knows for sure. Here is our guess: there may be more and more money we can’t see. But whatever it looks like, it only works as money if everyone trusts it and is willing to take it."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.q12",
+   "type": "quiz",
+   "kind": "think",
+   "after": "money.futureguess",
+   "src": [
+    18
+   ],
+   "facts": [
+    "trust"
+   ],
+   "stem": {
+    "zh": "如果以後的錢變得看不見，你覺得什麼事情還是不會變？",
+    "en": "If money becomes something we can’t see in the future, what do you think will still stay the same?"
+   },
+   "options": [
+    {
+     "k": "A",
+     "zh": "大家都要信任它，它才能當錢",
+     "en": "Everyone still has to trust it for it to work as money",
+     "note": {
+      "zh": "這是很棒的想法，和這一篇一路看到的故事對得上。",
+      "en": "That is a great idea. It matches the stories we saw all through this article."
+     }
+    },
+    {
+     "k": "B",
+     "zh": "還是要分清楚需要和想要",
+     "en": "We still need to tell needs from wants",
+     "note": {
+      "zh": "這也是很好的想法。錢的樣子會變，怎麼用錢的功課還在。",
+      "en": "That is a good idea too. Money may change shape, but the job of using it well stays."
+     }
+    },
+    {
+     "k": "C",
+     "zh": "我有自己的想法，想說給家人聽",
+     "en": "I have my own idea, and I want to tell my family",
+     "note": {
+      "zh": "很好，把你的想法說出來，就是在練對錢的嗅覺。",
+      "en": "Good. Saying your idea out loud is one way to practice your nose for money."
+     }
+    }
+   ],
+   "result": {
+    "zh": "這一篇看到的交子、雅浦石幣，還有卡片裡的數字，樣子都不一樣，但都要大家承認、信任，才能當錢。",
+    "en": "Jiaozi, Yap stone money, and numbers on a card all look different, but each one works as money only when people agree on it and trust it."
+   }
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.summary",
+   "type": "p",
+   "src": [
+    18
+   ],
+   "facts": [
+    "trust"
+   ],
+   "zh": "現在你知道了：一張紙能買到冰淇淋，是因為大家都信任它。",
+   "en": "Now you know: a piece of paper can buy ice cream because everyone trusts it."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.summary2",
+   "type": "note",
+   "src": [
+    13
+   ],
+   "facts": [
+    "diary"
+   ],
+   "zh": "分得清需要和想要，常常猜一猜、比一比、記一記，你對錢的嗅覺就會慢慢變靈。",
+   "en": "If you can tell needs from wants, and you keep guessing, comparing, and writing things down, your nose for money will slowly get sharper."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.stock",
+   "type": "p",
+   "src": [
+    12
+   ],
+   "facts": [
+    "stock"
+   ],
+   "zh": "最後，偷偷告訴你一個詞：<w k=\"stock\">股票</w>。金管會說，電視上紅紅綠綠的數字叫做股價，每一個數字是一家公司股票的價錢。",
+   "en": "One last thing. Here is a new word: <w k=\"stock\">stock</w>. Taiwan’s Financial Supervisory Commission says the red and green numbers on TV are called stock prices. Each number is the price of one company’s stock."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.stock2",
+   "type": "note",
+   "src": [
+    21
+   ],
+   "facts": [
+    "stock"
+   ],
+   "zh": "股票可以想成「一家公司的一小份」，它的價錢會漲，也會跌。",
+   "en": "You can think of a stock as “a small piece of a company.” Its price can go up, and it can also go down."
+  },
+  {
+   "layers": [
+    "beg"
+   ],
+   "since": 1,
+   "rev": 1,
+   "id": "money.next",
+   "type": "p",
+   "src": [
+    22
+   ],
+   "facts": [
+    "buffett"
+   ],
+   "zh": "下一篇，也就是第 5 篇，我們要讀美國人巴菲特的故事。中文常叫他「股神」。",
+   "en": "In our next story, Article 5, we will read about Warren Buffett, an American who is often called the “God of Stocks” in Chinese."
+  }
+ ],
+ "changelog": [
+  {
+   "rev": 1,
+   "date": "2026-12-18",
+   "kind": "other",
+   "nodes": [],
+   "note": "第 4 篇入門版：以 issue-04-money/draft-beginner.md 為底，拆成短段落，改成共用引擎的互動問答；事實與出處沿用 sources.md。插圖先用 SVG 佔位，等繪本圖生成後再放入。"
+  }
+ ]
+}
